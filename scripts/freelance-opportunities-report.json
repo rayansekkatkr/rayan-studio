@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-11-30T21:11:10.009Z",
+  "runAt": "2026-12-02T05:40:33.003Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,13 +149,40 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 214,
-  "scoredCandidateCount": 61,
+  "scannedOpportunities": 218,
+  "scoredCandidateCount": 58,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 58,
+  "remoteRejectedCount": 54,
   "remoteRejected": [
     {
-      "title": "Finalisation et mise en ligne d’un site vitrine HTML/CSS Il y a 5 heures Ouvert 500 € à 1 000 € 135 Offres 1894 Vues Recherche un développeur web expérimenté pour finaliser et mettre en production un nouveau site vitrine. Le site est déjà réalisé : 8 pages HTML, CSS organisé en feuilles de style communes et spécifiques, JavaScript, adaptation responsive et élém... CSS, HTML, XML Création de site internet Integration HTML +130 ERALION Quentin Pollet Thierry Daudier Sanchuthan Jeyarajah Reda Aourag",
+      "title": "Site ecommerce Il y a 3 heures Ouvert 500 € à 1 000 € 27 Offres 1355 Vues Le porteur du projet souhaite lancer une activité de vente en ligne (e-commerce) à destination des consommateurs africains. Pour cela, il a besoin d’une boutique en ligne complète, comparable dans son fonctionnement à une boutique Shopify, mais ad... Site E-commerce Système de paiement Création de site internet +22 Fabien Berthelet 8DEV-fr Simon Cambier Jean-François Ferraille Adam Rotard",
+      "url": "https://www.codeur.com/projects/493814-site-ecommerce",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 100,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Refonte ergonomie et visuel site vitrine SaaS + pages légales Il y a 8 heures Ouvert 500 € à 1 000 € 78 Offres 2582 Vues Bonjour, Je suis boulanger-pâtissier et fondateur de Proval, un logiciel de gestion pour boulangeries artisanales (planning RH, HACCP, recettes et coûts de revient, scan de factures). Je cherche un freelance pour rendre le site vitrine plus profe... Web design Migration ou refonte de site Experience utilisateur +73 Quentin Pollet Mohamed Khlifi Thibault Monteiro Mathis Dufour agence-otalone",
+      "url": "https://www.codeur.com/projects/493799-refonte-ergonomie-et-visuel-site-vitrine-saas-pages-legales",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 100,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Https://www.revid.ai/fr/category/fruit avec abonnement site plus clair Il y a 18 heures Ouvert Moins de 500 € 61 Offres 3224 Vues https://www.revid.ai/fr/category/fruit je voudrais un site comme dans le lien avec un abonnement différent présenter dans le sites Avec un abonnement tarifaire avec des limites de videos pars mois Exemples 29.90 euro pour 15 videos pars mois et ... SaaS Création de site internet Système de paiement +56 Corinne Montarras genialpro Captain_Submit Agency Web Design Mirai-Tech",
+      "url": "https://www.codeur.com/projects/493772-https-www-revid-ai-fr-category-fruit-avec-abonnement-site-plus-clair",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 100,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Finalisation et mise en ligne d’un site vitrine HTML/CSS Il y a 1 jour En cours 500 € à 1 000 € 160 Offres 6244 Vues Recherche un développeur web expérimenté pour finaliser et mettre en production un nouveau site vitrine. Le site est déjà réalisé : 8 pages HTML, CSS organisé en feuilles de style communes et spécifiques, JavaScript, adaptation responsive et élém... CSS, HTML, XML Création de site internet Integration HTML +155 ERALION Quentin Pollet Thierry Daudier Sanchuthan Jeyarajah Reda Aourag",
       "url": "https://www.codeur.com/projects/493730-finalisation-et-mise-en-ligne-d-un-site-vitrine-html-css",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -164,7 +191,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Création d'un site e-commerce professionnel pour une boutique de mode Il y a 11 heures En cours 500 € à 1 000 € 99 Offres 3210 Vues Création d'un site e-commerce professionnel pour une boutique de mode Je possède une grande boutique physique spécialisée dans la mode et je souhaite développer ma présence en ligne grâce à un site e-commerce moderne, élégant et professionnel. M... Site E-commerce Création de site internet Web design +94 ERALION Germain Fardoux Codes Castle Quentin Pollet Magicien Duweb",
+      "title": "Création d'un site e-commerce professionnel pour une boutique de mode Il y a 2 jours En cours 500 € à 1 000 € 99 Offres 6645 Vues Création d'un site e-commerce professionnel pour une boutique de mode Je possède une grande boutique physique spécialisée dans la mode et je souhaite développer ma présence en ligne grâce à un site e-commerce moderne, élégant et professionnel. M... Site E-commerce Création de site internet Web design +94 ERALION Germain Fardoux Codes Castle Quentin Pollet Magicien Duweb",
       "url": "https://www.codeur.com/projects/493705-creation-d-un-site-e-commerce-professionnel-pour-une-boutique-de-mode",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -173,40 +200,22 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Application de réservation et de suivi de prestations Il y a 16 heures Ouvert 1 000 € à 10 000 € 147 Offres 4958 Vues Nous souhaitons créer une application accessible sur ordinateur et sur smartphone. Elle doit permettre à un client professionnel de réserver une prestation ponctuelle, de formuler un besoin récurrent ou de demander un devis pour un chantier compor... Application mobile Création de site internet Full-stack +142 Websource 8DEV-fr Dan Salczer Simon Cambier JUNR",
-      "url": "https://www.codeur.com/projects/493686-application-de-reservation-et-de-suivi-de-prestations",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 100,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Déploiement d’une web-app existante avec gestion de licences B2B (CFA) Il y a 14 heures Ouvert 500 € à 1 000 € 116 Offres 3728 Vues J’ai développé une application web d’accompagnement à la recherche d’alternance et d’emploi (Ambassador Project), actuellement sous forme d’un fichier HTML/CSS/JavaScript autonome (avec localStorage). Je souhaite la mettre en production et la tra... Développement spécifique SaaS Full-stack +111 Yatma Gueye Dan Salczer Thibault Monteiro Captain_Submit Beyond_The_Brackets",
-      "url": "https://www.codeur.com/projects/493693-deploiement-d-une-web-app-existante-avec-gestion-de-licences-b2b-cfa",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
+      "title": "Perfume Store E-commerce Website Development",
+      "url": "https://www.freelancer.com/projects/web-development/perfume-store-commerce-website",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
       "score": 95,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Maintenance site internet Il y a 5 heures Ouvert Moins de 500 € 91 Offres 1792 Vues Je recherche une personne qui puisse s’occuper de mon site internet—-> cela comprend la maintenance - modifications de phrases - mise en pages - ajout d’image - suppression d’éléments etc… Il faut impérativement connaître le next.js. Une personne... Gestion site web Maintenance Front-end +86 Magicien Duweb genialpro Arthur D'hausen Francis Tabora Afata Websource",
+      "title": "Maintenance site internet Il y a 1 jour Ouvert Moins de 500 € 121 Offres 6429 Vues Je recherche une personne qui puisse s’occuper de mon site internet—-> cela comprend la maintenance - modifications de phrases - mise en pages - ajout d’image - suppression d’éléments etc… Il faut impérativement connaître le next.js. Une personne... Gestion site web Maintenance Front-end +116 Magicien Duweb Arnaud Bertin genialpro Arthur D'hausen Francis Tabora Afata",
       "url": "https://www.codeur.com/projects/493731-maintenance-site-internet",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 90,
       "remoteStatus": "onsite",
       "remoteReason": "mention sur site ou presentiel"
-    },
-    {
-      "title": "Développeur(se) full-stack senior (Next.js, TypeScript, Supabase) Il y a 21 heures Ouvert 1 000 € à 10 000 € 79 Offres 6294 Vues Développeur(se) full-stack senior freelance (Next.js, TypeScript, Supabase), SaaS finance pour l'Afrique, avec possibilité d'association Le projet est une plateforme de gestion financière pour les PME africaines, en commençant par la Guinée. Elle... Full-stack SaaS Développement spécifique +74 Codes Castle 8DEV-fr Thierry Daudier Dan Salczer Simon Cambier",
-      "url": "https://www.codeur.com/projects/493689-developpeur-se-full-stack-senior-next-js-typescript-supabase",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 90,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
     },
     {
       "title": "Automate Three Business Websites",
@@ -218,17 +227,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Site e-commerce, Print on Demand, personnalisation et automatisation Il y a 2 jours Ouvert Moins de 500 € 70 Offres 7032 Vues Pour le lancement de ma marque e-commerce spécialisée dans les produits personnalisables, je recherche un freelance expert Shopify pour finaliser une boutique existante et mettre en place les fonctionnalités techniques nécessaires à sa commerciali... Shopify Site E-commerce Dropshipping +65 Websource Quentin Pollet Christophe Teissier Maxence Damarey Codes Castle",
-      "url": "https://www.codeur.com/projects/493647-site-e-commerce-print-on-demand-personnalisation-et-automatisation",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 80,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Freelance SEO Shopify pour COSYUP – rémunération à la performance Il y a 14 heures Ouvert Moins de 500 € 38 Offres 2410 Vues COSYUP recherche un freelance SEO spécialisé en e-commerce pour développer la visibilité de sa boutique Shopify, cosyup.net, qui vend des radiateurs électriques et des sèche-serviettes. La mission comprend un audit de la boutique, un plan d’act... SEO / GEO Shopify Site E-commerce +33 Lucas Ollivier Christophe Teissier Quentin Pollet Magicien Duweb Advency_Media",
-      "url": "https://www.codeur.com/projects/493692-freelance-seo-shopify-pour-cosyup-remuneration-a-la-performance",
+      "title": "Refonte de carlosketohou.com et création d'un autre portofolio Il y a 14 heures Ouvert Moins de 500 € 86 Offres 3338 Vues Je souhaite faire réaliser deux projets web. Refonte de carlosketohou.com : un site moderne, clair et adapté au mobile, qui présente mon parcours, mes activités et mes publications. Portfolio complet pour une femme d'affaires : un site vitrine ha... Migration ou refonte de site Création de site internet Web design +81 ERALION Quentin Pollet MVaertan LaFactoryInc Corinne Montarras",
+      "url": "https://www.codeur.com/projects/493780-refonte-de-carlosketohou-com-et-creation-d-un-autre-portofolio",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 75,
@@ -236,8 +236,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Site web rencontre cams.... Il y a 3 jours Ouvert Moins de 500 € 37 Offres 8450 Vues Je veux créer un site Studio Privat, pour rencontres et échanges entre adultes de plus de 18 ans, avec un fonctionnement similaire à Ventaculotte, mais en version Studio Privat. C'est-à-dire : un site simple, avec profils, messagerie et mise en r... Création de site internet +32 soqabee Codes Castle Virginie Bootz Jaroslaw Chmielewski Eric Theret",
-      "url": "https://www.codeur.com/projects/493598-site-web-rencontre-cams",
+      "title": "Cherche développeur Il y a 24 heures Ouvert Moins de 500 € 67 Offres 3824 Vues Bonjour, je suis Moutou Cédric Gildas, fondateur du Bon Samaritain, une boutique en ligne gabonaise (achat et vente, local, national et international). J'ai un prototype fonctionnel (site et application web installable) et un cahier des charges co... Site E-commerce Marketplace Développement spécifique +62 akata_goavana Codes Castle Quentin Pollet Virginie Bootz minuitagency",
+      "url": "https://www.codeur.com/projects/493746-https-claude-ai-code-artifact-fef94c51-7180-45ba-8955-a726bf72d336",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 75,
@@ -245,8 +245,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "SEO & Growth Marketing Specialist &ndash; North American Matchmaking Website",
-      "url": "https://www.freelancer.com/projects/seo/seo-growth-marketing-specialist-north",
+      "title": "Wheelchair Website Design and SEO",
+      "url": "https://www.freelancer.com/projects/web-design/wheelchair-website-design-seo",
       "platform": "freelancer",
       "source": "Freelancer - remote full stack web developer",
       "score": 75,
@@ -263,11 +263,20 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "WordPress Site Management & SEO",
-      "url": "https://www.freelancer.com/projects/website-management/wordpress-site-management-seo",
-      "platform": "freelancer",
-      "source": "Freelancer - remote devops deployment",
-      "score": 75,
+      "title": "Recherche développeur Il y a 21 heures Ouvert Moins de 500 € 76 Offres 4424 Vues On cherche un développeur freelance qui maîtrise vraiment PrestaShop, les modules sur mesure et les API. On a plusieurs sites e-commerce d’objets publicitaires, dont deux boutiques PrestaShop, et vous travaillerez avec notre développeur actuel. L... Prestashop Modules et composants API +71 Magicien Duweb MVaertan Thibault Monteiro Florent Neyret Florent Bach",
+      "url": "https://www.codeur.com/projects/493757-recherche-developpeur",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 70,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Testeur QA freelance / Analyste fonctionnel – Application web data & a Il y a 22 heures Ouvert 500 € à 1 000 € 44 Offres 3441 Vues Nous développons Westmont, une plateforme d'analyse de données pour le marketing direct et l'e-commerce : segmentation clients, plan de mailing, merge & purge, génération de lettres par IA et reporting. Nous recherchons un testeur rigoureux pour v... Test, recette, qualification SaaS Web Analytics +39 Thierry Daudier Dan Salczer Captain_Submit Quentin Pollet Jean-François Ferraille",
+      "url": "https://www.codeur.com/projects/493751-qa-tester-functional-analyst-data-analytics-web-app",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 70,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     },
@@ -299,7 +308,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Audit RGAA complet site internet 5 pages pour site d'entreprise Il y a 5 heures Ouvert 1 000 € à 10 000 € 64 Offres 1598 Vues Nous recherchons un auditeur RGAA pour notre site web. Il nous faudrait un audit pour les 4 pages de notre site plus les mentions légales et savoir quoi mettre dans la page \"accessibilité\" Pouvez-vous nous envoyer en pdf un devis détaillé. Il s'ag... Experience utilisateur Test, recette, qualification WordPress +59 Quentin Pollet Arthur D'hausen Yanis Bouchfira Olivar-Intelligence Vertigo-dev",
+      "title": "Audit RGAA complet site internet 5 pages pour site d'entreprise Il y a 1 jour Ouvert 1 000 € à 10 000 € 79 Offres 6241 Vues Nous recherchons un auditeur RGAA pour notre site web. Il nous faudrait un audit pour les 4 pages de notre site plus les mentions légales et savoir quoi mettre dans la page \"accessibilité\" Pouvez-vous nous envoyer en pdf un devis détaillé. Il s'ag... Experience utilisateur Test, recette, qualification WordPress +74 Quentin Pollet AppWire Arthur D'hausen Yanis Bouchfira Olivar-Intelligence",
       "url": "https://www.codeur.com/projects/493728-audit-rgaa-complet-site-internet-5-pages-pour-site-d-entreprise",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -308,7 +317,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Titre : Amélioration e-learning — refonte de modules de formation (Sys Il y a 10 heures Ouvert 500 € à 1 000 € 60 Offres 2043 Vues Titre : Amélioration e-learning — refonte de modules de formation (Systeme.io / WordPress) Contexte : Formateur indépendant (certifications PRINCE2, PSM I, PSPO I), je dispose de supports de formation existants (diapos, scripts, vidéos) que je so... E-learning WordPress Experience utilisateur +55 Christophe Teissier Mirai-Tech Websource Codes Castle Quentin Pollet",
+      "title": "Titre : Amélioration e-learning — refonte de modules de formation (Sys Il y a 2 jours Ouvert 500 € à 1 000 € 62 Offres 4624 Vues Titre : Amélioration e-learning — refonte de modules de formation (Systeme.io / WordPress) Contexte : Formateur indépendant (certifications PRINCE2, PSM I, PSPO I), je dispose de supports de formation existants (diapos, scripts, vidéos) que je so... E-learning WordPress Experience utilisateur +57 Christophe Teissier Mirai-Tech Websource Codes Castle Quentin Pollet",
       "url": "https://www.codeur.com/projects/493711-titre-amelioration-e-learning-refonte-de-modules-de-formation-sys",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -317,25 +326,16 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Automatisation du traitement des mails Il y a 12 heures En cours Moins de 500 € 71 Offres 2599 Vues Je recherche un freelance pour mettre en place une automatisation du traitement de mes e-mails professionnels. L'objectif est de pouvoir analyser les e-mails entrants, les classer automatiquement par catégorie, identifier les messages prioritaire... No code ChatGPT API +66 Ahmed Ferchichi Cédric Battedou Timothée Aubourg Ilia Dmitriev Julien Nantier",
-      "url": "https://www.codeur.com/projects/493698-automatisation-du-traitement-des-mails",
+      "title": "Construire et gérer une page de marque pour vendre sur Amazon Il y a 16 heures Ouvert Moins de 500 € 17 Offres 2633 Vues Je recherche un freelance expérimenté sur Amazon Seller Central pour lancer un premier produit de la marque CF7, avec la possibilité de lui confier ensuite d’autres références. Le produit pilote est Lean Pro Shape, un complément de nutrition spor... Marketplace Site E-commerce Marketing +12 Websource Jaroslaw Chmielewski Fabrice Rousseau Tom Wemmert Fifi-FR",
+      "url": "https://www.codeur.com/projects/493776-construire-et-gerer-une-page-de-marque-pour-vendre-sur-amazon",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
-      "score": 60,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Audit RGAA site internet Il y a 2 jours Ouvert 500 € à 1 000 € 62 Offres 7417 Vues Nous recherchons un auditeur RGAA pour notre site web. Il nous faudrait un audit pour les 4 pages de notre site plus les mentions légales et savoir quoi mettre dans la page \"accessibilité\" Pouvez-vous nous envoyer en pdf un devis détaillé. Il s'ag... Experience utilisateur WordPress Test, recette, qualification +57 Quentin Pollet AppWire Mirana Charmont Bruno Berard Mirai-Tech",
-      "url": "https://www.codeur.com/projects/493632-audit-rgaa-site-internet",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 60,
+      "score": 55,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     }
   ],
-  "candidateCount": 3,
+  "candidateCount": 4,
   "toVerifyCount": 10,
   "maxOpportunities": 30,
   "minScore": 35,
@@ -364,6 +364,29 @@
   ],
   "candidates": [
     {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Site vitrine multilingue de gestion immobilière Il y a 16 heures Ouvert 1 000 € à 10 000 € 183 Offres 4962 Vues Nous lançons une société de gestion immobilière à distance : nous nous occupons des logements de propriétaires qui vivent à l'étranger et ne peuvent pas gérer leur bien eux-mêmes. Site vitrine (phase 1) : - une page d'accueil et 7 pages de servic... Création de site internet Site clé en main CMS +178 ERALION Codes Castle Quentin Pollet Fabrice Rousseau 8DEV-fr",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/493781-site-vitrine-multilingue-de-gestion-immobiliere",
+      "extractionMethod": "anchor",
+      "score": 75,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "UX, mobile ou conversion",
+        "budget mentionne"
+      ],
+      "remoteOnly": true,
+      "remoteStatus": "remote",
+      "remoteReason": "teletravail explicite dans la mission",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site vitrine multilingue de gestion immobilière\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493781-site-vitrine-multilingue-de-gestion-immobiliere"
+    },
+    {
       "source": "Freelancer - remote full stack web developer",
       "sourceUrl": "https://www.freelancer.com/jobs/website-development",
       "platform": "freelancer",
@@ -391,7 +414,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche développeur Il y a 6 heures Ouvert Moins de 500 € 42 Offres 1776 Vues Jeune entreprise tech de Conakry, filiale de JLK Holding, nous cherchons un développeur freelance avec 1 à 2 ans d'expérience, à distance et quelques jours par mois. Il concevra et développera une application financière a la fois web et mobile qui... Développement spécifique Application mobile Full-stack +37 Captain_Submit Yassine Ait Touijar Websource Quentin Pollet Stéphane Bieber",
+      "title": "Recherche développeur Il y a 1 jour Ouvert Moins de 500 € 46 Offres 6346 Vues Jeune entreprise tech de Conakry, filiale de JLK Holding, nous cherchons un développeur freelance avec 1 à 2 ans d'expérience, à distance et quelques jours par mois. Il concevra et développera une application financière a la fois web et mobile qui... Développement spécifique Application mobile Full-stack +41 Captain_Submit Yassine Ait Touijar Websource Codes Castle Quentin Pollet",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/493726-recherche-developpeur",
@@ -414,7 +437,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche partenaire en communication digitale, SEO et prospection Il y a 5 heures Ouvert Moins de 500 € 32 Offres 1072 Vues Recherche partenaire en communication digitale, SEO et prospection – Univers du bien-être et de la spiritualité – Échange de prestations possible – Collaboration à distance Bonjour! Je suis thérapeute énergétique. Je souhaite développer mon act... Communication SEO / GEO Prospection commerciale +27 Arthur D'hausen Websource Landry Caleyron ORBITIS Maxime Mendiboure",
+      "title": "Recherche partenaire en communication digitale, SEO et prospection Il y a 1 jour Ouvert Moins de 500 € 36 Offres 3956 Vues Recherche partenaire en communication digitale, SEO et prospection – Univers du bien-être et de la spiritualité – Échange de prestations possible – Collaboration à distance Bonjour! Je suis thérapeute énergétique. Je souhaite développer mon act... Communication SEO / GEO Prospection commerciale +31 Arthur D'hausen Younicom Websource Landry Caleyron ORBITIS",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/493729-recherche-partenaire-en-communication-digitale-seo-et-prospection",
@@ -438,7 +461,80 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Finalisation et mise en ligne d’un site vitrine HTML/CSS Il y a 5 heures Ouvert 500 € à 1 000 € 135 Offres 1894 Vues Recherche un développeur web expérimenté pour finaliser et mettre en production un nouveau site vitrine. Le site est déjà réalisé : 8 pages HTML, CSS organisé en feuilles de style communes et spécifiques, JavaScript, adaptation responsive et élém... CSS, HTML, XML Création de site internet Integration HTML +130 ERALION Quentin Pollet Thierry Daudier Sanchuthan Jeyarajah Reda Aourag",
+      "title": "Site ecommerce Il y a 3 heures Ouvert 500 € à 1 000 € 27 Offres 1355 Vues Le porteur du projet souhaite lancer une activité de vente en ligne (e-commerce) à destination des consommateurs africains. Pour cela, il a besoin d’une boutique en ligne complète, comparable dans son fonctionnement à une boutique Shopify, mais ad... Site E-commerce Système de paiement Création de site internet +22 Fabien Berthelet 8DEV-fr Simon Cambier Jean-François Ferraille Adam Rotard",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/493814-site-ecommerce",
+      "extractionMethod": "anchor",
+      "score": 100,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "automation, paiement ou integration",
+        "profil TPE/local",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site ecommerce\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493814-site-ecommerce"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Refonte ergonomie et visuel site vitrine SaaS + pages légales Il y a 8 heures Ouvert 500 € à 1 000 € 78 Offres 2582 Vues Bonjour, Je suis boulanger-pâtissier et fondateur de Proval, un logiciel de gestion pour boulangeries artisanales (planning RH, HACCP, recettes et coûts de revient, scan de factures). Je cherche un freelance pour rendre le site vitrine plus profe... Web design Migration ou refonte de site Experience utilisateur +73 Quentin Pollet Mohamed Khlifi Thibault Monteiro Mathis Dufour agence-otalone",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/493799-refonte-ergonomie-et-visuel-site-vitrine-saas-pages-legales",
+      "extractionMethod": "anchor",
+      "score": 100,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "profil TPE/local",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Refonte ergonomie et visuel site vitrine SaaS + pages légales\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493799-refonte-ergonomie-et-visuel-site-vitrine-saas-pages-legales"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Https://www.revid.ai/fr/category/fruit avec abonnement site plus clair Il y a 18 heures Ouvert Moins de 500 € 61 Offres 3224 Vues https://www.revid.ai/fr/category/fruit je voudrais un site comme dans le lien avec un abonnement différent présenter dans le sites Avec un abonnement tarifaire avec des limites de videos pars mois Exemples 29.90 euro pour 15 videos pars mois et ... SaaS Création de site internet Système de paiement +56 Corinne Montarras genialpro Captain_Submit Agency Web Design Mirai-Tech",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/493772-https-www-revid-ai-fr-category-fruit-avec-abonnement-site-plus-clair",
+      "extractionMethod": "anchor",
+      "score": 100,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "automation, paiement ou integration",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Https://www.revid.ai/fr/category/fruit avec abonnement site plus clair\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493772-https-www-revid-ai-fr-category-fruit-avec-abonnement-site-plus-clair"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Finalisation et mise en ligne d’un site vitrine HTML/CSS Il y a 1 jour En cours 500 € à 1 000 € 160 Offres 6244 Vues Recherche un développeur web expérimenté pour finaliser et mettre en production un nouveau site vitrine. Le site est déjà réalisé : 8 pages HTML, CSS organisé en feuilles de style communes et spécifiques, JavaScript, adaptation responsive et élém... CSS, HTML, XML Création de site internet Integration HTML +155 ERALION Quentin Pollet Thierry Daudier Sanchuthan Jeyarajah Reda Aourag",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/493730-finalisation-et-mise-en-ligne-d-un-site-vitrine-html-css",
@@ -454,7 +550,7 @@
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Finalisation et mise en ligne d’un site vitrine HTML/CSS\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493730-finalisation-et-mise-en-ligne-d-un-site-vitrine-html-css"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Finalisation et mise en ligne d’un site vitrine HTML/CSS En cours 500 € à 1 000 €\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493730-finalisation-et-mise-en-ligne-d-un-site-vitrine-html-css"
     },
     {
       "source": "Codeur - remote full stack web developer",
@@ -462,7 +558,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Création d'un site e-commerce professionnel pour une boutique de mode Il y a 11 heures En cours 500 € à 1 000 € 99 Offres 3210 Vues Création d'un site e-commerce professionnel pour une boutique de mode Je possède une grande boutique physique spécialisée dans la mode et je souhaite développer ma présence en ligne grâce à un site e-commerce moderne, élégant et professionnel. M... Site E-commerce Création de site internet Web design +94 ERALION Germain Fardoux Codes Castle Quentin Pollet Magicien Duweb",
+      "title": "Création d'un site e-commerce professionnel pour une boutique de mode Il y a 2 jours En cours 500 € à 1 000 € 99 Offres 6645 Vues Création d'un site e-commerce professionnel pour une boutique de mode Je possède une grande boutique physique spécialisée dans la mode et je souhaite développer ma présence en ligne grâce à un site e-commerce moderne, élégant et professionnel. M... Site E-commerce Création de site internet Web design +94 ERALION Germain Fardoux Codes Castle Quentin Pollet Magicien Duweb",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/493705-creation-d-un-site-e-commerce-professionnel-pour-une-boutique-de-mode",
@@ -482,75 +578,27 @@
       "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Création d'un site e-commerce professionnel pour une boutique de mode En cours 500 € à 1 000 €\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493705-creation-d-un-site-e-commerce-professionnel-pour-une-boutique-de-mode"
     },
     {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Application de réservation et de suivi de prestations Il y a 16 heures Ouvert 1 000 € à 10 000 € 147 Offres 4958 Vues Nous souhaitons créer une application accessible sur ordinateur et sur smartphone. Elle doit permettre à un client professionnel de réserver une prestation ponctuelle, de formuler un besoin récurrent ou de demander un devis pour un chantier compor... Application mobile Création de site internet Full-stack +142 Websource 8DEV-fr Dan Salczer Simon Cambier JUNR",
+      "title": "Perfume Store E-commerce Website Development",
       "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493686-application-de-reservation-et-de-suivi-de-prestations",
-      "extractionMethod": "anchor",
-      "score": 100,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "profil full-stack/platform",
-        "UX, mobile ou conversion",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Application de réservation et de suivi de prestations\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493686-application-de-reservation-et-de-suivi-de-prestations"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Déploiement d’une web-app existante avec gestion de licences B2B (CFA) Il y a 14 heures Ouvert 500 € à 1 000 € 116 Offres 3728 Vues J’ai développé une application web d’accompagnement à la recherche d’alternance et d’emploi (Ambassador Project), actuellement sous forme d’un fichier HTML/CSS/JavaScript autonome (avec localStorage). Je souhaite la mettre en production et la tra... Développement spécifique SaaS Full-stack +111 Yatma Gueye Dan Salczer Thibault Monteiro Captain_Submit Beyond_The_Brackets",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493693-deploiement-d-une-web-app-existante-avec-gestion-de-licences-b2b-cfa",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/web-development/perfume-store-commerce-website",
       "extractionMethod": "anchor",
       "score": 95,
       "fit": "high",
       "reasons": [
-        "profil full-stack/platform",
-        "DevOps, CI/CD ou deploiement",
-        "SEO ou visibilite locale",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Déploiement d’une web-app existante avec gestion de licences B2B (CFA)\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493693-deploiement-d-une-web-app-existante-avec-gestion-de-licences-b2b-cfa"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Développeur(se) full-stack senior (Next.js, TypeScript, Supabase) Il y a 21 heures Ouvert 1 000 € à 10 000 € 79 Offres 6294 Vues Développeur(se) full-stack senior freelance (Next.js, TypeScript, Supabase), SaaS finance pour l'Afrique, avec possibilité d'association Le projet est une plateforme de gestion financière pour les PME africaines, en commençant par la Guinée. Elle... Full-stack SaaS Développement spécifique +74 Codes Castle 8DEV-fr Thierry Daudier Dan Salczer Simon Cambier",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493689-developpeur-se-full-stack-senior-next-js-typescript-supabase",
-      "extractionMethod": "anchor",
-      "score": 90,
-      "fit": "high",
-      "reasons": [
         "besoin site/refonte",
         "profil full-stack/platform",
-        "budget mentionne"
+        "profil TPE/local"
       ],
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Développeur(se) full-stack senior (Next.js, TypeScript, Supabase)\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493689-developpeur-se-full-stack-senior-next-js-typescript-supabase"
+      "proposalDraft": "Hi,\n\nI saw your project \"Perfume Store E-commerce Website Development\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-development/perfume-store-commerce-website"
     },
     {
       "source": "Freelancer - remote full stack web developer",
@@ -580,24 +628,22 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Site e-commerce, Print on Demand, personnalisation et automatisation Il y a 2 jours Ouvert Moins de 500 € 70 Offres 7032 Vues Pour le lancement de ma marque e-commerce spécialisée dans les produits personnalisables, je recherche un freelance expert Shopify pour finaliser une boutique existante et mettre en place les fonctionnalités techniques nécessaires à sa commerciali... Shopify Site E-commerce Dropshipping +65 Websource Quentin Pollet Christophe Teissier Maxence Damarey Codes Castle",
+      "title": "Refonte de carlosketohou.com et création d'un autre portofolio Il y a 14 heures Ouvert Moins de 500 € 86 Offres 3338 Vues Je souhaite faire réaliser deux projets web. Refonte de carlosketohou.com : un site moderne, clair et adapté au mobile, qui présente mon parcours, mes activités et mes publications. Portfolio complet pour une femme d'affaires : un site vitrine ha... Migration ou refonte de site Création de site internet Web design +81 ERALION Quentin Pollet MVaertan LaFactoryInc Corinne Montarras",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493647-site-e-commerce-print-on-demand-personnalisation-et-automatisation",
+      "url": "https://www.codeur.com/projects/493780-refonte-de-carlosketohou-com-et-creation-d-un-autre-portofolio",
       "extractionMethod": "anchor",
-      "score": 80,
+      "score": 75,
       "fit": "high",
       "reasons": [
-        "profil full-stack/platform",
-        "automation, paiement ou integration",
-        "profil TPE/local",
-        "besoin court terme",
+        "besoin site/refonte",
+        "UX, mobile ou conversion",
         "budget mentionne"
       ],
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site e-commerce, Print on Demand, personnalisation et automatisation\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493647-site-e-commerce-print-on-demand-personnalisation-et-automatisation"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Refonte de carlosketohou.com et création d'un autre portofolio\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493780-refonte-de-carlosketohou-com-et-creation-d-un-autre-portofolio"
     },
     {
       "source": "Codeur - remote full stack web developer",
@@ -605,10 +651,10 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Freelance SEO Shopify pour COSYUP – rémunération à la performance Il y a 14 heures Ouvert Moins de 500 € 38 Offres 2410 Vues COSYUP recherche un freelance SEO spécialisé en e-commerce pour développer la visibilité de sa boutique Shopify, cosyup.net, qui vend des radiateurs électriques et des sèche-serviettes. La mission comprend un audit de la boutique, un plan d’act... SEO / GEO Shopify Site E-commerce +33 Lucas Ollivier Christophe Teissier Quentin Pollet Magicien Duweb Advency_Media",
+      "title": "Cherche développeur Il y a 24 heures Ouvert Moins de 500 € 67 Offres 3824 Vues Bonjour, je suis Moutou Cédric Gildas, fondateur du Bon Samaritain, une boutique en ligne gabonaise (achat et vente, local, national et international). J'ai un prototype fonctionnel (site et application web installable) et un cahier des charges co... Site E-commerce Marketplace Développement spécifique +62 akata_goavana Codes Castle Quentin Pollet Virginie Bootz minuitagency",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493692-freelance-seo-shopify-pour-cosyup-remuneration-a-la-performance",
+      "url": "https://www.codeur.com/projects/493746-https-claude-ai-code-artifact-fef94c51-7180-45ba-8955-a726bf72d336",
       "extractionMethod": "anchor",
       "score": 75,
       "fit": "high",
@@ -621,30 +667,7 @@
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Freelance SEO Shopify pour COSYUP – rémunération à la performance\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493692-freelance-seo-shopify-pour-cosyup-remuneration-a-la-performance"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Site web rencontre cams.... Il y a 3 jours Ouvert Moins de 500 € 37 Offres 8450 Vues Je veux créer un site Studio Privat, pour rencontres et échanges entre adultes de plus de 18 ans, avec un fonctionnement similaire à Ventaculotte, mais en version Studio Privat. C'est-à-dire : un site simple, avec profils, messagerie et mise en r... Création de site internet +32 soqabee Codes Castle Virginie Bootz Jaroslaw Chmielewski Eric Theret",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/493598-site-web-rencontre-cams",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "UX, mobile ou conversion",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site web rencontre cams....\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493598-site-web-rencontre-cams"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Cherche développeur\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/493746-https-claude-ai-code-artifact-fef94c51-7180-45ba-8955-a726bf72d336"
     },
     {
       "source": "Freelancer - remote full stack web developer",
@@ -652,10 +675,10 @@
       "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "SEO & Growth Marketing Specialist &ndash; North American Matchmaking Website",
+      "title": "Wheelchair Website Design and SEO",
       "description": "",
       "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/seo/seo-growth-marketing-specialist-north",
+      "url": "https://www.freelancer.com/projects/web-design/wheelchair-website-design-seo",
       "extractionMethod": "anchor",
       "score": 75,
       "fit": "high",
@@ -666,7 +689,7 @@
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"SEO & Growth Marketing Specialist &ndash; North American Matchmaking Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/seo/seo-growth-marketing-specialist-north"
+      "proposalDraft": "Hi,\n\nI saw your project \"Wheelchair Website Design and SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/wheelchair-website-design-seo"
     }
   ],
   "errors": []
