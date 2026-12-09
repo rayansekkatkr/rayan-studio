@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-08T20:14:41.183Z",
+  "runAt": "2026-12-09T23:20:03.093Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,13 +149,13 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 263,
-  "scoredCandidateCount": 80,
+  "scannedOpportunities": 250,
+  "scoredCandidateCount": 75,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 78,
+  "remoteRejectedCount": 73,
   "remoteRejected": [
     {
-      "title": "Création de site web shopify Il y a 7 heures Ouvert Moins de 500 € 99 Offres 2759 Vues Nous sommes une animalerie en ligne spécialisée dans l'univers du chien et du chat. Notre marque possède un univers coloré, fun, dynamique moderne et naturel, tout en conservant une image professionnelle et qualitative. Nous souhaitons faire évol... Shopify Site E-commerce Web design +94 Quentin Pollet Magicien Duweb Thibault Monteiro ceciliadp Alexandre Cooreman",
+      "title": "Création de site web shopify Il y a 1 jour Ouvert Moins de 500 € 111 Offres 7759 Vues Nous sommes une animalerie en ligne spécialisée dans l'univers du chien et du chat. Notre marque possède un univers coloré, fun, dynamique moderne et naturel, tout en conservant une image professionnelle et qualitative. Nous souhaitons faire évol... Shopify Site E-commerce Web design +106 Quentin Pollet Magicien Duweb Thibault Monteiro ceciliadp Alexandre Cooreman",
       "url": "https://www.codeur.com/projects/494166-creation-de-site-web-shopify",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -164,7 +164,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Site WordPress/WooCommerce pour un artisan plombier Il y a 9 heures Ouvert 1 000 € à 10 000 € 129 Offres 3912 Vues Site WordPress/WooCommerce pour un artisan plombier, avec formulaire de qualification et chatbot IA (n8n) Artisan plombier en Île-de-France. Nous cherchons un devis au forfait pour : maquettes Figma (11 pages, mobile et desktop) validées avant tou... WordPress WooCommerce Site E-commerce +124 Fabien Berthelet Germain Fardoux Quentin Pollet Dan Salczer Simon Cambier",
+      "title": "Site WordPress/WooCommerce pour un artisan plombier Il y a 1 jour Ouvert 1 000 € à 10 000 € 141 Offres 9543 Vues Site WordPress/WooCommerce pour un artisan plombier, avec formulaire de qualification et chatbot IA (n8n) Artisan plombier en Île-de-France. Nous cherchons un devis au forfait pour : maquettes Figma (11 pages, mobile et desktop) validées avant tou... WordPress WooCommerce Site E-commerce +136 Fabien Berthelet Germain Fardoux Quentin Pollet Dan Salczer Simon Cambier",
       "url": "https://www.codeur.com/projects/494163-site-wordpress-woocommerce-pour-un-artisan-plombier",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -173,7 +173,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche un développeur en E-commerce Il y a 9 heures Ouvert Moins de 500 € 103 Offres 2420 Vues Je recherche un webmaster freelance pour reprendre et finaliser deux sites internet actuellement en cours de création. Je souhaite également une collaboration sur le long terme pour assurer leur maintenance, leurs mises à jour et leur optimisatio... Shopify Site E-commerce Gestion site web +98 Germain Fardoux Magicien Duweb Thibault Monteiro ceciliadp Ali Boutaleb",
+      "title": "Recherche un développeur en E-commerce Il y a 1 jour Ouvert Moins de 500 € 111 Offres 5764 Vues Je recherche un webmaster freelance pour reprendre et finaliser deux sites internet actuellement en cours de création. Je souhaite également une collaboration sur le long terme pour assurer leur maintenance, leurs mises à jour et leur optimisatio... Shopify Site E-commerce Gestion site web +106 Germain Fardoux Magicien Duweb Thibault Monteiro ceciliadp Ali Boutaleb",
       "url": "https://www.codeur.com/projects/494159-recherche-un-developpeur-en-e-commerce",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -182,7 +182,7 @@
       "remoteReason": "mention sur site ou presentiel"
     },
     {
-      "title": "Site Shopify Il y a 1 jour Ouvert 500 € à 1 000 € 115 Offres 6258 Vues Je recherche un développeur Shopify pour créer une boutique e-commerce classique, moderne et responsive. Prestations attendues : - Installation et configuration de Shopify - Personnalisation d’un thème existant (Dawn ou équivalent) - Création de ... Shopify Site E-commerce Création de site internet +110 Codes Castle Quentin Pollet Magicien Duweb Dan Salczer Mohamed Khlifi",
+      "title": "Site Shopify Il y a 2 jours Ouvert 500 € à 1 000 € 117 Offres 8449 Vues Je recherche un développeur Shopify pour créer une boutique e-commerce classique, moderne et responsive. Prestations attendues : - Installation et configuration de Shopify - Personnalisation d’un thème existant (Dawn ou équivalent) - Création de ... Shopify Site E-commerce Création de site internet +112 Codes Castle Quentin Pollet Magicien Duweb Dan Salczer Mohamed Khlifi",
       "url": "https://www.codeur.com/projects/494127-site-shopify",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -200,8 +200,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Website & E-commerce Store Design",
-      "url": "https://www.freelancer.com/projects/css/website-commerce-store-design",
+      "title": "Build B2B/B2C E-Commerce Platform",
+      "url": "https://www.freelancer.com/projects/website-development/build-commerce-platform",
       "platform": "freelancer",
       "source": "Freelancer - remote full stack web developer",
       "score": 95,
@@ -209,8 +209,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "E-Commerce Website for Physical Goods",
-      "url": "https://www.freelancer.com/projects/woocommerce/commerce-website-for-physical-goods-40851596",
+      "title": "Website & E-commerce Store Design",
+      "url": "https://www.freelancer.com/projects/css/website-commerce-store-design",
       "platform": "freelancer",
       "source": "Freelancer - remote full stack web developer",
       "score": 95,
@@ -236,31 +236,58 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Création d'un site avec page de vente Il y a 9 heures Ouvert 1 000 € à 10 000 € 168 Offres 3679 Vues Bonjour Je suis plombier chauffagiste et je lance une activité de conseil et diagnostic à distance, en visioconférence, pour des particuliers. Je cherche un freelance pour créer mon site et m'accompagner dans la gestion de celui-ci. Ce dont j'... Création de site internet Site clé en main Système de paiement +163 Codes Castle Quentin Pollet Dan Salczer Ambre Gravot Simon Cambier",
+      "title": "Redesign website",
+      "url": "https://www.freelancer.com/projects/frontend-development/redesign-website",
+      "platform": "freelancer",
+      "source": "Freelancer - remote devops deployment",
+      "score": 85,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Site internet. GMB. Réferencement SEO GEO Il y a 10 heures Ouvert Moins de 500 € 94 Offres 2829 Vues Recherche freelance création de sites web & SEO local – Collaboration long terme Bonjour, Je suis à la recherche d'un développeur web freelance ou spécialiste SEO souhaitant développer son activité à travers une collaboration sur le long terme. ... SEO / GEO Création de site internet Référencement, liens +89 Jordan Baron Julien Hopic Olivier Dury Arthur D'hausen Stefano Agbagla",
+      "url": "https://www.codeur.com/projects/494221-site-internet-gmb-referencement-seo-geo",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 80,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Création d'un site vitrine professionnel – Coiffure à domicile Il y a 11 heures Ouvert 500 € à 1 000 € 196 Offres 3667 Vues Je recherche un développeur web freelance pour réaliser un site vitrine moderne, élégant et professionnel pour une activité de coiffure à domicile. L'objectif est de développer ma visibilité sur Internet, présenter mes prestations et permettre au... Création de site internet Site clé en main Web design +191 Younicom Quentin Pollet Magicien Duweb MVaertan Dan Salczer",
+      "url": "https://www.codeur.com/projects/494220-creation-d-un-site-vitrine-professionnel-coiffure-a-domicile",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 80,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Formateur pour animer 4J à distance sur Active Directory & EntraID Il y a 10 heures Ouvert 200 à 500 €/jour 7 Offres 1813 Vues Je recherche un formateur / consultant-formateur expert Microsoft Entra ID (ex Azure AD) pour animer une formation de 4 jours (28h) À DISTANCE, en français : « Microsoft Entra ID, administration des identités cloud et hybrides ». Compétences indi... Formation Admin système, sécurité Sécurité +2 Titouan Renard aleph-informatique Jean-François Ferraille martine75020 Tom_Weisz",
+      "url": "https://www.codeur.com/projects/494217-formateur-pour-animer-4j-a-distance-sur-active-directory-entraid",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "hybrid",
+      "remoteReason": "mission hybride, presence a confirmer"
+    },
+    {
+      "title": "Site internet avec boutique et espaces membres Il y a 11 heures Ouvert 10 000 € et plus 160 Offres 3665 Vues ACCOMPAGNEMENT - Un chef de projet joignable par téléphone et en réunion - Avant le projet : définition des fonctionnalités, choix techniques, parcours des visiteurs - Pendant : points d'avancement, réponses aux questions techniques, formation de ... Création de site internet CMS Développement spécifique +155 Mirai-Tech Younicom Stéphane Bieber Dan Salczer Ambre Gravot",
+      "url": "https://www.codeur.com/projects/494219-site-internet-avec-boutique-et-espaces-membres",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Création d'un site avec page de vente Il y a 1 jour Ouvert 1 000 € à 10 000 € 197 Offres 8403 Vues Bonjour Je suis plombier chauffagiste et je lance une activité de conseil et diagnostic à distance, en visioconférence, pour des particuliers. Je cherche un freelance pour créer mon site et m'accompagner dans la gestion de celui-ci. Ce dont j'... Création de site internet Site clé en main Système de paiement +192 Codes Castle Quentin Pollet Dan Salczer Ambre Gravot Simon Cambier",
       "url": "https://www.codeur.com/projects/494162-creation-d-un-site-avec-page-de-vente",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 75,
       "remoteStatus": "onsite",
       "remoteReason": "mention sur site ou presentiel"
-    },
-    {
-      "title": "Recherche freelance en communication digitale pour accompagner le lanc Il y a 1 jour Ouvert 500 € à 1 000 € 45 Offres 4089 Vues Bonjour, Je travaille actuellement sur le développement d'une application dont le lancement est prévu prochainement. Je souhaite dès maintenant préparer sa stratégie de communication afin d'assurer une bonne visibilité dès sa mise en ligne. Je rec... Communication Community management Marketing +40 Nadia-Anastasia Léonard Lambert Camille Gruber Younicom Advency_Media",
-      "url": "https://www.codeur.com/projects/494097-recherche-freelance-en-communication-digitale-pour-accompagner-le-lanc",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 75,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Professional Website Redesign with SEO",
-      "url": "https://www.freelancer.com/projects/web-design/professional-website-redesign-with-seo",
-      "platform": "freelancer",
-      "source": "Freelancer - remote full stack web developer",
-      "score": 75,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
     },
     {
       "title": "Local Services Website Design",
@@ -290,16 +317,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Automatisation de prospection B2B par IA avec intégration CRM Il y a 3 heures Ouvert 1 000 € à 10 000 € 71 Offres 1488 Vues Nous sommes une TPE française de 7 personnes, spécialisée dans la distribution B2B d'objets publicitaires et de textiles personnalisés. Nous recherchons un freelance expérimenté en automatisation et IA pour concevoir et déployer notre propre systè... Prospection commerciale CRM ChatGPT +66 Mohamed Khlifi Landry Caleyron Akrem Baroudi Emile Chalmé Thibault Collard-Bovy",
-      "url": "https://www.codeur.com/projects/494186-automatisation-de-prospection-b2b-par-ia-avec-integration-crm",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 70,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Mise en page de tableaux sur gabarits Print-on-Demand (casquettes… Il y a 11 heures Ouvert Moins de 500 € 38 Offres 1961 Vues Phase 1 — Mise en page des casquettes (étape prioritaire) : Placer mes photos haute définition de tableaux sur le gabarit (template) d'une application de Print-on-Demand type POPCUSTOMS ou Merchize (en respectant le cadrage avant/visière et les ma... Mise en page Site E-commerce Print (flyer, plaquette, affiche...) +33 Anthony Gutowski Jérémie Pleis Quentin Pollet Fuznet Simon Cambier",
+      "title": "Mise en page de tableaux sur gabarits Print-on-Demand (casquettes… Il y a 1 jour En cours Moins de 500 € 43 Offres 4083 Vues Phase 1 — Mise en page des casquettes (étape prioritaire) : Placer mes photos haute définition de tableaux sur le gabarit (template) d'une application de Print-on-Demand type POPCUSTOMS ou Merchize (en respectant le cadrage avant/visière et les ma... Mise en page Site E-commerce Print (flyer, plaquette, affiche...) +38 Anthony Gutowski Jérémie Pleis Vanessa-Ravel Quentin Pollet Virginie Bootz",
       "url": "https://www.codeur.com/projects/494147-mise-en-page-de-tableaux-sur-gabarits-print-on-demand-casquettes",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -308,26 +326,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Mettre une ia sur ma boutique en ligne pour optimiser Il y a 14 heures En cours Moins de 500 € 97 Offres 4149 Vues Recherche développeur spécialisé en intelligence artificielle – WordPress / WooCommerce 1. Présentation du projet Je recherche un développeur spécialisé en intelligence artificielle, WordPress et WooCommerce pour mettre en place un véritable ass... WordPress WooCommerce ChatGPT +92 Christiane Cicatello Julien Hopic Lucas Ollivier Arthur D'hausen Valentin Kim",
+      "title": "Mettre une ia sur ma boutique en ligne pour optimiser Il y a 1 jour En cours Moins de 500 € 97 Offres 7377 Vues Recherche développeur spécialisé en intelligence artificielle – WordPress / WooCommerce 1. Présentation du projet Je recherche un développeur spécialisé en intelligence artificielle, WordPress et WooCommerce pour mettre en place un véritable ass... WordPress WooCommerce ChatGPT +92 Christiane Cicatello Julien Hopic Lucas Ollivier Arthur D'hausen Valentin Kim",
       "url": "https://www.codeur.com/projects/494142-mettre-une-ia-sur-ma-boutique-en-ligne-pour-optimiser",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 70,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Site et application E-commerce Il y a 19 heures Ouvert Moins de 500 € 68 Offres 4847 Vues Recherche d'un développeur expérimenté – Diagnostic et résolution de problèmes sur une application mobile et un site e-commerce Projet : Abdoul Express (abdoulexpress.com) Je suis actuellement à la recherche d'un développeur professionnel ayant ... Flutter Application mobile Site E-commerce +63 Thierry Daudier Julien Hopic Anthony Gutowski Hervé Yvis Yatma Gueye",
-      "url": "https://www.codeur.com/projects/494137-site-et-application-e-commerce",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 70,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Commercial B2B freelance – Vente d’abonnements SaaS BTP (H/F) Il y a 1 jour Ouvert 500 € à 1 000 € 8 Offres 3838 Vues Après plusieurs années dans le bâtiment, j’ai créé un logiciel de suivi de chantier destiné aux TPE et PME du BTP. Déjà disponible par abonnement, il centralise les plans, les photos et les rapports, et permet de comparer les heures réellement pas... Prospection commerciale Communication +3 Thierry Daudier Jônatas Silva Websource Advency_Media Romeo Tigoue",
-      "url": "https://www.codeur.com/projects/494110-commercial-b2b-freelance-vente-d-abonnements-saas-btp-h-f",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 70,
@@ -369,7 +369,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Expert acquisition e-commerce B2C Il y a 4 heures Ouvert 1 000 € à 10 000 € 15 Offres 1153 Vues Mission freelance · Télétravail depuis Madagascar Collaboration récurrente, sur une base mensuelle. Commission si l’objectif de chiffre d’affaires est atteint Amsterdam Quality, boutique en ligne spécialisée dans le CBD et les accessoires, recher... Marketing Emailing SEM +10 Hugo Battoue Fuznet Lucas Kacem De Vincenzi Cindy Sindija Berzina Axel Gouet",
+      "title": "Expert acquisition e-commerce B2C Il y a 1 jour Ouvert 1 000 € à 10 000 € 24 Offres 4980 Vues Mission freelance · Télétravail depuis Madagascar Collaboration récurrente, sur une base mensuelle. Commission si l’objectif de chiffre d’affaires est atteint Amsterdam Quality, boutique en ligne spécialisée dans le CBD et les accessoires, recher... Marketing Emailing SEM +19 Hugo Battoue Fabrice Rousseau Fuznet Lucas Kacem De Vincenzi Cindy Sindija Berzina",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494178-expert-acquisition-e-commerce-b2c",
@@ -415,7 +415,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Création de site web shopify Il y a 7 heures Ouvert Moins de 500 € 99 Offres 2759 Vues Nous sommes une animalerie en ligne spécialisée dans l'univers du chien et du chat. Notre marque possède un univers coloré, fun, dynamique moderne et naturel, tout en conservant une image professionnelle et qualitative. Nous souhaitons faire évol... Shopify Site E-commerce Web design +94 Quentin Pollet Magicien Duweb Thibault Monteiro ceciliadp Alexandre Cooreman",
+      "title": "Création de site web shopify Il y a 1 jour Ouvert Moins de 500 € 111 Offres 7759 Vues Nous sommes une animalerie en ligne spécialisée dans l'univers du chien et du chat. Notre marque possède un univers coloré, fun, dynamique moderne et naturel, tout en conservant une image professionnelle et qualitative. Nous souhaitons faire évol... Shopify Site E-commerce Web design +106 Quentin Pollet Magicien Duweb Thibault Monteiro ceciliadp Alexandre Cooreman",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494166-creation-de-site-web-shopify",
@@ -439,7 +439,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Site WordPress/WooCommerce pour un artisan plombier Il y a 9 heures Ouvert 1 000 € à 10 000 € 129 Offres 3912 Vues Site WordPress/WooCommerce pour un artisan plombier, avec formulaire de qualification et chatbot IA (n8n) Artisan plombier en Île-de-France. Nous cherchons un devis au forfait pour : maquettes Figma (11 pages, mobile et desktop) validées avant tou... WordPress WooCommerce Site E-commerce +124 Fabien Berthelet Germain Fardoux Quentin Pollet Dan Salczer Simon Cambier",
+      "title": "Site WordPress/WooCommerce pour un artisan plombier Il y a 1 jour Ouvert 1 000 € à 10 000 € 141 Offres 9543 Vues Site WordPress/WooCommerce pour un artisan plombier, avec formulaire de qualification et chatbot IA (n8n) Artisan plombier en Île-de-France. Nous cherchons un devis au forfait pour : maquettes Figma (11 pages, mobile et desktop) validées avant tou... WordPress WooCommerce Site E-commerce +136 Fabien Berthelet Germain Fardoux Quentin Pollet Dan Salczer Simon Cambier",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494163-site-wordpress-woocommerce-pour-un-artisan-plombier",
@@ -464,7 +464,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Site Shopify Il y a 1 jour Ouvert 500 € à 1 000 € 115 Offres 6258 Vues Je recherche un développeur Shopify pour créer une boutique e-commerce classique, moderne et responsive. Prestations attendues : - Installation et configuration de Shopify - Personnalisation d’un thème existant (Dawn ou équivalent) - Création de ... Shopify Site E-commerce Création de site internet +110 Codes Castle Quentin Pollet Magicien Duweb Dan Salczer Mohamed Khlifi",
+      "title": "Site Shopify Il y a 2 jours Ouvert 500 € à 1 000 € 117 Offres 8449 Vues Je recherche un développeur Shopify pour créer une boutique e-commerce classique, moderne et responsive. Prestations attendues : - Installation et configuration de Shopify - Personnalisation d’un thème existant (Dawn ou équivalent) - Création de ... Shopify Site E-commerce Création de site internet +112 Codes Castle Quentin Pollet Magicien Duweb Dan Salczer Mohamed Khlifi",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494127-site-shopify",
@@ -512,6 +512,29 @@
       "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
+      "title": "Build B2B/B2C E-Commerce Platform",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/website-development/build-commerce-platform",
+      "extractionMethod": "anchor",
+      "score": 95,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "profil TPE/local"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Build B2B/B2C E-Commerce Platform\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/website-development/build-commerce-platform"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
       "title": "Website & E-commerce Store Design",
       "description": "",
       "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
@@ -528,29 +551,6 @@
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
       "proposalDraft": "Hi,\n\nI saw your project \"Website & E-commerce Store Design\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/css/website-commerce-store-design"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "E-Commerce Website for Physical Goods",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/woocommerce/commerce-website-for-physical-goods-40851596",
-      "extractionMethod": "anchor",
-      "score": 95,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "profil full-stack/platform",
-        "profil TPE/local"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"E-Commerce Website for Physical Goods\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/woocommerce/commerce-website-for-physical-goods-40851596"
     },
     {
       "source": "Freelancer - remote full stack web developer",
@@ -598,50 +598,49 @@
       "proposalDraft": "Hi,\n\nI saw your project \"Copyright Claims Submission Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/api-developmet/copyright-claims-submission-website"
     },
     {
+      "source": "Freelancer - remote devops deployment",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-management",
+      "platform": "freelancer",
+      "searchQuery": "remote devops deployment",
+      "remoteGuaranteed": false,
+      "title": "Redesign website",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Management Jobs. Find $$$ Website Management Jobs or hire a Website Manager to bid on your Website Management Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/frontend-development/redesign-website",
+      "extractionMethod": "anchor",
+      "score": 85,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Redesign website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/frontend-development/redesign-website"
+    },
+    {
       "source": "Codeur - remote full stack web developer",
       "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche freelance en communication digitale pour accompagner le lanc Il y a 1 jour Ouvert 500 € à 1 000 € 45 Offres 4089 Vues Bonjour, Je travaille actuellement sur le développement d'une application dont le lancement est prévu prochainement. Je souhaite dès maintenant préparer sa stratégie de communication afin d'assurer une bonne visibilité dès sa mise en ligne. Je rec... Communication Community management Marketing +40 Nadia-Anastasia Léonard Lambert Camille Gruber Younicom Advency_Media",
+      "title": "Site internet. GMB. Réferencement SEO GEO Il y a 10 heures Ouvert Moins de 500 € 94 Offres 2829 Vues Recherche freelance création de sites web & SEO local – Collaboration long terme Bonjour, Je suis à la recherche d'un développeur web freelance ou spécialiste SEO souhaitant développer son activité à travers une collaboration sur le long terme. ... SEO / GEO Création de site internet Référencement, liens +89 Jordan Baron Julien Hopic Olivier Dury Arthur D'hausen Stefano Agbagla",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494097-recherche-freelance-en-communication-digitale-pour-accompagner-le-lanc",
+      "url": "https://www.codeur.com/projects/494221-site-internet-gmb-referencement-seo-geo",
       "extractionMethod": "anchor",
-      "score": 75,
+      "score": 80,
       "fit": "high",
       "reasons": [
-        "DevOps, CI/CD ou deploiement",
+        "besoin site/refonte",
         "SEO ou visibilite locale",
-        "besoin court terme",
         "budget mentionne"
       ],
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Recherche freelance en communication digitale pour accompagner le lanc\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494097-recherche-freelance-en-communication-digitale-pour-accompagner-le-lanc"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Professional Website Redesign with SEO",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/web-design/professional-website-redesign-with-seo",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Professional Website Redesign with SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/professional-website-redesign-with-seo"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site internet. GMB. Réferencement SEO GEO\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494221-site-internet-gmb-referencement-seo-geo"
     }
   ],
   "errors": []

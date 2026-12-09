@@ -1,22 +1,22 @@
 # Freelance Opportunities - session report
 
-Generated at: 2026-12-08T20:14:41.959Z
+Generated at: 2026-12-09T23:20:05.092Z
 Status: success
 Event: schedule
 Branch: main
-Commit: f3073e29
+Commit: 15553d15
 Actor: rayansekkatkr
-Run: https://github.com/rayansekkatkr/rayan-studio/actions/runs/48151281241
+Run: https://github.com/rayansekkatkr/rayan-studio/actions/runs/48429291707
 
 ## Summary
 
 - Report status: ready
 - Source mode: default_platforms
 - Sources/searches: 18
-- Scanned: 263
-- Scored candidates: 80
+- Scanned: 250
+- Scored candidates: 75
 - Remote policy: explicit_remote_only
-- Remote rejected: 78
+- Remote rejected: 73
 - Candidates: 2
 - Sent/prepared: 0
 - Errors: 0
