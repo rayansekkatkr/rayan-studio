@@ -1003,3 +1003,10 @@ Quand un changement important est fait:
 - Ajouté à `/services` (groupe « Pour lancer un produit »), au menu du footer et au sitemap ; tests registre et site-routes mis à jour. Images : `/images/notebook.webp` (existante).
 - Politique de confidentialité FR/EN : la prospection couvre aussi le bilan d'applications existantes et les emails écrits individuellement (Gmail, opposition par simple réponse). Date propre à cette page (`PRIVACY_UPDATED`).
 - Vérification : lint, typecheck, check:copy, Vitest 161/161, build avec polices de remplacement (Google Fonts inaccessible dans l'environnement), page inspectée à 1280 et 390 sans débordement ni erreur JS. Playwright non lancé.
+
+### 2026-12-16 (accueil : accès au service « Application créée avec l'IA », branche `feat/home-ai-built-app-link`)
+
+- Héros : lien texte sous le CTA (« Application déjà créée avec l'IA ? Faites-la vérifier avant d'accueillir vos clients »), suivi `hero_ai_built_app`. Les deux parcours et le devis restent les choix principaux.
+- Section services de l'accueil : nouvelle ligne « Application créée avec l'IA » après « Applications & SaaS ».
+- Position du CTA du héros inchangée à 390 (bas à y=703) ; le nouveau lien est sous la bannière cookies au premier chargement sur mobile (y=727 à 770).
+- Vérification : lint, typecheck, check:copy, Vitest 163/163, build avec polices de remplacement, captures à 1440, 1024 et 390 FR/EN sans débordement. Playwright complet `--workers=2` : 122 passés / 13 ignorés / 1 échec (`motion.spec.ts`, délai de 5 s au premier chargement d'une page en dev), repassé 3 fois sur 3 isolément.
