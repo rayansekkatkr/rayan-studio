@@ -16,6 +16,7 @@ export type LegalDoc = {
 // prospection from scripts/outreach.js and scripts/prospection/. Keep them in sync.
 
 const UPDATED = { fr: "Dernière mise à jour : 22 septembre 2026", en: "Last updated: 22 September 2026" };
+const PRIVACY_UPDATED = { fr: "Dernière mise à jour : 16 décembre 2026", en: "Last updated: 16 December 2026" };
 const LEGAL_NOTICE_UPDATED = UPDATED;
 
 // Identity details copied from the founder's other site (pont-facturx.com/legal/mentions).
@@ -336,7 +337,7 @@ function privacy(locale: Locale): LegalDoc {
       eyebrow: "Privacy",
       title: "Privacy policy",
       description: `How ${BRAND.name} collects and uses personal data: forms, analytics, B2B prospecting, retention periods and your rights.`,
-      updated: UPDATED.en,
+      updated: PRIVACY_UPDATED.en,
       sections: [
         {
           heading: "Data controller",
@@ -413,7 +414,8 @@ function privacy(locale: Locale): LegalDoc {
             <>
               <p>
                 {BRAND.name} sends a limited number of prospecting emails to businesses whose website looks like it
-                could benefit from a redesign or a custom application. This only concerns professional contact
+                could benefit from a redesign, a custom application or a review of their existing application (including
+                applications built with AI tools). This only concerns professional contact
                 details of businesses, never private individuals.
               </p>
               <p>
@@ -430,7 +432,8 @@ function privacy(locale: Locale): LegalDoc {
               </p>
               <p>
                 Legal basis: our legitimate interest in proposing our services to businesses, in connection with
-                their professional activity. Every email contains an unsubscribe link. When you unsubscribe, we
+                their professional activity. Every automated email contains an
+                unsubscribe link; emails written individually offer a simple reply to stop all contact. When you unsubscribe, we
                 keep a non-reversible fingerprint (hash) of the email address and of the domain, never the value
                 itself, so that we never contact you again. You can also object at any time by writing to {mail}.
               </p>
@@ -477,7 +480,7 @@ function privacy(locale: Locale): LegalDoc {
               <ul>
                 <li>Vercel (site hosting and technical logs);</li>
                 <li>Brevo (delivery of form submissions to the studio mailbox);</li>
-                <li>Google (Google Analytics, with your consent);</li>
+                <li>Google (Google Analytics, with your consent; Gmail for emails written individually);</li>
                 <li>Resend (delivery of prospecting emails and delivery events);</li>
                 <li>Neon (database of the prospecting pipeline);</li>
                 <li>OpenAI (scoring of website technical signals, without personal data).</li>
@@ -543,7 +546,7 @@ function privacy(locale: Locale): LegalDoc {
     eyebrow: "Confidentialité",
     title: "Politique de confidentialité",
     description: `Comment ${BRAND.name} collecte et utilise vos données : formulaires, mesure d'audience, prospection B2B, durées de conservation et droits.`,
-    updated: UPDATED.fr,
+    updated: PRIVACY_UPDATED.fr,
     sections: [
       {
         heading: "Responsable du traitement",
@@ -623,7 +626,8 @@ function privacy(locale: Locale): LegalDoc {
           <>
             <p>
               {BRAND.name} envoie un nombre limité d&apos;emails de prospection à des entreprises dont le site web
-              semble pouvoir bénéficier d&apos;une refonte ou d&apos;une application sur mesure. Cela concerne
+              semble pouvoir bénéficier d&apos;une refonte, d&apos;une application sur mesure ou d&apos;un bilan de leur
+              application existante (y compris créée avec des outils d&apos;IA). Cela concerne
               uniquement des coordonnées professionnelles d&apos;entreprises, jamais de particuliers.
             </p>
             <p>
@@ -641,7 +645,9 @@ function privacy(locale: Locale): LegalDoc {
             </p>
             <p>
               Base légale : intérêt légitime à proposer nos services à des entreprises, en lien avec leur activité
-              professionnelle. Chaque email contient un lien de désinscription. Lorsque vous vous désinscrivez,
+              professionnelle. Chaque email automatisé contient un lien de
+              désinscription ; les emails écrits individuellement proposent de répondre pour ne plus être contacté.
+              Lorsque vous vous désinscrivez,
               nous conservons une empreinte non réversible (hachage) de l&apos;adresse email et du domaine,
               jamais la valeur elle-même, afin de ne plus jamais vous contacter. Vous pouvez aussi vous opposer à
               tout moment en écrivant à {mail}.
@@ -690,7 +696,7 @@ function privacy(locale: Locale): LegalDoc {
             <ul>
               <li>Vercel (hébergement du site et journaux techniques) ;</li>
               <li>Brevo (acheminement des envois de formulaires vers la boîte email du studio) ;</li>
-              <li>Google (Google Analytics, avec votre consentement) ;</li>
+              <li>Google (Google Analytics, avec votre consentement ; Gmail pour les emails écrits individuellement) ;</li>
               <li>Resend (envoi des emails de prospection et événements de délivrabilité) ;</li>
               <li>Neon (base de données du pipeline de prospection) ;</li>
               <li>OpenAI (notation des signaux techniques d&apos;un site, sans donnée personnelle).</li>
