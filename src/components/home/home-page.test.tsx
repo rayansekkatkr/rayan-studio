@@ -14,6 +14,15 @@ describe("HomePage", () => {
     expect(ids).toEqual(["hero", "statement", "founder", "services", "next-steps", "final-cta"]);
   });
 
+  it.each([
+    ["fr", "/fr/services/application-creee-avec-ia"],
+    ["en", "/en/services/ai-built-app-review"],
+  ] as const)("links the %s hero and services list to the AI-built app review", (locale, href) => {
+    const { container } = render(<HomePage locale={locale} />);
+    expect(container.querySelectorAll(`#hero a[href="${href}"]`)).toHaveLength(1);
+    expect(container.querySelectorAll(`#services a[href="${href}"]`)).toHaveLength(1);
+  });
+
   it("names the founder and the four studio products once, each linked to its case study", () => {
     const { container } = render(<HomePage locale="fr" />);
     expect(container.textContent).toContain("Rayan Sekkat");

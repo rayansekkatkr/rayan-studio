@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/container";
 import { projectStatusBadge } from "@/components/work/project-labels";
 import { PROJECTS } from "@/content/projects";
 import type { Locale } from "@/lib/i18n";
-import { quotePath, saasLandingPath, studioPath, websitesLandingPath } from "@/lib/site-routes";
+import { quotePath, saasLandingPath, servicePath, studioPath, websitesLandingPath } from "@/lib/site-routes";
 import { HeroMotionToggle } from "./hero-motion-toggle";
 import { HeroScreenRow, HeroScreenWall } from "./hero-screen-wall";
 
@@ -42,6 +42,8 @@ export function HomeHero({ locale }: { locale: Locale }) {
         : "A product built around your business, from scoping to production.",
     },
   ];
+
+  const aiAppReview = servicePath(locale, "ai-built-app");
 
   return (
     <div className="rs-theme-dark relative isolate overflow-hidden bg-rs-bg text-rs-fg" data-hero-motion>
@@ -111,6 +113,17 @@ export function HomeHero({ locale }: { locale: Locale }) {
               <ArrowRight aria-hidden className="h-4 w-4" />
             </TrackedLink>
 
+            {/* Third audience, kept as a text link so the two paths and the quote stay the main choices. */}
+            <p className="mt-5 text-base leading-relaxed text-rs-muted">
+              {fr ? "Application déjà créée avec l'IA ? " : "Already built your app with AI? "}
+              <TrackedLink
+                href={aiAppReview}
+                event={{ ctaId: "hero_ai_built_app", source: "home_hero", destination: aiAppReview, locale }}
+                className="font-semibold text-rs-fg underline underline-offset-4 transition-colors duration-150 hover:text-rs-accent-fg"
+              >
+                {fr ? "Faites-la vérifier avant d'accueillir vos clients" : "Have it checked before your customers arrive"}
+              </TrackedLink>
+            </p>
           </div>
         </div>
       </Container>

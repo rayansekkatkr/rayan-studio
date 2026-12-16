@@ -155,6 +155,13 @@ export function HomeServicesA({ locale }: { locale: Locale }) {
       href: saasLandingPath(locale),
     },
     {
+      title: fr ? "Application créée avec l'IA" : "AI-built app review",
+      body: fr
+        ? "Lovable, Bolt, Cursor ou Claude Code : un bilan en mots simples, puis les réparations si vous le souhaitez."
+        : "Lovable, Bolt, Cursor or Claude Code: a report in plain words, then the fixes if you want them.",
+      href: servicePath(locale, "ai-built-app"),
+    },
+    {
       title: fr ? "Automatisation & IA" : "Automation & AI",
       body: fr ? "Automatiser les tâches répétitives, puis ajouter l'IA là où elle sert vraiment." : "Automate repetitive tasks, then add AI where it really helps.",
       href: servicePath(locale, "automation"),
