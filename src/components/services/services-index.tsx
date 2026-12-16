@@ -48,6 +48,7 @@ const GROUPS: Group[] = [
       { key: "applications" },
       { key: "mvp" },
       { key: "backends" },
+      { key: "ai-built-app" },
     ],
   },
   {

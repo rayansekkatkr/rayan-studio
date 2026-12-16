@@ -10,6 +10,7 @@ export const SERVICE_VISUALS: Record<ServiceKey | "cra", string> = {
   ai: "/services/ai.webp",
   web: "/services/web.webp",
   devops: "/services/devops.webp",
+  "ai-built-app": "/images/notebook.webp",
   cra: "/services/cra.webp",
 };
 
@@ -22,6 +23,7 @@ export const SERVICE_HERO_PHOTOS: Record<ServiceKey, string> = {
   ai: "/services/ai.webp",
   web: "/services/web.webp",
   devops: "/services/devops.webp",
+  "ai-built-app": "/images/notebook.webp",
 };
 
 export const PAGE_HERO_PHOTOS = {

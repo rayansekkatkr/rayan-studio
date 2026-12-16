@@ -35,7 +35,7 @@ describe("content registries", () => {
     expect(getProject("manteigaria")?.kind).toBe("concept");
   });
 
-  it("registers exactly the seven approved services", () => {
+  it("registers exactly the eight approved services", () => {
     expect(SERVICES.map((service) => service.key)).toEqual([
       "applications",
       "mvp",
@@ -44,6 +44,7 @@ describe("content registries", () => {
       "ai",
       "web",
       "devops",
+      "ai-built-app",
     ]);
   });
 

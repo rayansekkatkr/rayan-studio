@@ -27,6 +27,8 @@ describe("site routes", () => {
     expect(servicePath("en", "web")).toBe("/en/services/premium-websites-redesign");
     expect(servicePath("fr", "devops")).toBe("/fr/services/devops-cloud");
     expect(servicePath("en", "devops")).toBe("/en/services/devops-cloud");
+    expect(servicePath("fr", "ai-built-app")).toBe("/fr/services/application-creee-avec-ia");
+    expect(servicePath("en", "ai-built-app")).toBe("/en/services/ai-built-app-review");
   });
 
   it("resolves service slugs only for the requested locale", () => {

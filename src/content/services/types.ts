@@ -14,6 +14,8 @@ export type ServiceRecord = {
   problem: Record<Locale, string>;
   /** Exact substring of `problem` shown in the accent colour on the service page. */
   problemHighlight?: Record<Locale, string>;
+  /** Title of the use-cases section, when "What we build" does not fit. */
+  useCasesTitle?: Record<Locale, string>;
   useCases: Record<Locale, Array<{ title: string; body: string }>>;
   approach: Record<Locale, string[]>;
   engineering: Record<Locale, string[]>;
