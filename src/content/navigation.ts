@@ -75,6 +75,7 @@ export function getNavigation(locale: Locale): NavMenu[] {
             { label: fr ? "Automatisation & IA" : "Automation & AI", href: servicePath(locale, "automation") },
             { label: fr ? "IA générative en entreprise" : "Generative AI for business", href: servicePath(locale, "ai") },
             { label: fr ? "DevOps, cloud & déploiement" : "DevOps, cloud & deployment", href: servicePath(locale, "devops") },
+            { label: fr ? "Application créée avec l'IA" : "AI-built app review", href: servicePath(locale, "ai-built-app") },
             { label: getCraPage(locale).serviceCard.title, href: craPath(locale) },
           ],
         },

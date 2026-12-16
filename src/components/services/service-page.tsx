@@ -13,6 +13,7 @@ import { ArticleBlock, BigSteps, NumberedGrid, NumberedList, PullQuote } from "@
 export function ServicePage({ locale, service }: { locale: Locale; service: ServiceRecord }) {
   const fr = locale === "fr";
   const isWeb = service.key === "web";
+  const useCasesTitle = service.useCasesTitle?.[locale] ?? (fr ? "Ce que nous construisons" : "What we build");
   const quote = quotePath(locale, isWeb ? "site" : "app");
 
   return (
@@ -50,7 +51,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
         toc={[
           { id: "besoin", label: fr ? "Le besoin" : "The need" },
           { id: "benefices", label: fr ? "Ce que vous y gagnez" : "What you gain" },
-          { id: "realisations-type", label: fr ? "Ce que nous construisons" : "What we build" },
+          { id: "realisations-type", label: useCasesTitle },
           { id: "approche", label: fr ? "Approche" : "Approach" },
           { id: "engineering", label: "Engineering" },
           { id: "faq", label: "FAQ" },
@@ -92,7 +93,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
           </ul>
         </ArticleBlock>
 
-        <ArticleBlock id="realisations-type" index={3} title={fr ? "Ce que nous construisons" : "What we build"} data-service-section="use-cases">
+        <ArticleBlock id="realisations-type" index={3} title={useCasesTitle} data-service-section="use-cases">
           <NumberedGrid
             items={service.useCases[locale]}
             trailing={

@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 
-export type ServiceKey = "applications" | "mvp" | "backends" | "automation" | "ai" | "web" | "devops";
+export type ServiceKey = "applications" | "mvp" | "backends" | "automation" | "ai" | "web" | "devops" | "ai-built-app";
 export type StudioPageKey = "studio" | "rayan" | "method" | "offers" | "faq";
 export type InsightCategoryKey = "articles" | "guides" | "checklists" | "templates" | "tools";
 
@@ -12,6 +12,7 @@ const SERVICE_SLUGS: Record<ServiceKey, Record<Locale, string>> = {
   ai: { fr: "ia-generative-entreprise", en: "generative-ai-business" },
   web: { fr: "sites-web-refonte", en: "premium-websites-redesign" },
   devops: { fr: "devops-cloud", en: "devops-cloud" },
+  "ai-built-app": { fr: "application-creee-avec-ia", en: "ai-built-app-review" },
 };
 
 const STUDIO_SLUGS: Record<StudioPageKey, Record<Locale, string>> = {
