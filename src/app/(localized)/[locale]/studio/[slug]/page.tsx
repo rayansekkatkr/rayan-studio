@@ -32,55 +32,55 @@ const PAGE_META: Record<StudioPageKey, Record<Locale, { title: string; descripti
     en: {
       title: "Rayan Studio, independent studio",
       description:
-        "An independent studio to design, build and evolve digital products. Fewer intermediaries, more continuity.",
+        "An independent studio to design, build and evolve web applications, SaaS products and websites. Fewer intermediaries, more continuity.",
     },
   },
   rayan: {
     fr: {
       title: "Rayan Sekkat, Software Engineer & Founder",
       description:
-        "Ingénieur logiciel full-stack et fondateur de Rayan Studio : applications web, SaaS, sites premium et DevOps.",
+        "Rayan Sekkat, ingénieur logiciel full-stack et fondateur de Rayan Studio : applications web, SaaS, sites premium et DevOps, du cadrage à la production.",
     },
     en: {
       title: "Rayan Sekkat, Software Engineer & Founder",
       description:
-        "Full-stack software engineer and founder of Rayan Studio: web applications, SaaS, premium websites and DevOps.",
+        "Rayan Sekkat, full-stack software engineer and founder of Rayan Studio: web applications, SaaS, premium websites and DevOps, from framing to production.",
     },
   },
   method: {
     fr: {
       title: "Notre méthode",
       description:
-        "Discover, Design, Build, Launch, Improve : une méthode en cinq étapes, du cadrage à la mise en production.",
+        "Découvrir, concevoir, construire, lancer, améliorer : une méthode en cinq étapes, du cadrage à la production, adaptée à la taille de chaque projet.",
     },
     en: {
       title: "Our method",
       description:
-        "Discover, Design, Build, Launch, Improve: a five-stage method from framing to production.",
+        "Discover, design, build, launch, improve: a five-stage method from framing to production, scaled to the real size of each project.",
     },
   },
   offers: {
     fr: {
       title: "Offres",
       description:
-        "Applications, MVP, sites premium et accompagnement continu : des engagements construits autour du périmètre réel de votre projet.",
+        "Applications, MVP, sites premium et accompagnement continu : des engagements construits autour du périmètre réel de votre projet, sur devis détaillé.",
     },
     en: {
       title: "Offers",
       description:
-        "Applications, MVP, premium websites and ongoing partnership: engagements built around the real scope of your project.",
+        "Applications, MVP, premium websites and ongoing partnership: engagements built around the real scope of your project, with a detailed quote.",
     },
   },
   faq: {
     fr: {
       title: "FAQ",
       description:
-        "Reprise de projet, propriété du code, hébergement, devis, démarrage : les réponses aux questions fréquentes.",
+        "Reprise d'un projet existant, propriété du code, hébergement, devis, travail avec vos équipes, démarrage : les réponses aux questions fréquentes.",
     },
     en: {
       title: "FAQ",
       description:
-        "Project takeover, code ownership, hosting, quotes, getting started: answers to frequent questions.",
+        "Taking over an existing project, code ownership, hosting, quotes, work with internal teams, getting started: answers to frequent questions.",
     },
   },
 };

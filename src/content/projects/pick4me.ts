@@ -23,6 +23,10 @@ export const pick4me: ProjectRecord = {
     fr: "Plateforme locale reliant mobilité et commerces de proximité, conçue et exploitée par le studio.",
     en: "Local platform connecting mobility and nearby businesses, designed and operated by the studio.",
   },
+  seoDescription: {
+    fr: "Pick4Me, application iOS et Android de livraison locale conçue et exploitée par le studio : missions, messagerie en temps réel, paiements et suivi.",
+    en: "Pick4Me, a local delivery app for iOS and Android designed and operated by the studio: missions, real-time messaging, payments and tracking.",
+  },
   role: {
     fr: "Conception, design et développement par le studio",
     en: "Designed, built and shipped by the studio",

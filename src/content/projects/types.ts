@@ -27,6 +27,8 @@ export type ProjectRecord = {
   tone: "light" | "dark" | "energy";
   categories: Record<Locale, string[]>;
   summary: LocalizedText;
+  /** Meta description, when the summary shown on the page is too short for search engines. */
+  seoDescription?: LocalizedText;
   role: LocalizedText;
   status?: LocalizedText;
   technologies: string[];

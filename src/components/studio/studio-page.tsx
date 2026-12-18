@@ -38,7 +38,12 @@ export function StudioPage({ locale }: { locale: Locale }) {
   return (
     <article data-page-identity="studio">
       <section>
-        <NightBand image={PAGE_HERO_PHOTOS.studio} imagePosition="center 60%" className="pt-28 md:pt-36">
+        <NightBand
+          image={PAGE_HERO_PHOTOS.studio}
+          imageAlt={fr ? "Séoul à la tombée de la nuit, vue depuis les hauteurs" : "Seoul at nightfall, seen from the hills"}
+          imagePosition="center 60%"
+          className="pt-28 md:pt-36"
+        >
         <Container>
           <Eyebrow>{fr ? "Le studio" : "The studio"}</Eyebrow>
           <div className="mt-3 overflow-x-clip">

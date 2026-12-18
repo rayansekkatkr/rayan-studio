@@ -13,6 +13,7 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
+    "indexnow": "node scripts/indexnow.mjs",
     "smoke:routes": "tsx scripts/smoke-routes.ts",
     "verify": "npm run lint && npm run typecheck && npm run check:copy && npm test && npm run build"
   },

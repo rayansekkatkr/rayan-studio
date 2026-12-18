@@ -26,6 +26,10 @@ export const goodcall: ProjectRecord = {
     fr: "Application gratuite de pronostics esport (iOS, Android et web) couvrant LoL, Valorant et CS2.",
     en: "Free esports prediction app (iOS, Android and web) covering LoL, Valorant and CS2.",
   },
+  seoDescription: {
+    fr: "GoodCall, application gratuite de pronostics esport conçue par le studio pour iOS, Android et le web : LoL, Valorant, CS2 et classements entre joueurs.",
+    en: "GoodCall, a free esports prediction app built by the studio for iOS, Android and the web, covering LoL, Valorant and CS2, with player rankings.",
+  },
   role: {
     fr: "Conception, design et développement par le studio",
     en: "Designed, built and shipped by the studio",

@@ -33,7 +33,7 @@ export async function generateMetadata({
   return buildLocalizedMetadata({
     locale,
     title: `${project.title} | ${project.categories[locale].join(" · ")}`,
-    description: project.summary[locale],
+    description: (project.seoDescription ?? project.summary)[locale],
     path: workPath(locale, project.slug),
     alternatePath: workPath(otherLocale, project.slug),
     image: project.heroImage,
