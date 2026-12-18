@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-17T15:00:15.070Z",
+  "runAt": "2026-12-18T14:52:25.346Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,14 +149,14 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 242,
-  "scoredCandidateCount": 77,
+  "scannedOpportunities": 232,
+  "scoredCandidateCount": 73,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 76,
+  "remoteRejectedCount": 72,
   "remoteRejected": [
     {
-      "title": "URGENT — Finalisation et corrections mineures d'un site web existant Il y a 1 jour Ouvert Moins de 200 €/jour 125 Offres 6416 Vues Nous sommes une agence créative et stratégique et recherchons un développeur web freelance pour une intervention urgente sur notre site internet existant. Un développeur a récemment effectué une série de mises à jour, mais n'est plus disponible p... CSS, HTML, XML Développement spécifique Front-end +120 Magicien Duweb walid_amlouk TaskHub L'expert Web Galo",
-      "url": "https://www.codeur.com/projects/494563-urgent-finalisation-et-corrections-mineures-d-un-site-web-existant",
+      "title": "Création d’un site e-commerce de plats et pâtisseries du Maghreb Il y a 19 heures Ouvert 1 000 € à 10 000 € 167 Offres 5463 Vues Bonjour, Je recherche un freelance pour créer une boutique en ligne dédiée à la vente de plats et de pâtisseries du Maghreb, avec un service de livraison. Je souhaite un site moderne, soigné et facile à utiliser, qui mette en valeur les produits... Site E-commerce Création de site internet Système de paiement +162 Codes Castle Quentin Pollet Jaroslaw Chmielewski Fabrice Rousseau Stéphane Bieber",
+      "url": "https://www.codeur.com/projects/494654-creation-d-un-site-e-commerce-de-plats-et-patisseries-du-maghreb",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 100,
@@ -164,8 +164,17 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Modern E-Commerce Website Redesign",
-      "url": "https://www.freelancer.com/projects/web-design/modern-commerce-website-redesign",
+      "title": "Configuration Claude Cowork – Étudiant ou freelance Il y a 2 heures Ouvert Moins de 500 € 30 Offres 956 Vues Mise en place et configuration de Claude Cowork pour une activité de recrutement. - Structuration des agents, sous-agents et Skills. - Connexion aux outils existants : Google Drive, Google Sheets et Gmail. - Mise en place d’automatisations pour le... ChatGPT No code API +25 Jalel El Ouadghiri Nicolai Drobyshevski Codes Castle Dan Salczer Lucas Kacem De Vincenzi",
+      "url": "https://www.codeur.com/projects/494688-configuration-claude-cowork-etudiant-ou-freelance",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 95,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Hourly E-Commerce Website Development - 18/12/2026 04:03 EST",
+      "url": "https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development-est",
       "platform": "freelancer",
       "source": "Freelancer - remote full stack web developer",
       "score": 95,
@@ -173,25 +182,34 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Réalisation d'une série web pour école de journalisme Il y a 1 jour Ouvert 500 € à 1 000 € 69 Offres 5432 Vues Nous recherchons la réalisation d'un site d'enquête (Série web pour les étudiants de l’IPJ Dauphine, Master 2 Écrit Plurimédia) Mise en ligne début mars d'une série web en 6-7 épisodes : enquêtes environnementales et sociales sur la thématique du ... Création de site internet Site clé en main Web design +64 Quentin Pollet Dan Salczer LaFactoryInc AppWire Grégoire Agulhon",
-      "url": "https://www.codeur.com/projects/494572-realisation-d-une-serie-web-pour-ecole-de-journalisme",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 90,
+      "title": "Hourly E-Commerce Website Development",
+      "url": "https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
+      "score": 95,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Consultant formateur Intune pour équipes helpdesk à Bruxelles Il y a 1 jour Ouvert 200 à 500 €/jour 4 Offres 3764 Vues Nous sommes un organisme de formation certifié Qualiopi et nous cherchons un consultant formateur pour une mission à Bruxelles. La mission : intervenir sur site, chez le client, pour former ses équipes helpdesk à Microsoft Intune et à la gestion ... Formation Admin système, sécurité Cloud computing Advency_Media Tom_Weisz Alexandre Uzan IBSIA",
-      "url": "https://www.codeur.com/projects/494584-consultant-formateur-intune-pour-equipes-helpdesk-a-bruxelles",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 90,
-      "remoteStatus": "onsite",
-      "remoteReason": "mention sur site ou presentiel"
+      "title": "Kids Toy Store eCommerce Website",
+      "url": "https://www.freelancer.com/projects/ecommerce/kids-toy-store-ecommerce-website",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
+      "score": 95,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Upgrade PHP Prestashop Il y a 9 heures Ouvert Moins de 500 € 78 Offres 2768 Vues Suite à des changements d'hébergement passant de PHP 7.3 à PHP 7.4, mon site prestashop présente des bugs et incompatibilité, ainsi qu'apparemment une surcharge serveur. Je cherche une personne pour changer de version Prestashop et gérer la migrat... Prestashop Migration Site E-commerce +73 Quentin Pollet Jaroslaw Chmielewski Mickaël Jacq AppWire L'expert Web",
+      "title": "Media influenceuse TikTok /100€/mois Il y a 22 heures Ouvert Moins de 500 € 8 Offres 2202 Vues Dans le cadre du lancement de notre nouveau site internet, nous recherchons une personne active sur TikTok et à l’aise avec les réseaux sociaux. Idéalement, vous avez de bonnes connaissances de la P M A, de la F I V et des parcours de f e r t i l... Community management Marketing +3 Advency_Media Adam Rotard AgenceWebOptimumCircle Thomas Vandewalle Hamza Ezzamzemy",
+      "url": "https://www.codeur.com/projects/494646-media-influenceuse-tiktok-100-mois",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 85,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Upgrade PHP Prestashop Il y a 1 jour Ouvert Moins de 500 € 91 Offres 4592 Vues Suite à des changements d'hébergement passant de PHP 7.3 à PHP 7.4, mon site prestashop présente des bugs et incompatibilité, ainsi qu'apparemment une surcharge serveur. Je cherche une personne pour changer de version Prestashop et gérer la migrat... Prestashop Migration Site E-commerce +86 Quentin Pollet Jaroslaw Chmielewski Mickaël Jacq AppWire L'expert Web",
       "url": "https://www.codeur.com/projects/494619-upgrade-php-prestashop",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -218,35 +236,26 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Amélioration site internet Il y a 24 heures Ouvert Moins de 500 € 139 Offres 5338 Vues Bonjour, Je recherche un(e) spécialiste WordPress pour intervenir sur mon site internet : https://patrick-babou.fr/ J'aurais besoin de finaliser plusieurs éléments et d'apporter quelques améliorations à mon site existant. Mon site est actuellemen... WordPress Gestion site web SEO / GEO +134 CodingHero Quentin Pollet Magicien Duweb walid_amlouk Christiane Cicatello",
-      "url": "https://www.codeur.com/projects/494593-amelioration-site-internet",
+      "title": "Actualiser et referencer site créé pour mon asso yoga www.kyzimi.org Il y a 1 minute Ouvert Moins de 500 € 4 Offres 131 Vues Je souhaite actualiser et référencer un site que j'ai créé avec Jimdo il y a 10 ans pour mon asso yoga (www.kyzimi.org). L'association a des petits moyens (20 adhérents) mais souhaite se faire connaître pour maintenir une petite activité. Rien n'e... Migration ou refonte de site SEO / GEO Référencement, liens Chakib Zeraia Ibrahim Goumrane Anatoliy Baranyuk StructureWeb",
+      "url": "https://www.codeur.com/projects/494693-actualiser-et-referencer-site-cree-pour-mon-asso-yoga-www-kyzimi-org",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 80,
-      "remoteStatus": "onsite",
-      "remoteReason": "mention sur site ou presentiel"
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Maintenance de site internet PHP Il y a 2 ans Ouvert Moins de 500 € 104 Offres 3816 Vues Nous sommes un Club sportif affilié à la FFM ( féde Moto Francaise)qui possède un site internet développé sous PHP. Nous sommes à la recherche d'un webmaster technique pour en assurer la maintenance et la sécurité. Nous avons également un sujet SE... PHP Maintenance Gestion site web +99 Jaroslaw Chmielewski Skyseo Jérémi Bussignies Adama Sanogo F Florent Bonelli",
-      "url": "https://www.codeur.com/projects/434626-maintenance-de-site-internet-php",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 80,
-      "remoteStatus": "onsite",
-      "remoteReason": "mention sur site ou presentiel"
-    },
-    {
-      "title": "Formateur GitLab CI/CD pour une session de 3 jours en Île-de-France Il y a 1 jour Ouvert 200 à 500 €/jour 9 Offres 3453 Vues Nous sommes un organisme de formation certifié Qualiopi et nous cherchons un formateur freelance pour animer une session GitLab CI/CD. La session : 3 jours, du 2 au 4 février 2027, en présentiel en Île-de-France. Public : développeurs et équipes ... Formation Docker Admin système, sécurité +4 Advency_Media younes0x53 ipstand Filoupatir Hanna Alexandre Uzan",
-      "url": "https://www.codeur.com/projects/494585-formateur-gitlab-ci-cd-pour-une-session-de-3-jours-en-ile-de-france",
+      "title": "Refonte du site design ergonomie migration workpress sio Il y a 2 heures Ouvert 500 € à 1 000 € 74 Offres 1188 Vues Bonjour, Nous recherchons un développeur web expérimenté dans l’univers haut de gamme pour assurer la migration du site de MAISON VENSER LUXURY, entreprise luxembourgeoise, de Squarespace vers WordPress, ainsi que sa refonte graphique, ergonomiqu... WordPress Migration ou refonte de site Web design +69 Websource Quentin Pollet Dan Salczer soqabee LaFactoryInc",
+      "url": "https://www.codeur.com/projects/494689-refonte-du-site-design-ergonomie-migration-workpress-sio",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 75,
-      "remoteStatus": "onsite",
-      "remoteReason": "mention sur site ou presentiel"
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Site internet Il y a 1 jour Ouvert Moins de 500 € 109 Offres 5130 Vues Bonjour, Je lance AniGarde, une plateforme française de garde d'animaux entre particuliers et professionnels (« Vos animaux entre de bonnes pattes »). Je cherche un freelance pour réaliser le site et je souhaite recevoir un devis. Ce que j'ai dé... Marketplace Création de site internet Site clé en main +104 Quentin Pollet walid_amlouk Strateg In Leonardo Correia Mendes Chaibi Maher",
-      "url": "https://www.codeur.com/projects/494576-site-internet",
+      "title": "Recherche prestataire web Il y a 8 heures Ouvert Moins de 500 € 106 Offres 2544 Vues Bonjour, Je recherche un développeur freelance francophone pour créer un site internet professionnel avec : * Un espace client sécurisé avec inscription et connexion. * Un système de paiement en ligne. * Un espace personnel pour retrouver les co... Création de site internet Développement spécifique Système de paiement +101 Quentin Pollet Magicien Duweb Strateg In LaFactoryInc Hamza Ezzamzemy",
+      "url": "https://www.codeur.com/projects/494668-recherche-prestataire-web",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 75,
@@ -290,22 +299,13 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Titre : Réparer le Visual Builder de Divi qui ne se charge plus Il y a 1 heure Ouvert Moins de 500 € 60 Offres 730 Vues Titre : Réparer le Visual Builder de Divi qui ne se charge plus (WordPress + WooCommerce) Bonjour, Je cherche un développeur WordPress / Divi pour un dépannage rapide sur mon site stage-recupointspermis.com (stages de récupération de points, bou... WordPress WooCommerce Maintenance +55 Quentin Pollet Magicien Duweb akata_goavana AppWire Arthur D'hausen",
+      "title": "Titre : Réparer le Visual Builder de Divi qui ne se charge plus Il y a 1 jour En cours Moins de 500 € 86 Offres 4077 Vues Titre : Réparer le Visual Builder de Divi qui ne se charge plus (WordPress + WooCommerce) Bonjour, Je cherche un développeur WordPress / Divi pour un dépannage rapide sur mon site stage-recupointspermis.com (stages de récupération de points, bou... WordPress WooCommerce Maintenance +81 AppWire Quentin Pollet Magicien Duweb akata_goavana Arthur D'hausen",
       "url": "https://www.codeur.com/projects/494624-titre-reparer-le-visual-builder-de-divi-qui-ne-se-charge-plus",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 70,
       "remoteStatus": "onsite",
       "remoteReason": "mention sur site ou presentiel"
-    },
-    {
-      "title": "Apporteur d'affaires indépendant (H/F), artisans Il y a 2 jours Ouvert Moins de 500 € 3 Offres 5188 Vues Nous recherchons un apporteur d'affaires indépendant pour présenter une solution à des artisans du bâtiment (plombiers, électriciens, maçons, couvreurs, menuisiers, peintres…). La solution : un assistant IA installé sur le site internet de l'arti... Prospection commerciale IBSIA smarketing_agency Paul Lelievre",
-      "url": "https://www.codeur.com/projects/494549-apporteur-d-affaires-independant-h-f-artisans",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 70,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
     },
     {
       "title": "Retail Website With Secure Payments",
@@ -326,10 +326,10 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Launch Freelance Marketplace with Payments",
-      "url": "https://www.freelancer.com/projects/website-development/launch-freelance-marketplace-with",
+      "title": "Integra&ccedil;&atilde;o de Pagamentos para Website",
+      "url": "https://www.freelancer.com/projects/payment-gateway-integration/integra-pagamentos-para-website",
       "platform": "freelancer",
-      "source": "Freelancer - remote full stack web developer",
+      "source": "Freelancer - remote devops deployment",
       "score": 70,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
@@ -369,7 +369,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Business Developer freelance – Formations en ligne Data et IA Il y a 9 heures Ouvert 500 € à 1 000 € 5 Offres 1699 Vues Business Developer / Commercial Freelance – Formations Data & IA (H/F) Budget : 500 € par mois + commissions non plafonnées sur les ventes Volume : environ 20 heures par semaine Localisation : 100 % à distance Démarrage : dès que possible Collabo... Prospection commerciale Télémarketing Emailing Advency_Media Vinay Bansal IBSIA Mourad Majdoub Nour Bendimered",
+      "title": "Business Developer freelance – Formations en ligne Data et IA Il y a 1 jour Ouvert 500 € à 1 000 € 8 Offres 3473 Vues Business Developer / Commercial Freelance – Formations Data & IA (H/F) Budget : 500 € par mois + commissions non plafonnées sur les ventes Volume : environ 20 heures par semaine Localisation : 100 % à distance Démarrage : dès que possible Collabo... Prospection commerciale Télémarketing Emailing +3 Advency_Media Anthony Menard Vinay Bansal agencetarok IBSIA",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494618-business-developer-freelance-formations-en-ligne-data-et-ia",
@@ -393,23 +393,49 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "URGENT — Finalisation et corrections mineures d'un site web existant Il y a 1 jour Ouvert Moins de 200 €/jour 125 Offres 6416 Vues Nous sommes une agence créative et stratégique et recherchons un développeur web freelance pour une intervention urgente sur notre site internet existant. Un développeur a récemment effectué une série de mises à jour, mais n'est plus disponible p... CSS, HTML, XML Développement spécifique Front-end +120 Magicien Duweb walid_amlouk TaskHub L'expert Web Galo",
+      "title": "Création d’un site e-commerce de plats et pâtisseries du Maghreb Il y a 19 heures Ouvert 1 000 € à 10 000 € 167 Offres 5463 Vues Bonjour, Je recherche un freelance pour créer une boutique en ligne dédiée à la vente de plats et de pâtisseries du Maghreb, avec un service de livraison. Je souhaite un site moderne, soigné et facile à utiliser, qui mette en valeur les produits... Site E-commerce Création de site internet Système de paiement +162 Codes Castle Quentin Pollet Jaroslaw Chmielewski Fabrice Rousseau Stéphane Bieber",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494563-urgent-finalisation-et-corrections-mineures-d-un-site-web-existant",
+      "url": "https://www.codeur.com/projects/494654-creation-d-un-site-e-commerce-de-plats-et-patisseries-du-maghreb",
       "extractionMethod": "anchor",
       "score": 100,
       "fit": "high",
       "reasons": [
         "besoin site/refonte",
         "profil full-stack/platform",
-        "besoin court terme",
+        "automation, paiement ou integration",
+        "profil TPE/local",
         "budget mentionne"
       ],
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"URGENT — Finalisation et corrections mineures d'un site web existant\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494563-urgent-finalisation-et-corrections-mineures-d-un-site-web-existant"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Création d’un site e-commerce de plats et pâtisseries du Maghreb\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494654-creation-d-un-site-e-commerce-de-plats-et-patisseries-du-maghreb"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Configuration Claude Cowork – Étudiant ou freelance Il y a 2 heures Ouvert Moins de 500 € 30 Offres 956 Vues Mise en place et configuration de Claude Cowork pour une activité de recrutement. - Structuration des agents, sous-agents et Skills. - Connexion aux outils existants : Google Drive, Google Sheets et Gmail. - Mise en place d’automatisations pour le... ChatGPT No code API +25 Jalel El Ouadghiri Nicolai Drobyshevski Codes Castle Dan Salczer Lucas Kacem De Vincenzi",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/494688-configuration-claude-cowork-etudiant-ou-freelance",
+      "extractionMethod": "anchor",
+      "score": 95,
+      "fit": "high",
+      "reasons": [
+        "profil full-stack/platform",
+        "automation, paiement ou integration",
+        "SEO ou visibilite locale",
+        "UX, mobile ou conversion",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Configuration Claude Cowork – Étudiant ou freelance\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is API and payment integration work, including Stripe-style flows, backend reliability and practical production checks.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.codeur.com/projects/494688-configuration-claude-cowork-etudiant-ou-freelance"
     },
     {
       "source": "Freelancer - remote full stack web developer",
@@ -417,10 +443,10 @@
       "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Modern E-Commerce Website Redesign",
+      "title": "Hourly E-Commerce Website Development - 18/12/2026 04:03 EST",
       "description": "",
       "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/web-design/modern-commerce-website-redesign",
+      "url": "https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development-est",
       "extractionMethod": "anchor",
       "score": 95,
       "fit": "high",
@@ -432,7 +458,53 @@
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Modern E-Commerce Website Redesign\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/modern-commerce-website-redesign"
+      "proposalDraft": "Hi,\n\nI saw your project \"Hourly E-Commerce Website Development - 18/12/2026 04:03 EST\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development-est"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Hourly E-Commerce Website Development",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development",
+      "extractionMethod": "anchor",
+      "score": 95,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "profil TPE/local"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Hourly E-Commerce Website Development\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/ecommerce/hourly-commerce-website-development"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Kids Toy Store eCommerce Website",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/ecommerce/kids-toy-store-ecommerce-website",
+      "extractionMethod": "anchor",
+      "score": 95,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "profil TPE/local"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Kids Toy Store eCommerce Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/ecommerce/kids-toy-store-ecommerce-website"
     },
     {
       "source": "Codeur - remote full stack web developer",
@@ -440,22 +512,23 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Réalisation d'une série web pour école de journalisme Il y a 1 jour Ouvert 500 € à 1 000 € 69 Offres 5432 Vues Nous recherchons la réalisation d'un site d'enquête (Série web pour les étudiants de l’IPJ Dauphine, Master 2 Écrit Plurimédia) Mise en ligne début mars d'une série web en 6-7 épisodes : enquêtes environnementales et sociales sur la thématique du ... Création de site internet Site clé en main Web design +64 Quentin Pollet Dan Salczer LaFactoryInc AppWire Grégoire Agulhon",
+      "title": "Media influenceuse TikTok /100€/mois Il y a 22 heures Ouvert Moins de 500 € 8 Offres 2202 Vues Dans le cadre du lancement de notre nouveau site internet, nous recherchons une personne active sur TikTok et à l’aise avec les réseaux sociaux. Idéalement, vous avez de bonnes connaissances de la P M A, de la F I V et des parcours de f e r t i l... Community management Marketing +3 Advency_Media Adam Rotard AgenceWebOptimumCircle Thomas Vandewalle Hamza Ezzamzemy",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494572-realisation-d-une-serie-web-pour-ecole-de-journalisme",
+      "url": "https://www.codeur.com/projects/494646-media-influenceuse-tiktok-100-mois",
       "extractionMethod": "anchor",
-      "score": 90,
+      "score": 85,
       "fit": "high",
       "reasons": [
         "besoin site/refonte",
-        "DevOps, CI/CD ou deploiement",
+        "UX, mobile ou conversion",
+        "besoin court terme",
         "budget mentionne"
       ],
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Réalisation d'une série web pour école de journalisme\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494572-realisation-d-une-serie-web-pour-ecole-de-journalisme"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Media influenceuse TikTok /100€/mois\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494646-media-influenceuse-tiktok-100-mois"
     },
     {
       "source": "Freelancer - remote full stack web developer",
@@ -507,10 +580,33 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Site internet Il y a 1 jour Ouvert Moins de 500 € 109 Offres 5130 Vues Bonjour, Je lance AniGarde, une plateforme française de garde d'animaux entre particuliers et professionnels (« Vos animaux entre de bonnes pattes »). Je cherche un freelance pour réaliser le site et je souhaite recevoir un devis. Ce que j'ai dé... Marketplace Création de site internet Site clé en main +104 Quentin Pollet walid_amlouk Strateg In Leonardo Correia Mendes Chaibi Maher",
+      "title": "Actualiser et referencer site créé pour mon asso yoga www.kyzimi.org Il y a 1 minute Ouvert Moins de 500 € 4 Offres 131 Vues Je souhaite actualiser et référencer un site que j'ai créé avec Jimdo il y a 10 ans pour mon asso yoga (www.kyzimi.org). L'association a des petits moyens (20 adhérents) mais souhaite se faire connaître pour maintenir une petite activité. Rien n'e... Migration ou refonte de site SEO / GEO Référencement, liens Chakib Zeraia Ibrahim Goumrane Anatoliy Baranyuk StructureWeb",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494576-site-internet",
+      "url": "https://www.codeur.com/projects/494693-actualiser-et-referencer-site-cree-pour-mon-asso-yoga-www-kyzimi-org",
+      "extractionMethod": "anchor",
+      "score": 80,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "SEO ou visibilite locale",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Actualiser et referencer site créé pour mon asso yoga www.kyzimi.org\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494693-actualiser-et-referencer-site-cree-pour-mon-asso-yoga-www-kyzimi-org"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Refonte du site design ergonomie migration workpress sio Il y a 2 heures Ouvert 500 € à 1 000 € 74 Offres 1188 Vues Bonjour, Nous recherchons un développeur web expérimenté dans l’univers haut de gamme pour assurer la migration du site de MAISON VENSER LUXURY, entreprise luxembourgeoise, de Squarespace vers WordPress, ainsi que sa refonte graphique, ergonomiqu... WordPress Migration ou refonte de site Web design +69 Websource Quentin Pollet Dan Salczer soqabee LaFactoryInc",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/494689-refonte-du-site-design-ergonomie-migration-workpress-sio",
       "extractionMethod": "anchor",
       "score": 75,
       "fit": "high",
@@ -522,95 +618,7 @@
       "remoteOnly": false,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Site internet\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494576-site-internet"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Construction Website With Local SEO",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/web-design/construction-website-with-local-seo",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Construction Website With Local SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/construction-website-with-local-seo"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "USA Auto ,truck an heavy equipment Transport .Need SEO,website calls and visitors from real shipping customers Growth",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/content-marketing/usa-auto-truck-heavy-equipment",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"USA Auto ,truck an heavy equipment Transport .Need SEO,website calls and visitors from real shipping customers Growth\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/content-marketing/usa-auto-truck-heavy-equipment"
-    },
-    {
-      "source": "Freelancer - remote devops deployment",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-management",
-      "platform": "freelancer",
-      "searchQuery": "remote devops deployment",
-      "remoteGuaranteed": false,
-      "title": "Real Estate Website SEO Manager",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Management Jobs. Find $$$ Website Management Jobs or hire a Website Manager to bid on your Website Management Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/website-management/real-estate-website-seo-manager",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Real Estate Website SEO Manager\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/website-management/real-estate-website-seo-manager"
-    },
-    {
-      "source": "Freelancer - remote devops deployment",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-management",
-      "platform": "freelancer",
-      "searchQuery": "remote devops deployment",
-      "remoteGuaranteed": false,
-      "title": "Fix Website SEO Issues",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Management Jobs. Find $$$ Website Management Jobs or hire a Website Manager to bid on your Website Management Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/google-website-optimizer/fix-website-seo-issues",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Fix Website SEO Issues\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/google-website-optimizer/fix-website-seo-issues"
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Refonte du site design ergonomie migration workpress sio\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494689-refonte-du-site-design-ergonomie-migration-workpress-sio"
     }
   ],
   "errors": []
