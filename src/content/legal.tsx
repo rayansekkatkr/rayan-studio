@@ -32,7 +32,7 @@ function terms(locale: Locale): LegalDoc {
     return {
       eyebrow: "Terms",
       title: "Terms of sale",
-      description: `Terms of sale for ${BRAND.name} software, product and web engineering services.`,
+      description: `Terms of sale for ${BRAND.name} software, product and web engineering services: quotes, payment, timelines, acceptance, intellectual property and liability.`,
       updated: UPDATED.en,
       sections: [
         {
@@ -180,7 +180,7 @@ function terms(locale: Locale): LegalDoc {
   return {
     eyebrow: "CGV",
     title: "Conditions générales de vente",
-    description: `Conditions générales de vente des prestations de conception et de développement logiciel et web de ${BRAND.name}.`,
+    description: `Conditions générales de vente des prestations logicielles et web de ${BRAND.name} : devis, paiement, délais, recette, propriété intellectuelle et responsabilité.`,
     updated: UPDATED.fr,
     sections: [
       {
@@ -336,7 +336,7 @@ function privacy(locale: Locale): LegalDoc {
     return {
       eyebrow: "Privacy",
       title: "Privacy policy",
-      description: `How ${BRAND.name} collects and uses personal data: forms, analytics, B2B prospecting, retention periods and your rights.`,
+      description: `How ${BRAND.name} collects and uses personal data: contact and project forms, analytics, B2B prospecting, retention periods and how to use your rights.`,
       updated: PRIVACY_UPDATED.en,
       sections: [
         {
@@ -766,7 +766,7 @@ function legalNotice(locale: Locale): LegalDoc {
     return {
       eyebrow: "Legal",
       title: "Legal notice",
-      description: `Legal notice of the ${BRAND.name} website: publisher, hosting provider and contact.`,
+      description: `Legal notice of the ${BRAND.name} website: publisher and registration details, hosting provider, intellectual property, liability and contact.`,
       updated: LEGAL_NOTICE_UPDATED.en,
       sections: [
         {
@@ -832,7 +832,7 @@ function legalNotice(locale: Locale): LegalDoc {
   return {
     eyebrow: "Mentions légales",
     title: "Mentions légales",
-    description: `Mentions légales du site ${BRAND.name} : éditeur, hébergeur et contact.`,
+    description: `Mentions légales du site ${BRAND.name} : éditeur et immatriculation, hébergeur, propriété intellectuelle, responsabilité et contact.`,
     updated: LEGAL_NOTICE_UPDATED.fr,
     sections: [
       {

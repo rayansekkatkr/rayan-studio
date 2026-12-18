@@ -21,6 +21,10 @@ export const pontFacturx: ProjectRecord = {
     fr: "Logiciel B2B de facturation électronique : conversion de PDF existants en Factur-X, création de factures et API pour les éditeurs.",
     en: "B2B e-invoicing software: converts existing PDFs to Factur-X, creates invoices and offers an API for software vendors.",
   },
+  seoDescription: {
+    fr: "Pont Factur-X, logiciel B2B de facturation électronique : conversion de PDF existants en Factur-X, création de factures et API pour les éditeurs.",
+    en: "Pont Factur-X, B2B e-invoicing software built by the studio: converts existing PDFs to Factur-X, creates invoices and offers an API for software vendors.",
+  },
   role: {
     fr: "Conception, design et développement par le studio",
     en: "Designed, built and shipped by the studio",

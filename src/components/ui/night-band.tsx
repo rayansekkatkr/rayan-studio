@@ -3,8 +3,10 @@ import { OffscreenPause } from "@/components/ui/offscreen-pause";
 import { cn } from "@/lib/utils";
 
 type NightBandProps = {
-  /** Atmosphere photo blended into the night background. Decorative. */
+  /** Atmosphere photo blended into the night background. */
   image?: string;
+  /** Only for a photo that says something. Left empty, the photo is decorative and screen readers skip it. */
+  imageAlt?: string;
   /** CSS object-position of the photo, to keep its subject on the right. */
   imagePosition?: string;
   /** Busy images (product screens) are dimmed further so the giant type stays clean. */
@@ -18,7 +20,7 @@ type NightBandProps = {
  * faded into it on the right, and a slow glow when there is no photo.
  * The header bar sits on top of it in its inverse (light ink) state.
  */
-export function NightBand({ image, imagePosition = "center", dim = false, children, className }: NightBandProps) {
+export function NightBand({ image, imageAlt = "", imagePosition = "center", dim = false, children, className }: NightBandProps) {
   return (
     <div
       data-night-band
@@ -27,7 +29,7 @@ export function NightBand({ image, imagePosition = "center", dim = false, childr
       {image ? (
         <Image
           src={image}
-          alt=""
+          alt={imageAlt}
           fill
           priority
           sizes="100vw"

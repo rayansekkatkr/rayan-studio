@@ -20,24 +20,24 @@ const CATEGORIES: InsightCategoryKey[] = ["articles", "guides", "checklists", "t
 
 const CATEGORY_META: Record<InsightCategoryKey, Record<Locale, { title: string; description: string }>> = {
   articles: {
-    fr: { title: "Articles", description: "Analyses et points de vue concrets sur la conception et la refonte de produits digitaux." },
-    en: { title: "Articles", description: "Concrete analysis and viewpoints on designing and rebuilding digital products." },
+    fr: { title: "Articles", description: "Analyses concrètes sur la conception et la refonte de produits digitaux : faire évoluer un site, repartir sur une base neuve, préserver l'acquis SEO." },
+    en: { title: "Articles", description: "Concrete analysis on designing and rebuilding digital products: when to evolve a website, when to start again and how to keep your SEO equity." },
   },
   guides: {
-    fr: { title: "Guides pratiques", description: "Des guides concrets pour préparer un SaaS, cadrer un MVP et choisir la bonne approche." },
-    en: { title: "Practical guides", description: "Concrete guides to prepare a SaaS, frame an MVP and choose the right approach." },
+    fr: { title: "Guides pratiques", description: "Des guides concrets pour préparer un projet SaaS, choisir les fonctionnalités d'une V1 et trancher entre no-code, outil existant et sur mesure." },
+    en: { title: "Practical guides", description: "Concrete guides to prepare a SaaS project, choose the features of a first version and decide between no-code, an existing tool and custom development." },
   },
   checklists: {
-    fr: { title: "Checklists", description: "Des checklists actionnables pour lancer une application ou refondre un site sans rien oublier." },
-    en: { title: "Checklists", description: "Actionable checklists to launch an application or redesign a website without missing anything." },
+    fr: { title: "Checklists", description: "Des checklists actionnables pour lancer une application, refondre un site ou préparer les déclarations du Cyber Resilience Act sans rien oublier." },
+    en: { title: "Checklists", description: "Actionable checklists to launch an application, redesign a website or prepare for Cyber Resilience Act reporting without missing anything." },
   },
   templates: {
-    fr: { title: "Modèles", description: "Des trames prêtes à copier pour cadrer vos projets digitaux." },
-    en: { title: "Templates", description: "Ready-to-copy templates to frame your digital projects." },
+    fr: { title: "Modèles", description: "Des trames prêtes à copier pour cadrer vos projets digitaux : problème, utilisateurs, workflow, périmètre, contraintes et critères de réussite." },
+    en: { title: "Templates", description: "Ready-to-copy templates to frame your digital projects: problem, users, workflow, scope, constraints and success criteria, section by section." },
   },
   tools: {
-    fr: { title: "Outils", description: "Des outils légers et gratuits pour évaluer la préparation de votre projet." },
-    en: { title: "Tools", description: "Light, free tools to assess how prepared your project is." },
+    fr: { title: "Outils", description: "Un outil gratuit pour évaluer la préparation de votre projet en cinq questions : utilisateurs, workflow, V1, intégrations et exploitation." },
+    en: { title: "Tools", description: "A free tool to assess how prepared your project is in five questions: primary user, main workflow, V1 features, integrations and operations." },
   },
 };
 

@@ -16,6 +16,10 @@ export const manteigaria: ProjectRecord = {
     fr: "Refonte concept du site d'une boulangerie artisanale, présentée en avant / après.",
     en: "Concept redesign of an artisan bakery website, presented as a before / after.",
   },
+  seoDescription: {
+    fr: "Refonte concept, non commandée, du site de la boulangerie artisanale Manteigaria par Rayan Studio, présentée en avant / après avec le site actuel.",
+    en: "Uncommissioned concept redesign of the website of Manteigaria, an artisan bakery, by Rayan Studio, presented as a before / after with the current site.",
+  },
   role: {
     fr: "Refonte concept réalisée par le studio, non commandée",
     en: "Concept redesign by the studio, uncommissioned",
