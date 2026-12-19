@@ -11,7 +11,7 @@ const SITE_SHOTS: Record<string, string> = {
   pick4me: "/realisations/sites/pick4me-site.webp",
   "pont-facturx": "/realisations/sites/pont-facturx-site.webp",
   goodcall: "/realisations/sites/goodcall-site.webp",
-  docextract: "/realisations/sites/docextract-site.webp",
+  docextract: "/realisations/sites/docextract-accueil.webp",
 };
 
 
@@ -155,10 +155,10 @@ export function HomeServicesA({ locale }: { locale: Locale }) {
       href: saasLandingPath(locale),
     },
     {
-      title: fr ? "Application créée avec l'IA" : "AI-built app review",
+      title: fr ? "Reprise d'application IA" : "AI-built app takeover",
       body: fr
-        ? "Lovable, Bolt, Cursor ou Claude Code : un bilan en mots simples, puis les réparations si vous le souhaitez."
-        : "Lovable, Bolt, Cursor or Claude Code: a report in plain words, then the fixes if you want them.",
+        ? "Votre application Lovable, Bolt ou Cursor est bloquée : je la reprends, la corrige et la mets en production."
+        : "Your Lovable, Bolt or Cursor app is stuck: I take it over, fix it and get it into production.",
       href: servicePath(locale, "ai-built-app"),
     },
     {

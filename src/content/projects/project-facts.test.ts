@@ -43,4 +43,17 @@ describe("project evidence contract", () => {
       expect(project.technologies.length, `${project.key} technologies`).toBeGreaterThan(0);
     }
   });
+
+  it("tells the DocExtract story from features only, without a performance figure", () => {
+    const project = getProject("docextract");
+    if (!project) throw new Error("DocExtract missing");
+    for (const locale of ["fr", "en"] as const) {
+      expect(project.challenge[locale].length, locale).toBeGreaterThan(0);
+      expect(project.solution[locale].length, locale).toBeGreaterThan(0);
+      expect(project.engineering[locale].length, locale).toBeGreaterThan(0);
+      expect(project.outcome[locale].length, locale).toBeGreaterThan(0);
+    }
+    expect(project.capabilities.length).toBeGreaterThan(0);
+    expect(stringify(project)).not.toMatch(/\d\s*%|\d+\s*(secondes?|seconds?|minutes?|heures?|hours?)\b/i);
+  });
 });

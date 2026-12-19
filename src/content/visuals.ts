@@ -6,7 +6,7 @@ export const SERVICE_VISUALS: Record<ServiceKey | "cra", string> = {
   applications: "/realisations/pick4me.webp",
   mvp: "/realisations/goodcall.webp",
   backends: "/realisations/pont-facturx-conversion.webp",
-  automation: "/realisations/docextract.png",
+  automation: "/realisations/docextract-accueil.webp",
   ai: "/services/ai.webp",
   web: "/services/web.webp",
   devops: "/services/devops.webp",
