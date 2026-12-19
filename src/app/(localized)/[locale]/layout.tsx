@@ -1,8 +1,13 @@
-import { RootBody, sharedMetadata, sharedViewport } from "@/app/_shared/root";
+import type { Metadata } from "next";
+import { RootBody, sharedMetadata, sharedViewport, siteAuthors } from "@/app/_shared/root";
 import { SUPPORTED_LOCALES, type Locale } from "@/lib/i18n";
 import "../../globals.css";
 
-export const metadata = sharedMetadata;
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return { ...sharedMetadata, authors: siteAuthors(locale === "en" ? "en" : "fr") };
+}
+
 export const viewport = sharedViewport;
 
 export const dynamicParams = false;

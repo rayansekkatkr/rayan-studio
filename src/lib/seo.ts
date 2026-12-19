@@ -90,7 +90,7 @@ export function buildServiceJsonLd(input: {
     description: input.description,
     serviceType: input.serviceType,
     url: `${input.siteUrl}${input.path}`,
-    provider: { "@type": "ProfessionalService", "@id": `${input.siteUrl}/#studio`, name: BRAND.name, url: input.siteUrl },
+    provider: { "@type": "ProfessionalService", "@id": `${input.siteUrl}/#studio`, name: BRAND.name, url: `${input.siteUrl}/${input.locale}` },
     areaServed: input.locale === "fr" ? "FR" : "Worldwide",
     availableLanguage: ["fr", "en"],
   };

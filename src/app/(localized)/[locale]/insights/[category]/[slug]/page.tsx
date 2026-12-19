@@ -71,7 +71,7 @@ export default async function Page({
     ...(insight.updatedAt ? { dateModified: insight.updatedAt } : {}),
     url: articleUrl,
     inLanguage: fr ? "fr-FR" : "en-US",
-    publisher: { "@type": "Organization", name: BRAND.name, url: siteUrl },
+    publisher: { "@type": "Organization", name: BRAND.name, url: `${siteUrl}/${locale}` },
   };
 
   return (
