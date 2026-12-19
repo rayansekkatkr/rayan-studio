@@ -23,6 +23,8 @@ export type ProjectRecord = {
   /** Public links shown on the case study (store pages, product site...). */
   links?: Array<{ label: LocalizedText; href: string }>;
   beforeUrl?: string;
+  /** Real captures of the same page, previous site then new one. The comparison replaces the hero image. */
+  beforeAfter?: { before: string; after: string; caption: LocalizedText };
   heroImage: string;
   featuredOrder?: number;
   tone: "light" | "dark" | "energy";

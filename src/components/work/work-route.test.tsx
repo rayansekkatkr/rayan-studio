@@ -1,4 +1,4 @@
-import { render } from "@testing-library/react";
+import { fireEvent, render } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { resolveProjectPage } from "@/components/work/resolve-project-page";
 import { ProjectSummaryPage } from "@/components/work/project-summary-page";
@@ -42,5 +42,18 @@ describe("project route resolution", () => {
     expect(container.textContent).toContain("Mission client");
     expect(getAllByRole("link", { name: /Voir le site/ })[0]).toHaveAttribute("href", project.liveUrl);
     expect(container.innerHTML).not.toContain("Schéma simplifié");
+  });
+
+  it("compares the previous and the new Rachel English website, with dated captures", () => {
+    const project = getProject("rachel-english");
+    if (!project) throw new Error("Rachel English missing");
+    const { container, getByRole, getByAltText } = render(<ProjectSummaryPage locale="fr" project={project} />);
+    const slider = getByRole("slider", { name: "Comparer avant et après, Rachel English" });
+    expect(getByAltText("Page d'accueil de l'ancien site Rachel English")).toBeInTheDocument();
+    const after = getByAltText("Page d'accueil du nouveau site Rachel English");
+    fireEvent.change(slider, { target: { value: "20" } });
+    expect(after.parentElement?.style.clipPath).toBe("inset(0 0 0 20%)");
+    expect(container.textContent).toContain("3 décembre 2026");
+    expect(container.textContent).not.toContain("Photos d'illustration");
   });
 });

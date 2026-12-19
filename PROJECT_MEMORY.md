@@ -1049,3 +1049,11 @@ Quand un changement important est fait:
 - Une mission avec `liveUrl` montre une vraie interface : le texte alternatif « Schéma simplifié » ne s'applique plus qu'aux missions sans site.
 - Reprise sur Réalisations, sur la landing sites web (en premier, libellé « Mission client ») et sur le service `web` (`relatedProjects`). Libellé de cette ligne : « Réalisations dans ce domaine : ».
 - Vérification : lint, typecheck, check:copy, Vitest 216/216, build 198 pages, Playwright sur le build 139 passés / 13 ignorés, pages inspectées à 1440 et 390 FR/EN sans débordement.
+
+### 2026-12-19 (comparaison avant/après Rachel English, branche `feat/rachel-english-before-after`)
+
+- Accord du client pour montrer son ancien site, transmis par Rayan le 2026-12-19.
+- Curseur de `ConceptGallery` extrait dans `src/components/ui/before-after.tsx`. Champ optionnel `beforeAfter` d'un projet : la comparaison remplace l'image d'ouverture de `ProjectSummaryPage`.
+- Captures réelles et datées (Wix le 3 décembre 2026, site en ligne le 19), recadrées sur les 610 premiers pixels à 1440. Pas de paire mobile : la capture étroite de Wix vient d'une fenêtre d'ordinateur réduite, pas d'un téléphone. Ne pas l'utiliser.
+- Les sept pages de formation existaient déjà sur l'ancien site : écrire « refaites », jamais « créées ».
+- Vérification : lint, typecheck, check:copy, Vitest 218/218, build 198 pages, Playwright 139 passés / 13 ignorés, curseur contrôlé au clavier à 1440 et 390 FR/EN.
