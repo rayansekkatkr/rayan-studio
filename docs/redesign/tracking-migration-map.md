@@ -23,7 +23,10 @@ hero, expertise, selected-work, services, studio, method, offers, insights, fina
 - cookie_consent { choice: accepted } when analytics consent is granted
 
 ## CTA event
-- cta_click { cta_id, source, destination, locale }
+- cta_click { cta_id, event_source, destination, locale }
+
+`source` is never sent to GA4, which would use it as the traffic source of the visit:
+`trackEvent` sends it as `event_source`.
 
 Approved cta_id values:
 - hero_start_project

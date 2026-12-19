@@ -1062,3 +1062,9 @@ Quand un changement important est fait:
 
 - `/fr/services` et `/en/services` ne recevaient aucun lien interne. Ajout de « Tous les services » / « All services » dans le pied de page (`src/content/navigation.ts`), chemin dans `servicesPath` (`src/lib/site-routes.ts`), test dans `site-footer.test.tsx`.
 - Vérification : lint, typecheck, check:copy, Vitest 220/220, build 198 pages, Playwright 139 passés / 13 ignorés, lien présent dans le HTML servi de six pages FR/EN.
+
+### 2026-12-20 (provenance des visites dans GA4, branche `fix/ga4-event-source`)
+
+- Constat : dans GA4, la plupart des visites avaient pour source un nom de bouton du site (`site_header`, `service_applications`). Les événements envoyaient un paramètre `source`, que GA4 prend pour la source de la visite.
+- `trackEvent` (`src/lib/analytics.ts`) l'envoie désormais sous le nom `event_source`. Les composants gardent leur propriété `source` ; l'origine des demandes (`lead-origin.ts`) ne change pas.
+- Les visites déjà enregistrées ne sont pas corrigées. À vérifier dans GA4 quelques jours après le déploiement.
