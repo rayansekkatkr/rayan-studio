@@ -31,6 +31,10 @@ const INSIGHT_CATEGORY_SLUGS: Record<InsightCategoryKey, Record<Locale, string>>
   tools: { fr: "outils", en: "tools" },
 };
 
+export function servicesPath(locale: Locale) {
+  return `/${locale}/services`;
+}
+
 export function servicePath(locale: Locale, key: ServiceKey) {
   return `/${locale}/services/${SERVICE_SLUGS[key][locale]}`;
 }

@@ -8,6 +8,7 @@ import {
   quotePath,
   saasLandingPath,
   servicePath,
+  servicesPath,
   websitesLandingPath,
   startProjectPath,
   studioPath,
@@ -56,6 +57,8 @@ export function getNavigation(locale: Locale): NavMenu[] {
         {
           label: fr ? "PAR BESOIN" : "BY NEED",
           links: [
+            // The only link to the services index: without it, search engines find it through the sitemap alone.
+            { label: fr ? "Tous les services" : "All services", href: servicesPath(locale) },
             { label: fr ? "Création de site internet" : "Website design", href: websitesLandingPath(locale) },
             { label: fr ? "Applications & SaaS sur mesure" : "Custom applications & SaaS", href: saasLandingPath(locale) },
             { label: fr ? "Demander un devis gratuit" : "Get a free quote", href: quotePath(locale) },

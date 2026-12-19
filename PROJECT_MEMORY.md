@@ -1057,3 +1057,8 @@ Quand un changement important est fait:
 - Captures réelles et datées (Wix le 3 décembre 2026, site en ligne le 19), recadrées sur les 610 premiers pixels à 1440. Pas de paire mobile : la capture étroite de Wix vient d'une fenêtre d'ordinateur réduite, pas d'un téléphone. Ne pas l'utiliser.
 - Les sept pages de formation existaient déjà sur l'ancien site : écrire « refaites », jamais « créées ».
 - Vérification : lint, typecheck, check:copy, Vitest 218/218, build 198 pages, Playwright 139 passés / 13 ignorés, curseur contrôlé au clavier à 1440 et 390 FR/EN.
+
+### 2026-12-20 (lien vers la page Services, branche `fix/services-internal-links`)
+
+- `/fr/services` et `/en/services` ne recevaient aucun lien interne. Ajout de « Tous les services » / « All services » dans le pied de page (`src/content/navigation.ts`), chemin dans `servicesPath` (`src/lib/site-routes.ts`), test dans `site-footer.test.tsx`.
+- Vérification : lint, typecheck, check:copy, Vitest 220/220, build 198 pages, Playwright 139 passés / 13 ignorés, lien présent dans le HTML servi de six pages FR/EN.
