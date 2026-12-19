@@ -20,3 +20,12 @@ it("labels Manteigaria as an uncommissioned concept in the portfolio", () => {
   const { container } = render(<WorkIndex locale="fr" />);
   expect(container.textContent).toContain("Concept, refonte non commandée");
 });
+
+it.each([
+  ["fr", "2 missions client"],
+  ["en", "2 client engagements"],
+] as const)("counts the client work in the %s page header", (locale, text) => {
+  const { container } = render(<WorkIndex locale={locale} />);
+  expect(container.textContent).toContain(text);
+  expect(container.textContent).toContain("Rachel English");
+});

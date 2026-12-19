@@ -23,7 +23,7 @@ const FILTERS: Array<{ id: Filter; label: Record<Locale, string> }> = [
 ];
 
 // Products shown one at a time in the carousel, flagship first.
-const PRODUCTS: ProjectKey[] = ["pick4me", "pont-facturx", "goodcall", "docextract", "manteigaria"];
+const PRODUCTS: ProjectKey[] = ["pick4me", "pont-facturx", "goodcall", "rachel-english", "docextract", "manteigaria"];
 const TECHNICAL: ProjectKey[] = ["ops-knowledge-agent", "ci-cd-platform", "product-infrastructure"];
 const FEATURED: ProjectKey[] = ["pick4me", "pont-facturx", "goodcall"];
 

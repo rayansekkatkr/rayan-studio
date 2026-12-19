@@ -54,6 +54,7 @@ export const WORK_FILTERS: Record<string, WorkFilter[]> = {
   "pont-facturx": ["apps"],
   goodcall: ["apps"],
   docextract: ["apps", "ai"],
+  "rachel-english": ["web"],
   manteigaria: ["web"],
   "ops-knowledge-agent": ["ai"],
   "ci-cd-platform": ["devops"],

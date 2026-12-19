@@ -5,6 +5,7 @@ export type ProjectKey =
   | "pont-facturx"
   | "goodcall"
   | "docextract"
+  | "rachel-english"
   | "manteigaria"
   | "ops-knowledge-agent"
   | "ci-cd-platform"

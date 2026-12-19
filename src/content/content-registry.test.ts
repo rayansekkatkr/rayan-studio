@@ -18,7 +18,7 @@ describe("content registries", () => {
     ]);
   });
 
-  it("registers the eight real project surfaces currently available", () => {
+  it("registers the nine real project surfaces currently available", () => {
     expect(PROJECTS.map((project) => project.key)).toEqual([
       "pick4me",
       "pont-facturx",
@@ -27,6 +27,7 @@ describe("content registries", () => {
       "ci-cd-platform",
       "product-infrastructure",
       "docextract",
+      "rachel-english",
       "manteigaria",
     ]);
     expect(getProject("ops-knowledge-agent")?.kind).toBe("demo");

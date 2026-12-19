@@ -8,10 +8,10 @@ export const KIND_LABELS: Record<ProjectRecord["kind"], Record<Locale, string>> 
   mission: { fr: "Mission client", en: "Client engagement" },
 };
 
-/** Screens of a product, or a simplified diagram for engagements and demonstrators. */
+/** Screens of a product or a client website, or a simplified diagram for other engagements and demonstrators. */
 export function projectImageAlt(project: ProjectRecord, locale: Locale) {
   const fr = locale === "fr";
-  if (project.kind === "demo" || project.kind === "mission" || project.key === "product-infrastructure") {
+  if (project.kind === "demo" || (project.kind === "mission" && !project.liveUrl) || project.key === "product-infrastructure") {
     return fr ? `Schéma simplifié : ${project.title}` : `Simplified diagram: ${project.title}`;
   }
   return fr ? `Interface du projet ${project.title}` : `${project.title} project interface`;

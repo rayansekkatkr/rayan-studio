@@ -56,4 +56,20 @@ describe("project evidence contract", () => {
     expect(project.capabilities.length).toBeGreaterThan(0);
     expect(stringify(project)).not.toMatch(/\d\s*%|\d+\s*(secondes?|seconds?|minutes?|heures?|hours?)\b/i);
   });
+
+  it("presents Rachel English as client work, with its live site and no business figure", () => {
+    const project = getProject("rachel-english");
+    if (!project) throw new Error("Rachel English missing");
+    expect(project.kind).toBe("mission");
+    expect(project.liveUrl).toBe("https://www.rachelenglish-edu.com/");
+    for (const locale of ["fr", "en"] as const) {
+      expect(project.challenge[locale].length, locale).toBeGreaterThan(0);
+      expect(project.outcome[locale].length, locale).toBeGreaterThan(0);
+    }
+    const { summary, challenge, solution, capabilities, engineering, outcome } = project;
+    // Audience, enquiries, reviews and fees belong to the client.
+    expect(stringify({ summary, challenge, solution, capabilities, engineering, outcome })).not.toMatch(
+      /%|₩|€|\d+\s*(clics?|clicks?|visites?|visits?|avis|reviews?|élèves|students)/i,
+    );
+  });
 });
