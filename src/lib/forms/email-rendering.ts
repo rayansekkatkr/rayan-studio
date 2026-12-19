@@ -95,7 +95,7 @@ function renderLayout(layout: Layout): string {
         <td style="background:${C.dark};padding:22px 32px;">
           <table role="presentation" cellpadding="0" cellspacing="0" border="0">
             <tr>
-              <td style="vertical-align:middle;padding-right:12px;"><img src="${escapeHtml(logoUrl)}" width="36" height="36" alt="" style="display:block;border:0;border-radius:6px;"></td>
+              <td style="vertical-align:middle;padding-right:12px;"><img src="${escapeHtml(logoUrl)}" width="28" height="32" alt="" style="display:block;border:0;"></td>
               <td style="vertical-align:middle;font:800 18px/22px ${FONT};letter-spacing:-0.02em;color:${C.darkFg};">${escapeHtml(BRAND.name)}</td>
             </tr>
           </table>
