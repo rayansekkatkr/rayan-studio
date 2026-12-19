@@ -1,6 +1,6 @@
 # SEO Search Console Checklist
 
-Derniere mise a jour: 2026-06-13
+Derniere mise a jour: 2026-12-19
 
 Objectif: rendre le SEO mesurable apres deploiement, verifier que Google peut crawler le site, puis suivre les pages qui commencent a recevoir des impressions.
 
@@ -55,19 +55,21 @@ Le `robots.txt` doit referencer le sitemap et ne pas bloquer les pages important
 Dans Search Console, utiliser "Inspection de l'URL" pour:
 
 ```text
-https://rayanstudios.com/fr
-https://rayanstudios.com/en
-https://rayanstudios.com/fr/refonte-site-internet
-https://rayanstudios.com/fr/creation-site-vitrine
-https://rayanstudios.com/fr/site-internet-petite-entreprise
-https://rayanstudios.com/en/website-redesign
-https://rayanstudios.com/en/small-business-website
-https://rayanstudios.com/site/restaurant/paris
-https://rayanstudios.com/site/hotel/paris
-https://rayanstudios.com/site/boulangerie/paris
+https://www.rayanstudios.com/fr
+https://www.rayanstudios.com/en
+https://www.rayanstudios.com/fr/creation-site-internet
+https://www.rayanstudios.com/fr/services/sites-web-refonte
+https://www.rayanstudios.com/fr/developpement-application-saas
+https://www.rayanstudios.com/fr/services/application-creee-avec-ia
+https://www.rayanstudios.com/en/website-design
+https://www.rayanstudios.com/en/services/premium-websites-redesign
+https://www.rayanstudios.com/en/application-saas-development
+https://www.rayanstudios.com/en/services/ai-built-app-review
 ```
 
 Demander l'indexation uniquement pour les pages propres et utiles.
+
+Ne pas demander l'indexation des 70 pages locales `/site/[metier]/[ville]`: elles sont volontairement en `noindex, follow` et absentes du sitemap depuis le 19 decembre 2026. Elles restent en ligne. Le statut "Exclue par la balise noindex" dans Search Console est donc normal pour ces pages. Ne pas les bloquer dans `robots.txt`, sinon Google ne peut plus lire le `noindex`.
 
 ## 4. Requetes A Suivre
 
