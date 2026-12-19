@@ -94,8 +94,10 @@ export function SiteHeader({ locale, topTheme = "light", quoteHref }: SiteHeader
         >
           <Link
             href={`/${locale}`}
-            className={cn("text-lg font-extrabold tracking-[-0.02em]", inverse ? "text-(--rs-dark-fg)" : "text-rs-fg")}
+            className={cn("flex items-center gap-2.5 text-lg font-extrabold tracking-[-0.02em]", inverse ? "text-(--rs-dark-fg)" : "text-rs-fg")}
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={inverse ? "/brand/logo-rayan-studio-light.svg" : "/brand/logo-rayan-studio.svg"} alt="" width={19} height={22} />
             Rayan Studio
           </Link>
 
