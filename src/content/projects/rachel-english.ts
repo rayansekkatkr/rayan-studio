@@ -1,8 +1,8 @@
 import type { ProjectRecord } from "./types";
 
-// Client website, published with the client's approval (given to Rayan on 2026-12-19). Every fact
-// was checked on the live site that day. Audience, enquiries, reviews and fees belong to the
-// client: never publish them here.
+// Client website, published with the client's approval, previous website included (given to Rayan
+// on 2026-12-19). Every fact was checked on the live site that day. Audience, enquiries, reviews
+// and fees belong to the client: never publish them here.
 export const rachelEnglish: ProjectRecord = {
   key: "rachel-english",
   slug: "rachel-english",
@@ -12,6 +12,16 @@ export const rachelEnglish: ProjectRecord = {
   liveUrl: "https://www.rachelenglish-edu.com/",
   links: [{ label: { fr: "Voir le site", en: "Visit the website" }, href: "https://www.rachelenglish-edu.com/" }],
   heroImage: "/realisations/rachel-english.webp",
+  // Both captures: 1440 px wide window, cropped to the top 610 px. No mobile pair: the only narrow
+  // capture of the Wix site comes from a resized desktop window, not from a phone.
+  beforeAfter: {
+    before: "/realisations/rachel-english-before.webp",
+    after: "/realisations/rachel-english-after.webp",
+    caption: {
+      fr: "Haut de la page d'accueil, sur ordinateur. Avant : l'ancien site sur Wix, le 3 décembre 2026. Après : le site en ligne, le 19 décembre 2026.",
+      en: "Top of the home page, on a computer. Before: the previous website on Wix, on 3 December 2026. After: the live website, on 19 December 2026.",
+    },
+  },
   tone: "light",
   categories: {
     fr: ["Refonte de site", "École d'anglais"],
@@ -47,6 +57,7 @@ export const rachelEnglish: ProjectRecord = {
   solution: {
     fr: [
       "Pages refaites en coréen : présentation de l'école, cours, coaching de rédaction en ligne, avis et règlement.",
+      "Sept pages de formation refaites : conversation, grammaire, TOEIC, TOEFL, IELTS, OPIc et TOEIC Speaking, junior.",
       "Un bouton KakaoTalk visible dès l'arrivée sur mobile, puis la réservation de visite sur Naver.",
       "Les horaires des coachs sont lus dans un Google Sheet. L'école les change sans passer par un développeur.",
       "Les cours enregistrés sont réunis sur une page, avec une recherche et des filtres par professeur, matière et période.",
@@ -54,6 +65,7 @@ export const rachelEnglish: ProjectRecord = {
     ],
     en: [
       "Pages rebuilt in Korean: about the academy, classes, online essay coaching, reviews and policies.",
+      "Seven course pages rebuilt: conversation, grammar, TOEIC, TOEFL, IELTS, OPIc and TOEIC Speaking, junior.",
       "A KakaoTalk button visible on arrival on mobile, followed by visit booking on Naver.",
       "Coaches' schedules are read from a Google Sheet. The academy changes them without a developer.",
       "Recorded lessons are gathered on one page, with a search and filters by teacher, subject and period.",

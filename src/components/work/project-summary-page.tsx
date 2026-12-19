@@ -7,6 +7,7 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 import { TechChips } from "@/components/ui/tech-chips";
 import { ArticleAsideCard, ArticleLayout, AsideLinkLabel } from "@/components/article/article-layout";
 import { ArticleBlock, NumberedGrid, NumberedList, PullQuote } from "@/components/article/article-blocks";
+import { BeforeAfter } from "@/components/ui/before-after";
 import { ClosingCta } from "@/components/ui/closing-cta";
 import type { ProjectRecord } from "@/content/projects";
 import type { Locale } from "@/lib/i18n";
@@ -114,17 +115,40 @@ export function ProjectSummaryPage({ locale, project }: { locale: Locale; projec
               {fr ? "Tous les projets" : "All projects"}
             </Link>
           </div>
-          <div className="mt-12 overflow-hidden rounded-(--rs-radius-md) border border-(--rs-border)">
-            <Image
-              src={project.heroImage}
-              alt={projectImageAlt(project, locale)}
-              width={1600}
-              height={900}
-              priority
-              sizes="(min-width: 1280px) 1200px, 100vw"
-              className="h-auto w-full object-cover"
-            />
-          </div>
+          {project.beforeAfter ? (
+            <figure className="mt-12">
+              <BeforeAfter
+                locale={locale}
+                name={project.title}
+                before={{
+                  src: project.beforeAfter.before,
+                  alt: fr ? `Page d'accueil de l'ancien site ${project.title}` : `Home page of the previous ${project.title} website`,
+                }}
+                after={{
+                  src: project.beforeAfter.after,
+                  alt: fr ? `Page d'accueil du nouveau site ${project.title}` : `Home page of the new ${project.title} website`,
+                }}
+                priority
+                className="rounded-(--rs-radius-md) md:aspect-[1440/610]"
+                imageClassName="object-left-top"
+              />
+              <figcaption className="mt-3 max-w-[70ch] text-sm leading-relaxed text-rs-muted">
+                {project.beforeAfter.caption[locale]}
+              </figcaption>
+            </figure>
+          ) : (
+            <div className="mt-12 overflow-hidden rounded-(--rs-radius-md) border border-(--rs-border)">
+              <Image
+                src={project.heroImage}
+                alt={projectImageAlt(project, locale)}
+                width={1600}
+                height={900}
+                priority
+                sizes="(min-width: 1280px) 1200px, 100vw"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+          )}
         </Container>
       </NightBand>
 
