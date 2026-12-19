@@ -64,7 +64,7 @@ export function getNavigation(locale: Locale): NavMenu[] {
         {
           label: fr ? "CONCEVOIR" : "BUILD",
           links: [
-            { label: fr ? "Applications web & SaaS" : "Web applications & SaaS", href: servicePath(locale, "applications") },
+            { label: fr ? "Logiciels sur mesure pour PME" : "Custom software for SMEs", href: servicePath(locale, "applications") },
             { label: fr ? "MVP & produits digitaux" : "MVP & digital products", href: servicePath(locale, "mvp") },
             { label: "APIs & backends", href: servicePath(locale, "backends") },
             { label: fr ? "Sites web & refonte" : "Websites & redesign", href: servicePath(locale, "web") },
@@ -76,7 +76,7 @@ export function getNavigation(locale: Locale): NavMenu[] {
             { label: fr ? "Automatisation & IA" : "Automation & AI", href: servicePath(locale, "automation") },
             { label: fr ? "IA générative en entreprise" : "Generative AI for business", href: servicePath(locale, "ai") },
             { label: fr ? "DevOps, cloud & déploiement" : "DevOps, cloud & deployment", href: servicePath(locale, "devops") },
-            { label: fr ? "Application créée avec l'IA" : "AI-built app review", href: servicePath(locale, "ai-built-app") },
+            { label: fr ? "Reprise d'application IA" : "AI-built app takeover", href: servicePath(locale, "ai-built-app") },
             { label: getCraPage(locale).serviceCard.title, href: craPath(locale) },
           ],
         },

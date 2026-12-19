@@ -1,5 +1,5 @@
 import { BRAND } from "@/lib/brand";
-import type { ContactSubmission, ProjectSubmission } from "./types";
+import type { ContactSubmission, LeadOrigin, ProjectSubmission } from "./types";
 
 export function escapeHtml(text: string): string {
   return text
@@ -22,6 +22,32 @@ function htmlField(label: string, value: string, multiline = false): string {
   return `<p><strong>${label}:</strong>${multiline ? "<br/>" : " "}${safe}</p>`;
 }
 
+const ORIGIN_LABELS: Record<keyof LeadOrigin, string> = {
+  landingPage: "Première page visitée",
+  conversionPage: "Page du formulaire",
+  source: "Source",
+  campaign: "Campagne (UTM)",
+  cta: "Dernier bouton cliqué",
+};
+
+/** Only what is known is listed; nothing at all when the origin is missing. */
+function originRows(origin: LeadOrigin | undefined): Array<[string, string]> {
+  return (Object.keys(ORIGIN_LABELS) as Array<keyof LeadOrigin>).flatMap((field) => {
+    const value = origin?.[field];
+    return value ? [[ORIGIN_LABELS[field], value] as [string, string]] : [];
+  });
+}
+
+function originText(origin: LeadOrigin | undefined): string[] {
+  const rows = originRows(origin);
+  return rows.length > 0 ? ["", "Origine de la demande:", ...rows.map(([label, value]) => `${label}: ${value}`)] : [];
+}
+
+function originHtml(origin: LeadOrigin | undefined): string[] {
+  const rows = originRows(origin);
+  return rows.length > 0 ? ["<h3>Origine de la demande</h3>", ...rows.map(([label, value]) => htmlField(label, value))] : [];
+}
+
 export function renderContactEmail(value: ContactSubmission): RenderedEmail {
   const subject = `Contact - ${BRAND.name}: ${value.subject}`.slice(0, 200);
 
@@ -34,6 +60,7 @@ export function renderContactEmail(value: ContactSubmission): RenderedEmail {
     "",
     "Message:",
     value.message,
+    ...originText(value.origin),
   ].join("\n");
 
   const htmlContent = [
@@ -43,6 +70,7 @@ export function renderContactEmail(value: ContactSubmission): RenderedEmail {
     htmlField("Sujet", value.subject),
     htmlField("Locale", value.locale),
     htmlField("Message", value.message, true),
+    ...originHtml(value.origin),
   ].join("\n");
 
   return { subject, textContent, htmlContent, tags: ["lead-rayan-studio-contact"] };
@@ -65,6 +93,7 @@ export function renderProjectEmail(value: ProjectSubmission): RenderedEmail {
     "",
     "OBJECTIF:",
     value.objective,
+    ...originText(value.origin),
   ].join("\n");
 
   const htmlContent = [
@@ -78,6 +107,7 @@ export function renderProjectEmail(value: ProjectSubmission): RenderedEmail {
     htmlField("Budget", budget),
     htmlField("Locale", value.locale),
     htmlField("Objectif", value.objective, true),
+    ...originHtml(value.origin),
   ].join("\n");
 
   return { subject, textContent, htmlContent, tags: ["lead-rayan-studio-project"] };

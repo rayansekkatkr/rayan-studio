@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter_Tight } from "next/font/google";
+import { LeadOriginRecorder } from "@/components/analytics/lead-origin-recorder";
 import { AnalyticsLoader } from "@/components/site/AnalyticsLoader";
 import { CookieConsent } from "@/components/site/CookieConsent";
 import { WebVitalsReporter } from "@/components/site/WebVitalsReporter";
@@ -118,6 +119,7 @@ export function RootBody({ children, locale = "fr" }: { children: React.ReactNod
       {gaId ? <CookieConsent /> : null}
       {gaId ? <AnalyticsLoader gaId={gaId} /> : null}
       {gaId ? <WebVitalsReporter /> : null}
+      <LeadOriginRecorder />
       {children}
     </body>
   );

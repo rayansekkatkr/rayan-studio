@@ -3,6 +3,8 @@
 import { useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
+import { leadOrigin } from "@/lib/lead-origin";
+import { FormPrivacyNote } from "./form-privacy-note";
 import { FormStatus } from "./form-status";
 
 type ContactFormState = {
@@ -83,7 +85,7 @@ export function ContactForm({
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ locale, ...formState }),
+        body: JSON.stringify({ locale, ...formState, origin: leadOrigin() }),
       });
       const body = (await response.json().catch(() => ({}))) as { ok?: boolean; code?: string };
 
@@ -202,6 +204,7 @@ export function ContactForm({
         </button>
         <FormStatus state={status} message={statusMessage} />
       </div>
+      <FormPrivacyNote locale={locale} />
     </form>
   );
 }

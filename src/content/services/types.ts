@@ -1,5 +1,6 @@
 import type { Locale } from "@/lib/i18n";
-import type { ServiceKey } from "@/lib/site-routes";
+import type { ProjectKey } from "@/content/projects/types";
+import type { QuoteType, ServiceKey } from "@/lib/site-routes";
 
 export type ServiceRecord = {
   key: ServiceKey;
@@ -9,6 +10,10 @@ export type ServiceRecord = {
   description: Record<Locale, string>;
   /** Search-oriented title and meta description (the visible title stays editorial). */
   seo: Record<Locale, { title: string; description: string }>;
+  /** Replaces the free-quote button: its label, the note shown next to it and the form it opens. */
+  cta?: { quoteType: QuoteType; label: Record<Locale, string>; note: Record<Locale, string> };
+  /** Studio projects of the same kind, linked under the use cases. */
+  relatedProjects?: ProjectKey[];
   /** What the client gets, shown before the list of what is built. */
   benefits: Record<Locale, Array<{ title: string; body: string }>>;
   problem: Record<Locale, string>;

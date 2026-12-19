@@ -115,13 +115,13 @@ export function HomeHero({ locale }: { locale: Locale }) {
 
             {/* Third audience, kept as a text link so the two paths and the quote stay the main choices. */}
             <p className="mt-5 text-base leading-relaxed text-rs-muted">
-              {fr ? "Application déjà créée avec l'IA ? " : "Already built your app with AI? "}
+              {fr ? "Application créée avec l'IA et bloquée ? " : "AI-built app stuck? "}
               <TrackedLink
                 href={aiAppReview}
                 event={{ ctaId: "hero_ai_built_app", source: "home_hero", destination: aiAppReview, locale }}
                 className="font-semibold text-rs-fg underline underline-offset-4 transition-colors duration-150 hover:text-rs-accent-fg"
               >
-                {fr ? "Faites-la vérifier avant d'accueillir vos clients" : "Have it checked before your customers arrive"}
+                {fr ? "Je la reprends et la mets en production" : "I take it over and get it into production"}
               </TrackedLink>
             </p>
           </div>

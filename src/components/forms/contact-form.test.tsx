@@ -40,6 +40,13 @@ describe("ContactForm", () => {
       expect(screen.getByRole("status")).toHaveTextContent(/envoyé|merci/i);
     });
     expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body).origin).toMatchObject({ conversionPage: window.location.pathname });
+  });
+
+  it("says that the origin of the visit is attached, with a link to the privacy policy", () => {
+    render(<ContactForm locale="fr" />);
+    expect(screen.getByText(/provenance de votre visite/i)).toBeVisible();
+    expect(screen.getByRole("link", { name: /confidentialité/i })).toHaveAttribute("href", "/politique-confidentialite");
   });
 
   it("preserves fields after a network error", async () => {
