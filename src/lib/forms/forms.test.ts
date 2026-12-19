@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   validateContactSubmission,
@@ -169,11 +171,18 @@ describe("lead origin", () => {
   it("is escaped in the HTML email", () => {
     const result = validateContactSubmission({ ...contact, origin: { cta: "<img src=x>" } });
     if (!result.ok) throw new Error("expected a valid submission");
-    expect(renderContactEmail(result.value).htmlContent).not.toContain("<img");
+    expect(renderContactEmail(result.value).htmlContent).not.toContain("<img src=x>");
   });
 });
 
 describe("escaping and email rendering", () => {
+  it("shows the PNG logo hosted on the site, never an SVG", () => {
+    const rendered = renderContactEmail({ locale: "fr", name: "Rayan", email: "rayan@example.com", subject: "Question", message: "Bonjour" });
+    expect(rendered.htmlContent).toContain(`/email/logo-rayan-studio.png"`);
+    expect(rendered.htmlContent).not.toContain(".svg");
+    expect(existsSync(join(process.cwd(), "public/email/logo-rayan-studio.png"))).toBe(true);
+  });
+
   it("escapes script and quotes", () => {
     const escaped = escapeHtml('<script>"x"</script>');
     expect(escaped).not.toContain("<script>");
@@ -191,7 +200,7 @@ describe("escaping and email rendering", () => {
     });
     expect(rendered.tags).toEqual(["lead-rayan-studio-contact"]);
     expect(rendered.htmlContent).not.toContain("<b>Rayan</b>");
-    expect(rendered.htmlContent).not.toContain("<img");
+    expect(rendered.htmlContent).not.toContain("<img src=x>");
     expect(rendered.htmlContent).toContain("&lt;b&gt;Rayan&lt;/b&gt;");
     expect(rendered.textContent).toContain("Bonjour <img src=x>");
   });
