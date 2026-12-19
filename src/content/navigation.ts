@@ -31,14 +31,15 @@ export type NavMenu = {
   featured?: NavFeatured;
 };
 
-export type PrimaryNavLink = NavLink & { key: "websites" | "applications" | "work" | "studio" };
+export type PrimaryNavLink = NavLink & { key: "websites" | "applications" | "ai-built-app" | "work" | "studio" };
 
-/** Header navigation: four direct links, no dropdowns. The footer keeps the full map of the site. */
+/** Header navigation: five direct links, no dropdowns. The footer keeps the full map of the site. */
 export function getPrimaryNav(locale: Locale): PrimaryNavLink[] {
   const fr = locale === "fr";
   return [
     { key: "websites", label: fr ? "Sites web" : "Websites", href: websitesLandingPath(locale) },
     { key: "applications", label: fr ? "Applications" : "Applications", href: saasLandingPath(locale) },
+    { key: "ai-built-app", label: fr ? "App créée avec l'IA" : "AI-built app", href: servicePath(locale, "ai-built-app") },
     { key: "work", label: fr ? "Réalisations" : "Work", href: workPath(locale) },
     { key: "studio", label: "Studio", href: studioPath(locale, "studio") },
   ];

@@ -16,8 +16,8 @@ function expectUrl(path: string) {
 }
 
 describe("canonical sitemap", () => {
-  it("contains exactly 70 local SEO routes", () => {
-    expect(urls.filter((url) => url.startsWith(`${base}/site/`)).length).toBe(70);
+  it("lists no local landing: they are noindex", () => {
+    expect(urls.filter((url) => url.startsWith(`${base}/site/`))).toEqual([]);
   });
 
   it("contains both homepages", () => {
@@ -76,7 +76,7 @@ describe("canonical sitemap", () => {
     expect(cra?.alternates?.languages).toMatchObject({
       fr: `${base}/fr/cyber-resilience-act`,
       en: `${base}/en/cyber-resilience-act`,
-      "x-default": `${base}/en/cyber-resilience-act`,
+      "x-default": `${base}/fr/cyber-resilience-act`,
     });
     expectUrl("/fr/cyber-resilience-act");
   });
@@ -87,17 +87,12 @@ describe("canonical sitemap", () => {
     }
   });
 
-  it("gives bilingual groups fr, en and x-default alternates and none to local SEO", () => {
+  it("gives bilingual groups fr, en and x-default (French) alternates", () => {
     const home = entries.find((entry) => entry.url === `${base}/fr`);
     expect(home?.alternates?.languages).toMatchObject({
       fr: `${base}/fr`,
       en: `${base}/en`,
-      "x-default": `${base}/en`,
+      "x-default": `${base}/fr`,
     });
-
-    const localEntry = entries.find((entry) => entry.url.startsWith(`${base}/site/`));
-    expect(localEntry?.alternates).toBeUndefined();
-    expect(localEntry?.changeFrequency).toBe("monthly");
-    expect(localEntry?.priority).toBe(0.7);
   });
 });

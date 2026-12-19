@@ -8,10 +8,10 @@ test.beforeEach(async ({ page }) => {
 test.describe("desktop navigation", () => {
   test.skip(({ isMobile }) => isMobile, "desktop-only links");
 
-  test("the header shows four direct links that reach their pages", async ({ page }) => {
+  test("the header shows five direct links that reach their pages", async ({ page }) => {
     await page.goto("/fr");
     const nav = page.getByRole("navigation", { name: "Navigation principale" });
-    await expect(nav.getByRole("link")).toHaveCount(4);
+    await expect(nav.getByRole("link")).toHaveCount(5);
     await expect(nav.getByRole("button")).toHaveCount(0);
     await nav.getByRole("link", { name: "Réalisations", exact: true }).click();
     await expect(page).toHaveURL(/\/fr\/work$/);

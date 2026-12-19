@@ -72,7 +72,8 @@ Styling : Tailwind + classes globales dans `src/app/globals.css` (`.brand-wordma
 - Nom, fondateur, email, WhatsApp, URL → `src/lib/brand.ts`, jamais en dur dans un composant.
 - Locales et détection → `src/lib/i18n.ts` (`fr` | `en` uniquement).
 - Villes et secteurs SEO → `src/lib/local-seo.ts`. Ajouter une ville/secteur ici propage aux
-  70 combinaisons, au sitemap et au contenu enrichi.
+  70 combinaisons et au contenu enrichi. Ces pages sont en `noindex, follow` et hors sitemap
+  depuis le 2026-12-19 (en ligne, ne pas les supprimer ni les bloquer dans `robots.ts`).
 - Chemins des pages → `src/lib/site-routes.ts`, jamais de `/fr/...` ou `/en/...` en dur.
 - Pages légales → `src/content/legal.tsx`. Chaque affirmation (champs collectés, traceurs,
   sous-traitants, durées) doit refléter le code : `src/lib/forms/validation.ts`,

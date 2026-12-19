@@ -3,7 +3,6 @@ import { INSIGHTS, isInsightAvailable } from "@/content/insights";
 import { PROJECTS } from "@/content/projects";
 import { SERVICES } from "@/content/services";
 import { getSiteUrl } from "@/lib/brand";
-import { getAllLocalSeoCombos } from "@/lib/local-seo";
 import {
   contactPath,
   craPath,
@@ -48,8 +47,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const languages = {
       fr: `${baseUrl}${frPath}`,
       en: `${baseUrl}${enPath}`,
-      // Same fallback as the middleware: unmatched languages get English.
-      "x-default": `${baseUrl}${enPath}`,
+      // French is the default site, as on "/" (preferredLocaleFromHeader).
+      "x-default": `${baseUrl}${frPath}`,
     };
     return [frPath, enPath].map((path) => ({
       url: `${baseUrl}${path}`,
@@ -120,18 +119,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
   }
 
-  function localSeoEntries(): MetadataRoute.Sitemap {
-    return getAllLocalSeoCombos().map(({ sector, city }) => ({
-      url: `${baseUrl}/site/${sector.slug}/${city.slug}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    }));
-  }
-
   const legalEntries: MetadataRoute.Sitemap = LEGAL_DOCS.flatMap((doc) =>
     localizedPair(legalPath("fr", doc), legalPath("en", doc), 0.4),
   );
 
+  // The 70 local landings (/site/[sector]/[city]) are noindex, so they are not listed here.
   return [
     ...localizedPair("/fr", "/en", 1, "weekly"),
     ...serviceEntries(),
@@ -140,6 +132,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...conversionEntries(),
     ...insightEntries(),
     ...legalEntries,
-    ...localSeoEntries(),
   ];
 }

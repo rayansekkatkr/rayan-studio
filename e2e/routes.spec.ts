@@ -8,7 +8,7 @@ type Redirect = { source: string; destination: string; permanent: boolean };
 const redirects = LEGACY_REDIRECTS as Redirect[];
 
 test.describe("local SEO routes", () => {
-  test("all 70 local routes return 200 without redirecting", async ({ request }) => {
+  test("all 70 local routes return 200, noindex, without redirecting", async ({ request }) => {
     const combos = getAllLocalSeoCombos();
     expect(combos).toHaveLength(70);
     for (const { sector, city } of combos) {
@@ -16,6 +16,10 @@ test.describe("local SEO routes", () => {
         maxRedirects: 0,
       });
       expect(response.status(), `/site/${sector.slug}/${city.slug}`).toBe(200);
+      const html = await response.text();
+      expect(html, `/site/${sector.slug}/${city.slug}`).toContain('<meta name="robots" content="noindex, follow"/>');
+      // The site-wide googlebot directive says "index": it must not survive on these pages.
+      expect(html).not.toContain('name="googlebot"');
     }
   });
 
@@ -30,6 +34,22 @@ test.describe("local SEO routes", () => {
     ).toHaveAttribute("href", "/fr/demarrer-un-projet");
     await expect(page.getByText(/Contexte local à Paris/)).toBeVisible();
   });
+});
+
+test.describe("root language redirect", () => {
+  const CASES: Array<[string, string]> = [
+    ["", "/fr"],
+    ["de-DE,de;q=0.9", "/fr"],
+    ["fr-FR,fr;q=0.9,en;q=0.8", "/fr"],
+    ["en-US,en;q=0.9,fr;q=0.8", "/en"],
+  ];
+  for (const [language, destination] of CASES) {
+    test(`"/" with Accept-Language "${language}" goes to ${destination}`, async ({ request }) => {
+      const response = await request.get("/", { maxRedirects: 0, headers: { "Accept-Language": language } });
+      expect(response.status()).toBe(307);
+      expect(new URL(response.headers()["location"], "http://127.0.0.1:3000").pathname).toBe(destination);
+    });
+  }
 });
 
 test.describe("legacy redirects", () => {

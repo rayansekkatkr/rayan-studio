@@ -43,6 +43,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     alternates: {
       canonical: `/site/${sector.slug}/${city.slug}`,
     },
+    // Online for visitors, out of the index (2026-12-19). Keep them crawlable in robots.ts:
+    // a blocked page cannot show its noindex. Reindexing means adding them back to sitemap.ts.
+    robots: { index: false, follow: true },
   };
 }
 
