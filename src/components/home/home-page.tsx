@@ -44,7 +44,8 @@ function buildHomeJsonLd(locale: Locale) {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         name: BRAND.name,
-        url: siteUrl,
+        // One website, one address in both languages: "/" only redirects to it.
+        url: `${siteUrl}/fr`,
         publisher: { "@id": `${siteUrl}/#studio` },
         inLanguage: ["fr", "en"],
       },

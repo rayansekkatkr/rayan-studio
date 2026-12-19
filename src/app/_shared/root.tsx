@@ -4,7 +4,9 @@ import { AnalyticsLoader } from "@/components/site/AnalyticsLoader";
 import { CookieConsent } from "@/components/site/CookieConsent";
 import { WebVitalsReporter } from "@/components/site/WebVitalsReporter";
 import { BRAND, getSiteUrl } from "@/lib/brand";
+import type { Locale } from "@/lib/i18n";
 import { getGoogleSiteVerification } from "@/lib/seo-verification";
+import { studioPath } from "@/lib/site-routes";
 
 // Direction A (2026-10-31): a heavy grotesque for headings and UI, a serif for key sentences.
 const sansFont = Inter_Tight({
@@ -20,6 +22,11 @@ const serifFont = Instrument_Serif({
   variable: "--rs-font-serif",
   display: "swap",
 });
+
+/** Printed as <link rel="author">: the founder's page. Not "/", which only redirects. */
+export function siteAuthors(locale: Locale): Metadata["authors"] {
+  return [{ name: BRAND.founder, url: `${getSiteUrl()}${studioPath(locale, "rayan")}` }];
+}
 
 export const sharedMetadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -44,7 +51,7 @@ export const sharedMetadata: Metadata = {
     "freelance web",
     "next.js",
   ],
-  authors: [{ name: BRAND.founder, url: getSiteUrl() }],
+  authors: siteAuthors("fr"),
   creator: BRAND.founder,
   publisher: BRAND.name,
   icons: {

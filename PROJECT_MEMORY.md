@@ -1019,3 +1019,14 @@ Quand un changement important est fait:
 - Menu du header (bureau et mobile) : cinquième lien « App créée avec l'IA » / « AI-built app ». L'accueil avait déjà le lien (héros et section services).
 - Domaine nu vérifié en production : `https://rayanstudios.com/*` → 308 vers `https://www.rayanstudios.com/*`, chemin et paramètres conservés (réglage Vercel, rien dans le code). `http://` sans www fait deux 308 (https puis www).
 - Vérification : lint, typecheck, check:copy, Vitest 173/173, scripts 127 passés / 1 ignoré, build 196 pages, redirections et balises contrôlées sur le build, menu mesuré de 320 à 1440 sans débordement. Playwright sur le build : 129 passés / 13 ignorés / 2 délais dépassés (axe sur `/fr`, machine chargée), repassés 4 fois sur 4 isolément.
+
+### 2026-12-19 (racine `/` en 308 vers `/fr`, branche `fix/root-308-french`)
+
+- Constat (Search Console) : `/fr` non indexé, Google retenait `https://www.rayanstudios.com/` comme canonique à cause de la redirection temporaire (307).
+- `/` : 308 vers `/fr` par défaut (Googlebot, français, autres langues), 307 vers `/en` seulement si le navigateur classe l'anglais avant le français. En-têtes `Vary: Accept-Language` et `Cache-Control: private, no-store` : ni navigateur ni cache partagé ne peut servir une langue à la place de l'autre.
+- Piège : `middleware.ts` était à la racine du dépôt alors que l'app est dans `src/`, donc Next ne l'a jamais compilé (manifeste vide). La redirection venait de `src/app/(default)/page.tsx`, qui ne peut pas envoyer `Vary`. Les deux sont remplacés par `src/app/(default)/route.ts`.
+- `docs/seo-search-console-checklist.md`, section 2 : adresses en `www`.
+- Branches mergées supprimées en local et sur GitHub : `feat/seo-root-fr-local-noindex`, `docs/search-console-checklist`.
+- Paramètres de campagne conservés : `/?utm_source=…` → `/fr?utm_source=…` (avant, ils étaient perdus).
+- Plus de signal vers la racine nue sur les pages indexables : `<link rel="author">` → page Rayan Sekkat dans la langue de la page (`siteAuthors`), `WebSite.url` → `/fr` sur les deux accueils (un seul site, une seule adresse), adresse du studio dans les données des services, articles et page CRA → `/fr` ou `/en`. Restent volontairement : les 70 landings en `noindex` et les anciennes pages déjà redirigées. Les `@id` (`/#studio`, `/#website`) sont des identifiants, ne pas les changer.
+- Vérification : lint, typecheck, check:copy, Vitest 189/189, scripts 127 passés / 1 ignoré, build 196 pages, en-têtes contrôlés sur le build en alternant les langues, Playwright 137 passés / 13 ignorés (un test de cette branche attendait `%20`, Next écrit `+` : corrigé et repassé). À confirmer après déploiement : en-têtes et cache sur Vercel.

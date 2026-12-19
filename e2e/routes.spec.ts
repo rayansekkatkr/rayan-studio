@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 // eslint-disable-next-line
 import { LEGACY_REDIRECTS } from "../config/legacy-redirects.mjs";
+import { getSiteUrl } from "../src/lib/brand";
 import { getAllLocalSeoCombos } from "../src/lib/local-seo";
 import { declineAnalytics } from "./fixtures";
 
@@ -37,19 +38,29 @@ test.describe("local SEO routes", () => {
 });
 
 test.describe("root language redirect", () => {
-  const CASES: Array<[string, string]> = [
-    ["", "/fr"],
-    ["de-DE,de;q=0.9", "/fr"],
-    ["fr-FR,fr;q=0.9,en;q=0.8", "/fr"],
-    ["en-US,en;q=0.9,fr;q=0.8", "/en"],
+  // French is the permanent home of "/": Google then keeps /fr as the canonical page, not "/".
+  const CASES: Array<[string, number, string]> = [
+    ["", 308, "/fr"],
+    ["de-DE,de;q=0.9", 308, "/fr"],
+    ["fr-FR,fr;q=0.9,en;q=0.8", 308, "/fr"],
+    ["en-US,en;q=0.9,fr;q=0.8", 307, "/en"],
   ];
-  for (const [language, destination] of CASES) {
-    test(`"/" with Accept-Language "${language}" goes to ${destination}`, async ({ request }) => {
+  for (const [language, status, destination] of CASES) {
+    test(`"/" with Accept-Language "${language}" goes to ${destination} (${status})`, async ({ request }) => {
       const response = await request.get("/", { maxRedirects: 0, headers: { "Accept-Language": language } });
-      expect(response.status()).toBe(307);
+      expect(response.status()).toBe(status);
+      expect(response.headers()["vary"]).toMatch(/accept-language/i);
+      expect(response.headers()["cache-control"]).toContain("no-store");
       expect(new URL(response.headers()["location"], "http://127.0.0.1:3000").pathname).toBe(destination);
     });
   }
+});
+
+test("the root redirect keeps the campaign parameters", async ({ request }) => {
+  const response = await request.get("/?utm_source=google&utm_campaign=a%20b", { maxRedirects: 0, headers: { "Accept-Language": "fr" } });
+  const { pathname, searchParams } = new URL(response.headers()["location"], "http://127.0.0.1:3000");
+  expect(pathname).toBe("/fr");
+  expect(Object.fromEntries(searchParams)).toEqual({ utm_source: "google", utm_campaign: "a b" });
 });
 
 test.describe("legacy redirects", () => {
@@ -83,6 +94,8 @@ test.describe("legacy redirects", () => {
 
 test.describe("canonical route families", () => {
   const FAMILIES: string[] = [
+    "/fr",
+    "/en",
     "/fr/services/applications-web-saas",
     "/en/services/web-applications-saas",
     "/fr/services/ia-generative-entreprise",
@@ -102,9 +115,12 @@ test.describe("canonical route families", () => {
   ];
 
   for (const route of FAMILIES) {
-    test(`${route} returns 200 without redirect`, async ({ request }) => {
+    test(`${route} returns 200 without redirect and never presents "/" as a page`, async ({ request }) => {
       const response = await request.get(route, { maxRedirects: 0 });
       expect(response.status()).toBe(200);
+      const html = await response.text();
+      expect(html).not.toContain(`href="${getSiteUrl()}"`);
+      expect(html).not.toContain(`"url":"${getSiteUrl()}"`);
     });
   }
 });

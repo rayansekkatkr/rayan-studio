@@ -37,15 +37,15 @@ curl -s https://rayanstudios.com/fr | grep "google-site-verification"
 Soumettre ce sitemap dans Search Console:
 
 ```text
-https://rayanstudios.com/sitemap.xml
+https://www.rayanstudios.com/sitemap.xml
 ```
 
 Verifier aussi:
 
 ```bash
-curl -I https://rayanstudios.com/robots.txt
-curl -I https://rayanstudios.com/sitemap.xml
-curl -s https://rayanstudios.com/robots.txt
+curl -I https://www.rayanstudios.com/robots.txt
+curl -I https://www.rayanstudios.com/sitemap.xml
+curl -s https://www.rayanstudios.com/robots.txt
 ```
 
 Le `robots.txt` doit referencer le sitemap et ne pas bloquer les pages importantes.

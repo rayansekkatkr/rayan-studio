@@ -49,7 +49,7 @@ function buildCraJsonLd(siteUrl: string, locale: Locale) {
         inLanguage,
         areaServed: { "@type": "Place", name: fr ? "Union européenne" : "European Union" },
         audience: { "@type": "BusinessAudience", name: fr ? "Fabricants d'objets connectés" : "Connected-device manufacturers" },
-        provider: { "@type": "ProfessionalService", name: BRAND.name, url: siteUrl },
+        provider: { "@type": "ProfessionalService", name: BRAND.name, url: `${siteUrl}/${locale}` },
       },
       {
         "@type": "FAQPage",
