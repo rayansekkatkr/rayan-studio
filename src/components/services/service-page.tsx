@@ -1,8 +1,9 @@
 import { ArrowRight, Clock, Plus } from "lucide-react";
 import { TrackedLink } from "@/components/analytics/tracked-link";
+import { getProject } from "@/content/projects";
 import type { ServiceRecord } from "@/content/services";
 import type { Locale } from "@/lib/i18n";
-import { contactPath, quotePath, saasLandingPath, websitesLandingPath } from "@/lib/site-routes";
+import { contactPath, quotePath, saasLandingPath, websitesLandingPath, workPath } from "@/lib/site-routes";
 import { PageHero } from "@/components/ui/page-hero";
 import { TechChips } from "@/components/ui/tech-chips";
 import { SERVICE_HERO_PHOTOS } from "@/content/visuals";
@@ -14,7 +15,8 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
   const fr = locale === "fr";
   const isWeb = service.key === "web";
   const useCasesTitle = service.useCasesTitle?.[locale] ?? (fr ? "Ce que nous construisons" : "What we build");
-  const quote = quotePath(locale, isWeb ? "site" : "app");
+  const quote = quotePath(locale, service.cta?.quoteType ?? (isWeb ? "site" : "app"));
+  const quoteLabel = service.cta?.label[locale] ?? (fr ? "Demander un devis gratuit" : "Get a free quote");
 
   return (
     <article>
@@ -36,11 +38,11 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
               }}
               className="inline-flex items-center gap-2 rounded-none bg-rs-fg px-7 py-3.5 text-base font-semibold text-rs-bg transition-colors duration-150 hover:bg-rs-accent active:bg-rs-accent-hover active:text-(--rs-dark-fg) active:duration-0 hover:text-white"
             >
-              {fr ? "Demander un devis gratuit" : "Get a free quote"}
+              {quoteLabel}
               <ArrowRight aria-hidden className="h-4 w-4" />
             </TrackedLink>
             <p className="text-sm text-rs-muted">
-              {fr ? "Réponse sous 24 h ouvrées" : "Reply within 24 business hours"}
+              {service.cta?.note[locale] ?? (fr ? "Réponse sous 24 h ouvrées" : "Reply within 24 business hours")}
             </p>
           </div>
         </PageHero>
@@ -107,6 +109,26 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
               </TrackedLink>
             }
           />
+          {service.relatedProjects ? (
+            <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-base text-rs-muted">
+              {fr ? "Produits du studio dans ce domaine :" : "Studio products in this field:"}
+              {service.relatedProjects.map((key) => {
+                const project = getProject(key);
+                if (!project) return null;
+                const href = workPath(locale, project.slug);
+                return (
+                  <TrackedLink
+                    key={key}
+                    href={href}
+                    event={{ ctaId: "service_related_project", source: `service_${service.key}`, destination: href, locale }}
+                    className="font-semibold text-rs-fg underline underline-offset-4 transition-colors duration-150 hover:text-rs-accent-fg"
+                  >
+                    {project.title}
+                  </TrackedLink>
+                );
+              })}
+            </p>
+          ) : null}
         </ArticleBlock>
 
         <ArticleBlock id="approche" index={4} title={fr ? "Approche" : "Approach"} data-service-section="approach">
@@ -159,7 +181,8 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
           ctaId="service_free_quote"
           source={`service_${service.key}`}
           href={quote}
-          label={fr ? "Demander un devis gratuit" : "Get a free quote"}
+          label={quoteLabel}
+          body={service.cta?.note[locale]}
           secondary={{
             label: isWeb
               ? fr

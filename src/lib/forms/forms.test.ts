@@ -114,6 +114,65 @@ describe("validation", () => {
   });
 });
 
+describe("lead origin", () => {
+  const contact = { locale: "fr", name: "Rayan", email: "rayan@example.com", subject: "Question", message: "Bonjour" };
+  const project = {
+    locale: "en",
+    projectType: "mvp",
+    stage: "idea",
+    objective: "Build a platform",
+    timing: "asap",
+    name: "Rayan",
+    company: "Studio",
+    email: "rayan@example.com",
+  };
+  const origin = {
+    landingPage: "/fr/services/application-creee-avec-ia",
+    conversionPage: "/fr/devis-gratuit",
+    source: "www.google.com (moteur de recherche)",
+    campaign: "utm_source=linkedin",
+    cta: "Demander un premier diagnostic gratuit",
+  };
+
+  it("is kept on both forms and shown in both emails", () => {
+    const contactResult = validateContactSubmission({ ...contact, origin });
+    const projectResult = validateProjectSubmission({ ...project, origin });
+    if (!contactResult.ok || !projectResult.ok) throw new Error("expected valid submissions");
+    for (const email of [renderContactEmail(contactResult.value), renderProjectEmail(projectResult.value)]) {
+      for (const value of Object.values(origin)) {
+        expect(email.textContent).toContain(value);
+        expect(email.htmlContent).toContain(value);
+      }
+    }
+  });
+
+  it("is optional: a request without it, or with a malformed one, still goes through", () => {
+    for (const value of [undefined, null, "text", 12, {}, { landingPage: 42 }, { landingPage: "  " }]) {
+      const result = validateContactSubmission({ ...contact, origin: value });
+      if (!result.ok) throw new Error("expected a valid submission");
+      expect(result.value.origin).toBeUndefined();
+      expect(renderContactEmail(result.value).textContent).not.toContain("Origine");
+    }
+  });
+
+  it("drops unknown fields, limits lengths and keeps each value on one line", () => {
+    const result = validateContactSubmission({
+      ...contact,
+      origin: { landingPage: "/fr\nEmail: forged@example.com", campaign: "x".repeat(5000), ip: "1.2.3.4" },
+    });
+    if (!result.ok) throw new Error("expected a valid submission");
+    expect(result.value.origin?.landingPage).toBe("/fr Email: forged@example.com");
+    expect(result.value.origin?.campaign).toHaveLength(300);
+    expect(result.value.origin).not.toHaveProperty("ip");
+  });
+
+  it("is escaped in the HTML email", () => {
+    const result = validateContactSubmission({ ...contact, origin: { cta: "<img src=x>" } });
+    if (!result.ok) throw new Error("expected a valid submission");
+    expect(renderContactEmail(result.value).htmlContent).not.toContain("<img");
+  });
+});
+
 describe("escaping and email rendering", () => {
   it("escapes script and quotes", () => {
     const escaped = escapeHtml('<script>"x"</script>');

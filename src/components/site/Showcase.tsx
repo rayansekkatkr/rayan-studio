@@ -53,7 +53,7 @@ const projectsFr = [
     quote:
       "Mise en scène plus structurée pour présenter la valeur métier rapidement: meilleure hiérarchie d'information et crédibilité renforcée.",
     projectUrl: "https://www.getdocextract.com/",
-    src: "/realisations/docextract.png",
+    src: "/realisations/docextract-accueil.webp",
     segment: "Produit du studio, en production",
     scope: ["Hiérarchie B2B", "Crédibilité", "Lecture rapide"],
   },
@@ -112,7 +112,7 @@ const projectsEn = [
     quote:
       "More structured presentation to communicate business value quickly: better information hierarchy and stronger credibility.",
     projectUrl: "https://www.getdocextract.com/",
-    src: "/realisations/docextract.png",
+    src: "/realisations/docextract-accueil.webp",
     segment: "Studio product, live",
     scope: ["B2B hierarchy", "Credibility", "Fast reading"],
   },

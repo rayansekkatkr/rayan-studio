@@ -102,7 +102,7 @@ export function quotePath(locale: Locale, type?: QuoteType) {
   return type ? `${base}?type=${type}` : base;
 }
 
-export type QuoteType = "site" | "app" | "other";
+export type QuoteType = "site" | "app" | "takeover" | "other";
 
 /** The two commercial landings: website creation and redesign, applications and SaaS. */
 export function websitesLandingPath(locale: Locale) {

@@ -4,8 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { EMAIL_RE } from "@/lib/forms/validation";
 import type { Locale } from "@/lib/i18n";
+import { leadOrigin } from "@/lib/lead-origin";
 import type { QuoteType } from "@/lib/site-routes";
 import { cn } from "@/lib/utils";
+import { FormPrivacyNote } from "./form-privacy-note";
 import { FormStatus } from "./form-status";
 
 type SubmissionState = "idle" | "sending" | "success" | "error";
@@ -25,6 +27,14 @@ const TYPES: Array<{ value: QuoteType; label: Record<Locale, string>; placeholde
     placeholder: {
       fr: "Le problème à résoudre, les utilisateurs, où en est le projet aujourd'hui.",
       en: "The problem to solve, the users, where the project stands today.",
+    },
+  },
+  {
+    value: "takeover",
+    label: { fr: "Reprise d'application IA", en: "AI-built app takeover" },
+    placeholder: {
+      fr: "L'outil utilisé (Lovable, Bolt, Cursor...), ce qui bloque, le lien de l'application si elle est en ligne.",
+      en: "The tool you used (Lovable, Bolt, Cursor...), what is blocking you, the link to the app if it is online.",
     },
   },
   {
@@ -67,7 +77,7 @@ const MESSAGES: Record<Locale, Record<string, string>> = {
 };
 
 function isQuoteType(value: string | null): value is QuoteType {
-  return value === "site" || value === "app" || value === "other";
+  return TYPES.some((item) => item.value === value);
 }
 
 type Field = "name" | "email" | "message";
@@ -147,13 +157,15 @@ export function QuickQuoteForm({
     setStatus("sending");
     setStatusMessage(MESSAGES[locale].SENDING);
     trackEvent("quote_form_submit", { source, type });
-    const subject = `${fr ? "Devis gratuit" : "Free quote"} · ${current.label[locale]}`;
+    const request =
+      type === "takeover" ? (fr ? "Diagnostic gratuit" : "Free assessment") : fr ? "Devis gratuit" : "Free quote";
+    const subject = `${request} · ${current.label[locale]}`;
 
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ locale, name, email, subject, message, companyWebsite }),
+        body: JSON.stringify({ locale, name, email, subject, message, companyWebsite, origin: leadOrigin() }),
       });
       const body = (await response.json().catch(() => ({}))) as { ok?: boolean; code?: string };
       if (response.ok && body.ok) {
@@ -370,17 +382,19 @@ export function QuickQuoteForm({
             ? fr
               ? "Recevoir ma maquette gratuite"
               : "Get my free mockup"
-            : fr
-              ? "Demander mon devis gratuit"
-              : "Request my free quote"}
+            : type === "takeover"
+              ? fr
+                ? "Demander mon diagnostic gratuit"
+                : "Request my free assessment"
+              : fr
+                ? "Demander mon devis gratuit"
+                : "Request my free quote"}
         </button>
         <FormStatus state={status} message={statusMessage} />
       </div>
-      <p className="mt-4 text-sm leading-relaxed text-rs-muted">
-        {fr
-          ? "Réponse sous 24 h ouvrées. Vos informations servent uniquement à vous répondre."
-          : "Reply within 24 business hours. Your information is only used to answer you."}
-      </p>
+      <FormPrivacyNote locale={locale}>
+        {fr ? "Réponse sous 24 h ouvrées. " : "Reply within 24 business hours. "}
+      </FormPrivacyNote>
     </form>
   );
 }

@@ -43,7 +43,7 @@ const SITE_SHOTS: Record<string, string> = {
   pick4me: "/realisations/sites/pick4me-site.webp",
   "pont-facturx": "/realisations/sites/pont-facturx-site.webp",
   goodcall: "/realisations/sites/goodcall-site.webp",
-  docextract: "/realisations/sites/docextract-site.webp",
+  docextract: "/realisations/sites/docextract-accueil.webp",
 };
 
 /**

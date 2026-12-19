@@ -3,8 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
+import { leadOrigin } from "@/lib/lead-origin";
 import type { ProjectStage, ProjectTiming, ProjectType } from "@/lib/forms/types";
 import { cn } from "@/lib/utils";
+import { FormPrivacyNote } from "./form-privacy-note";
 import { FormStatus } from "./form-status";
 import { ProjectStepper } from "./project-stepper";
 
@@ -229,6 +231,7 @@ export function ProjectForm({ locale }: { locale: Locale }) {
           email: formState.email,
           budget: formState.budget.trim() || undefined,
           companyWebsite: formState.companyWebsite,
+          origin: leadOrigin(),
         }),
       });
       const body = (await response.json().catch(() => ({}))) as { ok?: boolean; code?: string };
@@ -428,6 +431,7 @@ export function ProjectForm({ locale }: { locale: Locale }) {
         )}
         <FormStatus state={status} message={statusMessage} />
       </div>
+      {step === 5 ? <FormPrivacyNote locale={locale} /> : null}
     </form>
   );
 }

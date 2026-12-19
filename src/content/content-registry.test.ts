@@ -54,6 +54,27 @@ describe("content registries", () => {
   });
 });
 
+describe("service positioning", () => {
+  it("gives every service and both landings their own search title", async () => {
+    const { LANDINGS } = await import("@/content/landings");
+    for (const locale of ["fr", "en"] as const) {
+      const titles = [
+        ...SERVICES.map((service) => service.seo[locale].title),
+        LANDINGS.applications[locale].seo.title,
+        LANDINGS.websites[locale].seo.title,
+      ];
+      expect(new Set(titles).size, locale).toBe(titles.length);
+    }
+  });
+
+  it("says what is free and what is paid on the AI-built app page, without any price", () => {
+    const service = getService("ai-built-app");
+    expect(service.approach.fr.join(" ")).toMatch(/gratuit.*15 à 20 minutes.*sur devis/);
+    expect(service.approach.en.join(" ")).toMatch(/Free.*15 to 20 minutes.*quote/);
+    expect(JSON.stringify(service)).not.toMatch(/[€$£]|\bEUR\b/);
+  });
+});
+
 describe("accent highlights", () => {
   it("are exact substrings of the text they colour", () => {
     for (const service of SERVICES) {

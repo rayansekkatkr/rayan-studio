@@ -1,119 +1,146 @@
 import type { ServiceRecord } from "./types";
 
+// SaaS and startups have their own page (src/content/landings.ts, "applications").
+// This one is about the tools a company uses internally or opens to its clients.
 export const applications: ServiceRecord = {
   key: "applications",
   slug: { fr: "applications-web-saas", en: "web-applications-saas" },
-  eyebrow: { fr: "Applications web & SaaS", en: "Web applications & SaaS" },
+  eyebrow: { fr: "Logiciels sur mesure pour PME", en: "Custom software for SMEs" },
   title: {
-    fr: "Des produits web conçus autour de votre métier, pas autour d'un template.",
-    en: "Web products designed around your business, not around a template.",
+    fr: "Un logiciel sur mesure à la place des fichiers Excel et des doubles saisies.",
+    en: "Custom software instead of spreadsheets and double entry.",
   },
   description: {
-    fr: "Conception et développement d'applications web et de SaaS sur mesure : de la plateforme métier au portail client, avec un interlocuteur unique du cadrage à la mise en production.",
-    en: "Design and development of custom web applications and SaaS products: from business platforms to client portals, with a single point of contact from framing to production.",
+    fr: "Je conçois et développe des applications métier pour les PME : outil de gestion interne, portail client, traitement des factures, tâches administratives. Vous avez un seul interlocuteur, du cadrage à la mise en production.",
+    en: "I design and build business applications for small and mid-sized companies: internal tools, client portals, invoice processing, admin tasks. You have one point of contact, from scoping to production.",
   },
   seo: {
-    fr: { title: "Développement d'application web et SaaS sur mesure", description: "Conception et développement d'applications web et de SaaS sur mesure pour entreprises et startups : plateforme métier, portail client, paiements, mise en production. Devis gratuit, réponse sous 24 h ouvrées." },
-    en: { title: "Custom web application and SaaS development", description: "Design and development of custom web applications and SaaS for companies and startups: business platforms, client portals, payments, production. Free quote, reply within 24 business hours." },
+    fr: {
+      title: "Logiciel sur mesure et application métier pour PME",
+      description:
+        "Logiciel sur mesure pour PME : remplacer un fichier Excel, traiter les factures, ouvrir un portail client. Devis gratuit, réponse sous 24 h ouvrées.",
+    },
+    en: {
+      title: "Custom software and business applications for SMEs",
+      description:
+        "Custom software for small and mid-sized companies: replace a spreadsheet, process invoices, open a client portal. Free quote, reply within 24 business hours.",
+    },
   },
   benefits: {
     fr: [
-      { title: "Un outil qui suit votre façon de travailler", body: "Vos processus réels deviennent l'interface, au lieu de les tordre pour rentrer dans un logiciel générique." },
-      { title: "Des données au même endroit", body: "Clients, commandes, documents et paiements réunis, avec les bons accès pour chaque rôle." },
-      { title: "Un produit qui grandit avec vous", body: "Une architecture prévue pour ajouter des fonctions sans tout réécrire." },
+      { title: "Un outil qui suit votre façon de travailler", body: "Vos étapes réelles deviennent l'interface, avec vos mots et vos cas particuliers." },
+      { title: "Une information saisie une seule fois", body: "Elle est reprise dans le devis, la commande, la facture et le tableau de bord." },
+      { title: "Un projet qui avance par étapes", body: "On commence par la tâche qui vous prend le plus de temps. Le reste s'ajoute ensuite." },
     ],
     en: [
-      { title: "A tool that follows how you work", body: "Your real processes become the interface, instead of bending them to fit generic software." },
-      { title: "Your data in one place", body: "Clients, orders, documents and payments together, with the right access for each role." },
-      { title: "A product that grows with you", body: "An architecture designed to add features without rewriting everything." },
+      { title: "A tool that follows how you work", body: "Your real steps become the interface, with your own words and special cases." },
+      { title: "Information entered once", body: "It is reused in the quote, the order, the invoice and the dashboard." },
+      { title: "A project that moves in steps", body: "We start with the task that takes you the most time. The rest comes after." },
     ],
   },
   problem: {
-    fr: "Les outils génériques finissent par contraindre votre fonctionnement : processus tordus pour rentrer dans le logiciel, données éparpillées, fonctionnalités payées mais inutiles.",
-    en: "Generic tools end up constraining how you work: processes twisted to fit the software, scattered data, features you pay for but never use.",
+    fr: "Le fichier Excel existe en quatre versions, les factures sont recopiées à la main et le logiciel du marché ne couvre que la moitié du besoin.",
+    en: "The spreadsheet exists in four versions, invoices are retyped by hand and the off-the-shelf software covers half of what you need.",
   },
   problemHighlight: {
-    fr: "processus tordus pour rentrer dans le logiciel",
-    en: "processes twisted to fit the software",
+    fr: "les factures sont recopiées à la main",
+    en: "invoices are retyped by hand",
   },
   useCases: {
     fr: [
-      { title: "Produits SaaS", body: "Un produit par abonnement, de la première version au produit exploité en production." },
-      { title: "Plateformes métier", body: "Des outils internes qui suivent vos processus réels au lieu de les contraindre." },
-      { title: "Dashboards", body: "Vos données consolidées et lisibles pour décider plus vite." },
-      { title: "Marketplaces", body: "Mise en relation, offres, commandes et paiements dans un parcours fluide." },
-      { title: "Portails clients", body: "Un espace dédié où vos clients suivent leurs demandes, documents et échanges." },
-      { title: "Abonnements et paiements", body: "Facturation récurrente, paiements en ligne et gestion des accès." },
-      { title: "Rôles et permissions", body: "Des accès différenciés selon les équipes, les clients et les niveaux de responsabilité." },
-      { title: "Temps réel", body: "Notifications, mises à jour instantanées et collaboration quand le métier le justifie." },
+      { title: "Remplacer un fichier Excel", body: "Une application partagée, avec un accès par personne, un historique et une seule version des données." },
+      { title: "Traiter les factures", body: "Lire les factures fournisseurs, contrôler les montants et préparer l'export vers la comptabilité." },
+      { title: "Outil de gestion interne", body: "Dossiers, planning, stock ou interventions, organisés selon vos étapes." },
+      { title: "Portail client", body: "Vos clients suivent leurs demandes et leurs documents sans avoir à vous appeler." },
+      { title: "Tâches administratives", body: "Relances, documents et emails types préparés à partir de vos données, validés par vous." },
+      { title: "Tableaux de bord", body: "Les chiffres de l'activité au même endroit, sans les reconstituer chaque semaine." },
+      { title: "Relier vos logiciels", body: "Comptabilité, CRM, paiement ou messagerie échangent leurs données par API." },
+      { title: "Facturation électronique", body: "Des factures au format Factur-X, produites depuis votre outil ou vos PDF existants." },
     ],
     en: [
-      { title: "SaaS products", body: "A subscription product, from first version to a live, operated product." },
-      { title: "Business platforms", body: "Internal tools that follow your real processes instead of constraining them." },
-      { title: "Dashboards", body: "Your data consolidated and readable so you can decide faster." },
-      { title: "Marketplaces", body: "Matching, listings, orders and payments in one smooth journey." },
-      { title: "Client portals", body: "A dedicated space where your clients track requests, documents and exchanges." },
-      { title: "Subscriptions and payments", body: "Recurring billing, online payments and access management." },
-      { title: "Roles and permissions", body: "Differentiated access for teams, clients and responsibility levels." },
-      { title: "Real time", body: "Notifications, instant updates and collaboration where the business justifies it." },
+      { title: "Replacing a spreadsheet", body: "A shared application, with one login per person, a history and a single version of the data." },
+      { title: "Processing invoices", body: "Read supplier invoices, check the amounts and prepare the export to accounting." },
+      { title: "Internal management tool", body: "Cases, schedules, stock or field jobs, organised around your own steps." },
+      { title: "Client portal", body: "Your clients follow their requests and documents without having to call you." },
+      { title: "Admin tasks", body: "Reminders, documents and standard emails prepared from your data, approved by you." },
+      { title: "Dashboards", body: "Your business figures in one place, without rebuilding them every week." },
+      { title: "Connecting your software", body: "Accounting, CRM, payments or email exchange their data through APIs." },
+      { title: "E-invoicing", body: "Invoices in the Factur-X format, produced from your tool or your existing PDFs." },
     ],
   },
+  relatedProjects: ["docextract", "pont-facturx"],
   approach: {
     fr: [
-      "Cadrage du besoin métier avant toute ligne de code : utilisateurs, processus, priorités.",
-      "Conception UX et design orientés vers l'action, pas vers la démonstration.",
-      "Développement itératif avec des versions utilisables tôt.",
-      "Mise en production, suivi et évolutions après le lancement.",
+      "On part d'une journée type : qui saisit quoi, où l'information se perd, ce qui prend du temps.",
+      "Maquette des écrans principaux, que vous validez avec les personnes qui s'en serviront.",
+      "Développement par étapes, avec une première version utilisable tôt.",
+      "Reprise de vos données, mise en production, puis évolutions selon l'usage.",
     ],
     en: [
-      "Business framing before any line of code: users, processes, priorities.",
-      "UX and design oriented toward action, not demonstration.",
-      "Iterative development with usable versions early.",
-      "Production launch, monitoring and evolutions after release.",
+      "We start from a typical day: who enters what, where information gets lost, what takes time.",
+      "A mockup of the main screens, which you approve with the people who will use them.",
+      "Development in steps, with a first usable version early.",
+      "Migration of your data, launch, then changes driven by real use.",
     ],
   },
   engineering: {
     fr: [
-      "Architecture pensée pour évoluer : le produit peut grandir sans réécriture complète.",
       "Base de données structurée autour de votre métier et de vos volumes réels.",
+      "Import de vos fichiers Excel et des exports de vos logiciels actuels.",
       "Authentification, rôles et permissions gérés côté serveur.",
-      "Intégration de paiements et d'abonnements quand le modèle le demande.",
+      "Architecture pensée pour ajouter des fonctions sans réécriture complète.",
     ],
     en: [
-      "Architecture designed to evolve: the product can grow without a full rewrite.",
       "A database structured around your business and your real volumes.",
+      "Import of your spreadsheets and of the exports from your current software.",
       "Authentication, roles and permissions handled server side.",
-      "Payments and subscriptions integrated when the model requires it.",
+      "An architecture built to add features without a full rewrite.",
     ],
   },
   technologies: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
   faq: {
     fr: [
       {
+        question: "Vaut-il mieux un logiciel du marché ou du sur-mesure ?",
+        answer: "Si un outil existant couvre votre besoin, prenez-le : il sera prêt plus vite, et je vous le dirai. Le sur-mesure se justifie quand votre façon de travailler est particulière, ou quand vos outils vous obligent à tout ressaisir.",
+      },
+      {
+        question: "Peut-on reprendre les données de nos fichiers Excel ?",
+        answer: "Oui. Les fichiers sont nettoyés puis importés. L'ancien et le nouvel outil peuvent tourner en parallèle le temps de vérifier.",
+      },
+      {
+        question: "Avez-vous déjà construit ce type d'outil ?",
+        answer: "Oui, pour les produits du studio. DocExtract lit les factures fournisseurs et prépare leur export comptable. Pont Factur-X convertit des factures PDF au format Factur-X. Les deux sont en ligne.",
+      },
+      {
         question: "Faut-il un cahier des charges complet pour démarrer ?",
-        answer: "Non. Le cadrage fait partie du travail : on part de votre besoin métier et on définit ensemble le périmètre avant de développer.",
+        answer: "Non. Le cadrage fait partie du travail : on part de votre besoin et on définit ensemble le périmètre avant de développer.",
       },
       {
         question: "Qui possède le code et les données ?",
-        answer: "Vous. Le code, les accès et les données du produit vous appartiennent, avec une passation propre si vous internalisez plus tard.",
-      },
-      {
-        question: "Le produit pourra-t-il évoluer après le lancement ?",
-        answer: "Oui, c'est un critère de conception dès le départ : l'architecture est pensée pour accueillir de nouvelles fonctionnalités sans tout reconstruire.",
+        answer: "Vous. Le code, les accès et les données vous appartiennent, avec une passation propre si vous internalisez plus tard.",
       },
     ],
     en: [
       {
-        question: "Do I need a complete specification document to start?",
-        answer: "No. Framing is part of the work: we start from your business need and define the scope together before building.",
+        question: "Off-the-shelf software or custom software?",
+        answer: "If an existing tool covers your need, take it: it will be ready sooner, and I will tell you so. Custom software makes sense when the way you work is specific, or when your tools force you to enter everything twice.",
+      },
+      {
+        question: "Can you migrate the data from our spreadsheets?",
+        answer: "Yes. The files are cleaned, then imported. The old and the new tool can run side by side while you check.",
+      },
+      {
+        question: "Have you already built this kind of tool?",
+        answer: "Yes, for the studio's own products. DocExtract reads supplier invoices and prepares their accounting export. Pont Factur-X converts PDF invoices to the Factur-X format. Both are live.",
+      },
+      {
+        question: "Do I need a complete specification to start?",
+        answer: "No. Scoping is part of the work: we start from your need and define the scope together before building.",
       },
       {
         question: "Who owns the code and the data?",
-        answer: "You do. The product's code, access and data belong to you, with a clean handover if you bring it in house later.",
-      },
-      {
-        question: "Can the product evolve after launch?",
-        answer: "Yes, that is a design criterion from day one: the architecture is built to accept new features without rebuilding everything.",
+        answer: "You do. The code, access and data belong to you, with a clean handover if you bring it in house later.",
       },
     ],
   },

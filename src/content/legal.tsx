@@ -12,11 +12,12 @@ export type LegalDoc = {
 };
 
 // Every statement below mirrors the implementation: form fields come from
-// src/lib/forms/validation.ts, trackers from AnalyticsLoader/CookieConsent,
+// src/lib/forms/validation.ts, request origin from src/lib/lead-origin.ts, trackers from
+// AnalyticsLoader/CookieConsent,
 // prospection from scripts/outreach.js and scripts/prospection/. Keep them in sync.
 
 const UPDATED = { fr: "Dernière mise à jour : 22 septembre 2026", en: "Last updated: 22 September 2026" };
-const PRIVACY_UPDATED = { fr: "Dernière mise à jour : 16 décembre 2026", en: "Last updated: 16 December 2026" };
+const PRIVACY_UPDATED = { fr: "Dernière mise à jour : 19 décembre 2026", en: "Last updated: 19 December 2026" };
 const LEGAL_NOTICE_UPDATED = UPDATED;
 
 // Identity details copied from the founder's other site (pont-facturx.com/legal/mentions).
@@ -380,6 +381,24 @@ function privacy(locale: Locale): LegalDoc {
           ),
         },
         {
+          heading: "Origin of requests",
+          body: (
+            <>
+              <p>
+                When you send a form, it also carries, when available: the first page you viewed during your visit,
+                the page of the form, the name of the website that led you here (never the full address), the
+                campaign parameters of the link you followed (<code>utm_</code>) and the last button you clicked.
+                Purpose: knowing which pages and channels bring requests.
+              </p>
+              <p>
+                This information stays in the memory of the open page. It is not written to your device, and it is
+                not sent if you do not submit a form. Legal basis: our legitimate interest in knowing where
+                requests come from. You can object by writing to {mail}.
+              </p>
+            </>
+          ),
+        },
+        {
           heading: "Abuse protection",
           body: (
             <p>
@@ -586,6 +605,24 @@ function privacy(locale: Locale): LegalDoc {
             <p>
               Base légale : mesures précontractuelles prises à votre demande, et intérêt légitime à assurer le
               suivi des demandes commerciales.
+            </p>
+          </>
+        ),
+      },
+      {
+        heading: "Origine des demandes",
+        body: (
+          <>
+            <p>
+              Lorsque vous envoyez un formulaire, il transmet aussi, quand elles sont disponibles : la première page
+              consultée pendant votre visite, la page du formulaire, le nom du site qui vous a amené ici (jamais
+              l&apos;adresse complète), les paramètres de campagne du lien suivi (<code>utm_</code>) et le dernier
+              bouton cliqué. Finalité : savoir quelles pages et quels canaux amènent des demandes.
+            </p>
+            <p>
+              Ces informations restent dans la mémoire de la page ouverte. Elles ne sont pas enregistrées sur votre
+              appareil et ne sont pas transmises si vous n&apos;envoyez pas de formulaire. Base légale : intérêt
+              légitime à connaître la provenance des demandes. Vous pouvez vous y opposer en écrivant à {mail}.
             </p>
           </>
         ),

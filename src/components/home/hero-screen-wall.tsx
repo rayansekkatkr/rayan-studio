@@ -40,7 +40,7 @@ const SCREENS: Record<string, Screen> = {
     height: 1500,
   },
   docextract: {
-    src: "/realisations/docextract.png",
+    src: "/realisations/docextract-accueil.webp",
     width: 1600,
     height: 904,
   },
