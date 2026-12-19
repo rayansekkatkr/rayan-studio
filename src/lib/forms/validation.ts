@@ -1,6 +1,7 @@
 import { SUPPORTED_LOCALES, type Locale } from "@/lib/i18n";
 import type {
   ContactSubmission,
+  LeadOrigin,
   ProjectStage,
   ProjectSubmission,
   ProjectTiming,
@@ -16,7 +17,16 @@ const LIMITS = {
   company: 160,
   budget: 120,
   objective: 6000,
+  origin: 300,
 } as const;
+
+const ORIGIN_FIELDS: readonly (keyof LeadOrigin)[] = [
+  "landingPage",
+  "conversionPage",
+  "source",
+  "campaign",
+  "cta",
+];
 
 const PROJECT_TYPES: readonly ProjectType[] = [
   "application",
@@ -48,6 +58,18 @@ function normalizeSubmittedLocale(input: unknown): Locale {
   return SUPPORTED_LOCALES.includes(input as Locale) ? (input as Locale) : "fr";
 }
 
+/** Never rejects a request: a missing or malformed origin is simply left out. */
+function sanitizeOrigin(input: unknown): LeadOrigin | undefined {
+  if (typeof input !== "object" || input === null) return undefined;
+  const origin: LeadOrigin = {};
+  for (const field of ORIGIN_FIELDS) {
+    // One line each, so a value cannot imitate another line of the text email.
+    const value = sanitizeText((input as Record<string, unknown>)[field], LIMITS.origin).replace(/\s+/g, " ");
+    if (value) origin[field] = value;
+  }
+  return Object.keys(origin).length > 0 ? origin : undefined;
+}
+
 export function validateContactSubmission(
   payload: unknown,
 ): ValidationResult<ContactSubmission> {
@@ -76,6 +98,7 @@ export function validateContactSubmission(
       email,
       subject,
       message,
+      origin: sanitizeOrigin(raw.origin),
     },
   };
 }
@@ -125,6 +148,7 @@ export function validateProjectSubmission(
       company,
       email,
       budget: budget || undefined,
+      origin: sanitizeOrigin(raw.origin),
     },
   };
 }

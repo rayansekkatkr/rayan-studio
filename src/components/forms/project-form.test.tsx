@@ -92,5 +92,6 @@ describe("ProjectForm", () => {
     expect(body.projectType).toBe("application");
     expect(body.stage).toBe("existing-product");
     expect(body.timing).toBe("1-3-months");
+    expect(body.origin).toMatchObject({ conversionPage: window.location.pathname });
   });
 });

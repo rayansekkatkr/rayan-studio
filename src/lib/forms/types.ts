@@ -1,5 +1,10 @@
 import type { Locale } from "@/lib/i18n";
 
+/** Where the request comes from. Every field is optional and declared by the browser. */
+export type LeadOrigin = Partial<
+  Record<"landingPage" | "conversionPage" | "source" | "campaign" | "cta", string>
+>;
+
 export type ContactSubmission = {
   locale: Locale;
   name: string;
@@ -7,6 +12,7 @@ export type ContactSubmission = {
   subject: string;
   message: string;
   companyWebsite?: string;
+  origin?: LeadOrigin;
 };
 
 export type ProjectType = "application" | "mvp" | "website" | "automation" | "backend" | "devops" | "other";
@@ -24,6 +30,7 @@ export type ProjectSubmission = {
   email: string;
   budget?: string;
   companyWebsite?: string;
+  origin?: LeadOrigin;
 };
 
 export type ValidationErrorCode =
