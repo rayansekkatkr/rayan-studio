@@ -19,8 +19,8 @@ export function QuotePage({ locale }: { locale: Locale }) {
         lead={
           <p>
             {fr
-              ? "Quelques lignes suffisent. Pour un site vitrine, vous recevez une première maquette gratuite sous 24 h ouvrées ; pour une application, une première réponse argumentée dans le même délai."
-              : "A few lines are enough. For a website, you receive a first free mockup within 24 business hours; for an application, a first reasoned answer within the same time."}
+              ? "Quelques lignes suffisent. Pour un site vitrine, vous recevez une première maquette gratuite sous 24 h ouvrées ; pour une application, une première réponse argumentée dans le même délai. Pour une application créée avec l'IA, le premier diagnostic est un échange gratuit de 15 à 20 minutes."
+              : "A few lines are enough. For a website, you receive a first free mockup within 24 business hours; for an application, a first reasoned answer within the same time. For an AI-built app, the first assessment is a free 15 to 20 minute call."}
           </p>
         }
       />
