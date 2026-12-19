@@ -6,6 +6,7 @@ import { opsKnowledgeAgent } from "./ops-knowledge-agent";
 import { pick4me } from "./pick4me";
 import { pontFacturx } from "./pont-facturx";
 import { productInfrastructure } from "./product-infrastructure";
+import { rachelEnglish } from "./rachel-english";
 import type { ProjectKey } from "./types";
 
 export const PROJECTS = [
@@ -16,6 +17,7 @@ export const PROJECTS = [
   ciCdPlatform,
   productInfrastructure,
   docextract,
+  rachelEnglish,
   manteigaria,
 ] as const;
 export const FEATURED_PROJECTS = PROJECTS.filter((project) => project.featuredOrder).sort(

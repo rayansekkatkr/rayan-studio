@@ -1041,3 +1041,11 @@ Quand un changement important est fait:
 - Politique de confidentialité FR/EN : section « Origine des demandes ». Toute modification de `lead-origin.ts` doit y être reportée. Mention courte sous les trois formulaires (`FormPrivacyNote`).
 - DocExtract : étude de cas limitée aux fonctions vérifiées dans le produit. Captures remplacées par le site actuel, sans chiffre (`docextract-accueil.webp`), anciens fichiers supprimés.
 - Vérification : lint, typecheck, check:copy, Vitest 211/211, scripts 127 passés / 1 ignoré, build 196 pages, Playwright sur le build 139 passés / 13 ignorés (tests réservés à l'autre format d'écran), 8 pages inspectées à 1440 et 390 sans débordement ni erreur console. Non vérifié : réception réelle d'un email Brevo.
+
+### 2026-12-19 (étude de cas client Rachel English, branche `feat/rachel-english-case-study`)
+
+- Accord du client transmis par Rayan le 2026-12-19. Premier site client du portfolio : `/fr/work/rachel-english`, `/en/work/rachel-english` (`src/content/projects/rachel-english.ts`, `kind: "mission"`).
+- Faits contrôlés sur le site en ligne. Ne jamais publier les chiffres du client (audience, demandes, avis, tarifs) ; un test le vérifie. Captures : page d'accueil seulement, aucun portrait de l'équipe.
+- Une mission avec `liveUrl` montre une vraie interface : le texte alternatif « Schéma simplifié » ne s'applique plus qu'aux missions sans site.
+- Reprise sur Réalisations, sur la landing sites web (en premier, libellé « Mission client ») et sur le service `web` (`relatedProjects`). Libellé de cette ligne : « Réalisations dans ce domaine : ».
+- Vérification : lint, typecheck, check:copy, Vitest 216/216, build 198 pages, Playwright sur le build 139 passés / 13 ignorés, pages inspectées à 1440 et 390 FR/EN sans débordement.

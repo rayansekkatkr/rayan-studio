@@ -34,4 +34,13 @@ describe("project route resolution", () => {
     const { container } = render(<ProjectSummaryPage locale="fr" project={project} />);
     expect(container.textContent).toContain("Concept, refonte non commandée");
   });
+
+  it("shows a delivered client website as a real interface with a link to the site", () => {
+    const project = getProject("rachel-english");
+    if (!project) throw new Error("Rachel English missing");
+    const { container, getAllByRole } = render(<ProjectSummaryPage locale="fr" project={project} />);
+    expect(container.textContent).toContain("Mission client");
+    expect(getAllByRole("link", { name: /Voir le site/ })[0]).toHaveAttribute("href", project.liveUrl);
+    expect(container.innerHTML).not.toContain("Schéma simplifié");
+  });
 });

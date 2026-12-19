@@ -111,7 +111,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
           />
           {service.relatedProjects ? (
             <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-base text-rs-muted">
-              {fr ? "Produits du studio dans ce domaine :" : "Studio products in this field:"}
+              {fr ? "Réalisations dans ce domaine :" : "Work in this field:"}
               {service.relatedProjects.map((key) => {
                 const project = getProject(key);
                 if (!project) return null;

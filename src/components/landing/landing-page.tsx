@@ -14,7 +14,7 @@ import { NightBand } from "@/components/ui/night-band";
 import { TechChips } from "@/components/ui/tech-chips";
 import type { LandingContent } from "@/content/landings";
 import { PROJECTS } from "@/content/projects";
-import { projectStatusBadge } from "@/components/work/project-labels";
+import { KIND_LABELS } from "@/components/work/project-labels";
 import { getService } from "@/content/services";
 import type { Locale } from "@/lib/i18n";
 import { servicePath, startProjectPath, studioPath, workPath } from "@/lib/site-routes";
@@ -38,8 +38,9 @@ function SectionTitle({ title, lead, serif = false }: { title: string; lead?: st
   );
 }
 
-// Real home-page captures of the studio's live product sites, keyed by project slug.
+// Real home-page captures of live websites, keyed by project slug: client work, then the studio's products.
 const SITE_SHOTS: Record<string, string> = {
+  "rachel-english": "/realisations/sites/rachel-english-site.webp",
   pick4me: "/realisations/sites/pick4me-site.webp",
   "pont-facturx": "/realisations/sites/pont-facturx-site.webp",
   goodcall: "/realisations/sites/goodcall-site.webp",
@@ -47,13 +48,13 @@ const SITE_SHOTS: Record<string, string> = {
 };
 
 /**
- * Websites landing: the proof is the studio's own live sites, shown, with their real domains.
+ * Websites landing: the proof is live websites, shown with their real domains, the client's first.
  * Replaces the generic trust block (stack grid, product count) on this page.
  */
 function LandingSitesProof({ locale }: { locale: Locale }) {
   const fr = locale === "fr";
-  const sites = PROJECTS.filter(
-    (project) => project.liveUrl && SITE_SHOTS[project.slug] && projectStatusBadge(project, locale).tone === "live",
+  const sites = PROJECTS.filter((project) => project.liveUrl && SITE_SHOTS[project.slug]).sort(
+    (a, b) => Number(b.kind === "mission") - Number(a.kind === "mission"),
   );
   return (
     <section id="exemples" data-landing-proof className="scroll-mt-24 border-t border-(--rs-border) py-(--rs-section-space)">
@@ -62,8 +63,8 @@ function LandingSitesProof({ locale }: { locale: Locale }) {
           title={fr ? "Des preuves que vous pouvez vérifier." : "Proof you can check for yourself."}
           lead={
             fr
-              ? "Le type de site que vous recevez, puis les sites que je mets en ligne pour mes propres produits."
-              : "The kind of website you get, then the websites I ship for my own products."
+              ? "Le type de site que vous recevez, puis des sites en ligne : celui d'un client et ceux de mes propres produits."
+              : "The kind of website you get, then live websites: one for a client, and those of my own products."
           }
         />
         {/* The kind of site a business gets: real live home pages beside the studio's concept mockups (src/content/concepts.ts). */}
@@ -79,13 +80,13 @@ function LandingSitesProof({ locale }: { locale: Locale }) {
           <ConceptGallery locale={locale} />
         </div>
         <h3 className="mt-16 text-2xl font-bold tracking-[-0.03em] md:text-3xl">
-          {fr ? "Et les sites de mes propres produits" : "And the websites of my own products"}
+          {fr ? "Et des sites que vous pouvez visiter" : "And websites you can visit"}
         </h3>
         <ul role="list" className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2">
           {sites.map((project) => {
             const host = new URL(project.liveUrl as string).hostname.replace(/^www\./, "");
             return (
-              <li key={project.key}>
+              <li key={project.key} className={project.kind === "mission" ? "sm:col-span-2" : undefined}>
                 <a
                   href={project.liveUrl}
                   target="_blank"
@@ -107,7 +108,7 @@ function LandingSitesProof({ locale }: { locale: Locale }) {
                     <ArrowUpRight aria-hidden className="h-5 w-5 shrink-0" />
                   </span>
                   <span className="mt-1 block text-base text-rs-muted">
-                    {host}
+                    {host} · {KIND_LABELS[project.kind][locale]}
                     <span className="sr-only">{fr ? " (s'ouvre dans un nouvel onglet)" : " (opens in a new tab)"}</span>
                   </span>
                   <span className="mt-2 block text-base leading-relaxed text-rs-muted">{project.summary[locale]}</span>

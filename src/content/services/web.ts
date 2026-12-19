@@ -58,6 +58,7 @@ export const web: ServiceRecord = {
       { title: "Migration and launch", body: "Domain, hosting, redirects: switching from your current site without breakage." },
     ],
   },
+  relatedProjects: ["rachel-english"],
   approach: {
     fr: [
       "Comprendre votre activité et vos clients avant de parler de design.",

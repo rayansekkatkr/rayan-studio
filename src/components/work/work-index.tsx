@@ -16,8 +16,8 @@ export function WorkIndex({ locale }: { locale: Locale }) {
   const missions = tones.filter((tone) => tone === "mission").length;
   const concepts = tones.filter((tone) => tone === "concept").length;
   const crumb = fr
-    ? `Réalisations · ${live} produits en production · ${missions} mission client · ${concepts} concept`
-    : `Work · ${live} products in production · ${missions} client engagement · ${concepts} concept`;
+    ? `Réalisations · ${live} produits en production · ${missions} missions client · ${concepts} concept`
+    : `Work · ${live} products in production · ${missions} client engagements · ${concepts} concept`;
 
   return (
     <div data-page-identity="work">
