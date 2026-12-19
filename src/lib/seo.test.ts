@@ -15,11 +15,16 @@ describe("buildLocalizedMetadata", () => {
     expect(metadata.alternates?.languages).toEqual({
       fr: "/fr/services/applications-web-saas",
       en: "/en/services/web-applications-saas",
-      "x-default": "/en/services/web-applications-saas",
+      "x-default": "/fr/services/applications-web-saas",
     });
     expect(metadata.openGraph).toMatchObject({
       locale: "en_US",
       url: "/en/services/web-applications-saas",
     });
+  });
+
+  it("points x-default to the page itself when it exists in English only", () => {
+    const metadata = buildLocalizedMetadata({ locale: "en", title: "t", description: "d", path: "/en/only" });
+    expect(metadata.alternates?.languages).toEqual({ en: "/en/only", "x-default": "/en/only" });
   });
 });

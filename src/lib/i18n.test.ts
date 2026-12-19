@@ -18,13 +18,18 @@ describe("i18n helpers", () => {
     expect(isEnglish("fr")).toBe(false);
   });
 
-  it("sends root visitors to French unless the browser lists only other languages", () => {
-    expect(preferredLocaleFromHeader("fr-FR,fr;q=0.9,en;q=0.8")).toBe("fr");
-    expect(preferredLocaleFromHeader("en-US,en;q=0.9,fr;q=0.8")).toBe("fr");
-    expect(preferredLocaleFromHeader(null)).toBe("fr");
-    expect(preferredLocaleFromHeader("")).toBe("fr");
-    expect(preferredLocaleFromHeader("*")).toBe("fr");
+  it("sends root visitors to French by default, crawlers without a language included", () => {
+    for (const header of [null, undefined, "", "*", "ko-KR,ko;q=0.9", "de-DE", "en;q=0", "en;q=oops"]) {
+      expect(preferredLocaleFromHeader(header), String(header)).toBe("fr");
+    }
+  });
+
+  it("sends root visitors to English only when they rank it above French", () => {
     expect(preferredLocaleFromHeader("en-US,en;q=0.9")).toBe("en");
+    expect(preferredLocaleFromHeader("en-US,en;q=0.9,fr;q=0.8")).toBe("en");
+    expect(preferredLocaleFromHeader("fr;q=0.5, en;q=0.9")).toBe("en");
     expect(preferredLocaleFromHeader("ko-KR,ko;q=0.9,en;q=0.8")).toBe("en");
+    expect(preferredLocaleFromHeader("fr-FR,fr;q=0.9,en;q=0.8")).toBe("fr");
+    expect(preferredLocaleFromHeader("en;q=0.5,fr;q=0.9")).toBe("fr");
   });
 });

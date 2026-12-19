@@ -1010,3 +1010,12 @@ Quand un changement important est fait:
 - Section services de l'accueil : nouvelle ligne « Application créée avec l'IA » après « Applications & SaaS ».
 - Position du CTA du héros inchangée à 390 (bas à y=703) ; le nouveau lien est sous la bannière cookies au premier chargement sur mobile (y=727 à 770).
 - Vérification : lint, typecheck, check:copy, Vitest 163/163, build avec polices de remplacement, captures à 1440, 1024 et 390 FR/EN sans débordement. Playwright complet `--workers=2` : 122 passés / 13 ignorés / 1 échec (`motion.spec.ts`, délai de 5 s au premier chargement d'une page en dev), repassé 3 fois sur 3 isolément.
+
+### 2026-12-19 (racine en français par défaut, landings locales hors index, menu, branche `feat/seo-root-fr-local-noindex`)
+
+- `/` : `/fr` par défaut (Googlebot sans `Accept-Language`, langues hors fr/en), `/en` seulement si le navigateur classe l'anglais avant le français (`preferredLocaleFromHeader`, poids `q` pris en compte). Changement assumé : `en-US,en,fr` va désormais sur `/en`, `de` seul va sur `/fr`.
+- `x-default` → version FR partout (`src/lib/seo.ts`, `src/app/sitemap.ts`). Remplace la décision du 2026-11-02 (x-default → EN).
+- 70 landings `/site/[secteur]/[ville]` : `noindex, follow`, retirées du sitemap (94 URL), toujours en ligne en 200 et autorisées dans `robots.ts` (sinon Google ne lirait pas le `noindex`).
+- Menu du header (bureau et mobile) : cinquième lien « App créée avec l'IA » / « AI-built app ». L'accueil avait déjà le lien (héros et section services).
+- Domaine nu vérifié en production : `https://rayanstudios.com/*` → 308 vers `https://www.rayanstudios.com/*`, chemin et paramètres conservés (réglage Vercel, rien dans le code). `http://` sans www fait deux 308 (https puis www).
+- Vérification : lint, typecheck, check:copy, Vitest 173/173, scripts 127 passés / 1 ignoré, build 196 pages, redirections et balises contrôlées sur le build, menu mesuré de 320 à 1440 sans débordement. Playwright sur le build : 129 passés / 13 ignorés / 2 délais dépassés (axe sur `/fr`, machine chargée), repassés 4 fois sur 4 isolément.

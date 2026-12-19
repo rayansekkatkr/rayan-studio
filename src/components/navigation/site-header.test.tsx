@@ -3,17 +3,25 @@ import { describe, expect, it } from "vitest";
 import { SiteHeader } from "@/components/navigation/site-header";
 
 describe("SiteHeader", () => {
-  it("shows four direct links and no dropdown", () => {
+  it("shows five direct links and no dropdown", () => {
     render(<SiteHeader locale="fr" />);
     const nav = screen.getByRole("navigation", { name: "Navigation principale" });
     const links = Array.from(nav.querySelectorAll("a"), (link) => [link.textContent, link.getAttribute("href")]);
     expect(links).toEqual([
       ["Sites web", "/fr/creation-site-internet"],
       ["Applications", "/fr/developpement-application-saas"],
+      ["App créée avec l'IA", "/fr/services/application-creee-avec-ia"],
       ["Réalisations", "/fr/work"],
       ["Studio", "/fr/studio/rayan-studio"],
     ]);
     expect(nav.querySelector("button")).toBeNull();
+  });
+
+  it("offers the AI-built app review in the mobile menu", () => {
+    render(<SiteHeader locale="en" />);
+    fireEvent.click(screen.getByRole("button", { name: "Open menu" }));
+    const menu = screen.getByRole("dialog", { name: "Menu" });
+    expect(menu.querySelector('a[href="/en/services/ai-built-app-review"]')).toHaveTextContent("AI-built app");
   });
 
   it("sends the header CTA to the free-quote page", () => {

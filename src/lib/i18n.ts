@@ -8,18 +8,23 @@ export function normalizeLocale(input?: string): Locale {
 }
 
 /**
- * Locale for a visitor arriving on "/": French unless the browser explicitly asks for
- * other languages only. A French reader with an English browser UI usually lists "fr"
- * further down, and crawlers or tools that send no header land on the French site.
+ * Locale for a visitor arriving on "/": French by default, English only when the browser
+ * ranks it above French. Crawlers without the header (Googlebot) and browsers that list
+ * neither language land on the French site, which is also the hreflang x-default.
  */
 export function preferredLocaleFromHeader(acceptLanguage: string | null | undefined): Locale {
-  if (!acceptLanguage || !acceptLanguage.trim()) return "fr";
-  const tags = acceptLanguage
-    .split(",")
-    .map((part) => part.split(";")[0]?.trim().toLowerCase())
-    .filter(Boolean);
-  if (tags.length === 0 || tags.includes("*")) return "fr";
-  return tags.some((tag) => tag.startsWith("fr")) ? "fr" : "en";
+  let preferred: Locale = "fr";
+  let best = 0;
+  for (const entry of (acceptLanguage ?? "").toLowerCase().split(",")) {
+    const [tag, ...params] = entry.split(";").map((part) => part.trim());
+    const language = SUPPORTED_LOCALES.find((locale) => locale === tag.split("-")[0]);
+    const weight = Number(params.find((param) => param.startsWith("q="))?.slice(2) ?? 1);
+    if (language && weight > best) {
+      preferred = language;
+      best = weight;
+    }
+  }
+  return preferred;
 }
 
 export function isEnglish(locale: Locale) {
