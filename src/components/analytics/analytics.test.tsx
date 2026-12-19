@@ -35,6 +35,17 @@ describe("consent gate", () => {
   });
 });
 
+describe("GA4 attribution", () => {
+  it("never sends the reserved `source` parameter", () => {
+    window.localStorage.setItem(CONSENT_KEY, "accepted");
+    trackEvent("quote_form_submit", { source: "quote_page", type: "website" });
+    expect(gtag).toHaveBeenCalledWith("event", "quote_form_submit", {
+      event_source: "quote_page",
+      type: "website",
+    });
+  });
+});
+
 describe("form analytics contain no PII", () => {
   it("contact form lifecycle events never contain typed values", async () => {
     window.localStorage.setItem(CONSENT_KEY, "accepted");
@@ -121,7 +132,7 @@ describe("TrackedLink", () => {
     expect(eventName).toBe("cta_click");
     expect(params).toEqual({
       cta_id: "hero_start_project",
-      source: "home_hero",
+      event_source: "home_hero",
       destination: "/fr/demarrer-un-projet",
       locale: "fr",
     });

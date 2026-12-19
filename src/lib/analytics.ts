@@ -49,5 +49,8 @@ export function trackEvent(eventName: string, params?: EventParams) {
   if (typeof window === "undefined") return;
   if (!hasAnalyticsConsent()) return;
   if (typeof window.gtag !== "function") return;
-  window.gtag("event", eventName, params ?? {});
+  // GA4 uses a `source` event parameter as the traffic source of the visit: sent as is, a CTA
+  // name would replace Google, LinkedIn, etc. in the reports.
+  const { source, ...rest } = params ?? {};
+  window.gtag("event", eventName, source === undefined ? rest : { ...rest, event_source: source });
 }
