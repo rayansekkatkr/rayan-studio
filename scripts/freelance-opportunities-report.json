@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-21T17:48:36.786Z",
+  "runAt": "2026-12-22T15:45:05.998Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,14 +149,14 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 247,
-  "scoredCandidateCount": 86,
+  "scannedOpportunities": 270,
+  "scoredCandidateCount": 90,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 72,
+  "remoteRejectedCount": 77,
   "remoteRejected": [
     {
-      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 35 minutes Ouvert Moins de 500 € 31 Offres 500 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +26 Dan Salczer TaskHub Bastiem Roland Claude Jund Flora Jouannin Websource",
-      "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
+      "title": "Recherche gestionnaire du suivi du site woocommerce Il y a 3 heures En cours Moins de 500 € 70 Offres 1321 Vues Nous avons un site woocommerce depuis janvier 2026 il y a régulièrement des petites modifs à faire ou bugs à gérer la personne qui a coddé le site est injoignable et on doit avancer sur ces soucis par exemple j'ai des soucis avec la TVA c'est noté... WooCommerce WordPress Site E-commerce +65 Bastiem Roland Claude Jund Germain Fardoux Quentin Pollet Dan Salczer Julien Hopic",
+      "url": "https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 100,
@@ -164,13 +164,13 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Maintenance de mon site Il y a 2 jours Ouvert 1 000 € à 10 000 € 114 Offres 10881 Vues Bonjour Etienne, Je suis Michel Dautel, responsable de Rétro Photo. Je te contacte car j'ai un souci avec mon site internet et il se trouve qu'Alex est hors circuit depuis plusieurs mois. Depuis la fin de Numeezy il avait sous-traité la mainten... Gestion site web Maintenance Site E-commerce +109 Quentin Pollet Dan Salczer Mohamed Khlifi Christophe Ancey Benjamin Georges",
-      "url": "https://www.codeur.com/projects/494724-maintenance-de-mon-site",
+      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 23 heures Ouvert Moins de 500 € 60 Offres 4900 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +55 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Flora Jouannin",
+      "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 100,
-      "remoteStatus": "onsite",
-      "remoteReason": "mention sur site ou presentiel"
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
     },
     {
       "title": "Nonprofit Website and Mobile App",
@@ -200,7 +200,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Finaliser une application mobile Il y a 2 jours Ouvert Moins de 500 € 70 Offres 6025 Vues Titre de l'annonce : Finalisation, branchement paiement et publication App Store / Google Play d'une app React Native (Expo) Description du projet : Bonjour, Je recherche un développeur mobile spécialisé en React Native / Expo pour finaliser et pu... Application mobile iOS Android +65 Quentin Pollet younes0x53 Bastiem Roland Claude Jund Flora Jouannin Matthias Collomp",
+      "title": "Finaliser une application mobile Il y a 3 jours Ouvert Moins de 500 € 75 Offres 7445 Vues Titre de l'annonce : Finalisation, branchement paiement et publication App Store / Google Play d'une app React Native (Expo) Description du projet : Bonjour, Je recherche un développeur mobile spécialisé en React Native / Expo pour finaliser et pu... Application mobile iOS Android +70 Quentin Pollet Strateg In younes0x53 Bastiem Roland Claude Jund Matthias Collomp",
       "url": "https://www.codeur.com/projects/494741-finaliser-une-application-mobile",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -245,7 +245,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Growth Engineer Il y a 2 heures Ouvert 500 € à 1 000 € 61 Offres 1160 Vues Dans le cadre du développement de Cocoon House, notre conciergerie spécialisée dans la location courte durée, je recherche un profil polyvalent, passionné par les nouvelles technologies, créatif et force de proposition. Les missions : **Développ... Développement spécifique Création de site internet Full-stack +56 Alban Pelissier Francis Tabora Afata coequipier-ia Websource Virginie Bootz",
+      "title": "Growth Engineer Il y a 1 jour Ouvert 500 € à 1 000 € 85 Offres 4770 Vues Dans le cadre du développement de Cocoon House, notre conciergerie spécialisée dans la location courte durée, je recherche un profil polyvalent, passionné par les nouvelles technologies, créatif et force de proposition. Les missions : **Développ... Développement spécifique Création de site internet Full-stack +80 Bruno Harrivelle Alban Pelissier Francis Tabora Afata coequipier-ia Websource",
       "url": "https://www.codeur.com/projects/494794-growth-engineer",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -281,7 +281,16 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Dockerisation, audit et sécurisation de Dolibarr Il y a 7 heures Ouvert 500 € à 1 000 € 53 Offres 1665 Vues Migration Dolibarr depuis un vHost ISPConfig vers Docker — audit, sécurisation et optimisation Contexte du projet Nous cherchons un administrateur système / DevOps expérimenté afin de migrer une instance Dolibarr actuellement hébergée sur un vHos... Admin système, sécurité Docker Migration +48 Quentin Pollet Dan Salczer Herve Bansay Flanord Titouan Renard",
+      "title": "Audit + intégration Stripe Connect marketplace hébergements Il y a 3 heures Ouvert 1 000 € à 10 000 € 70 Offres 1635 Vues Bonjour, Nous lançons Yun Évasions (yunevasion.com), plateforme française de réservation d'hébergements de vacances, actuellement en mode vitrine avec demandes de réservation. Nous cherchons un développeur ayant déjà intégré Stripe Connect en mod... Stripe Marketplace Système de paiement +65 Mirai-Tech Germain Fardoux Quentin Pollet 8DEV-fr Dan Salczer",
+      "url": "https://www.codeur.com/projects/494825-audit-integration-stripe-connect-marketplace-hebergements",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Dockerisation, audit et sécurisation de Dolibarr Il y a 1 jour Ouvert 500 € à 1 000 € 64 Offres 4706 Vues Migration Dolibarr depuis un vHost ISPConfig vers Docker — audit, sécurisation et optimisation Contexte du projet Nous cherchons un administrateur système / DevOps expérimenté afin de migrer une instance Dolibarr actuellement hébergée sur un vHos... Admin système, sécurité Docker Migration +59 Quentin Pollet Dan Salczer Herve Bansay Flanord Titouan Renard",
       "url": "https://www.codeur.com/projects/494785-dockerisation-audit-et-securisation-de-dolibarr",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -290,7 +299,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche un développeur Il y a 21 heures Ouvert Moins de 500 € 71 Offres 4761 Vues # ROUTELINK ### More than a journey. A connection. ## 1. PRÉSENTATION GÉNÉRALE DU PROJET ROUTELINK est un projet d'application mobile et web internationale qui souhaite révolutionner la manière dont les personnes vivent leurs déplacements et leu... Développement spécifique Application mobile Création de site internet +66 Landry Caleyron TaskHub Akrem Baroudi Michael Sibony Zaryel",
+      "title": "Recherche un développeur Il y a 2 jours Ouvert Moins de 500 € 76 Offres 7192 Vues # ROUTELINK ### More than a journey. A connection. ## 1. PRÉSENTATION GÉNÉRALE DU PROJET ROUTELINK est un projet d'application mobile et web internationale qui souhaite révolutionner la manière dont les personnes vivent leurs déplacements et leu... Développement spécifique Application mobile Création de site internet +71 Landry Caleyron Strateg In TaskHub Akrem Baroudi Michael Sibony",
       "url": "https://www.codeur.com/projects/494770-recherche-un-developpeur",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -324,18 +333,9 @@
       "score": 75,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Real Estate Website SEO Manager",
-      "url": "https://www.freelancer.com/projects/website-management/real-estate-website-seo-manager",
-      "platform": "freelancer",
-      "source": "Freelancer - remote devops deployment",
-      "score": 75,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
     }
   ],
-  "candidateCount": 14,
+  "candidateCount": 13,
   "toVerifyCount": 10,
   "maxOpportunities": 30,
   "minScore": 35,
@@ -564,27 +564,6 @@
       "platform": "peopleperhour",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Coffee website",
-      "description": "",
-      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/coffee-website-4533300",
-      "extractionMethod": "anchor",
-      "score": 55,
-      "fit": "medium",
-      "reasons": [
-        "besoin site/refonte"
-      ],
-      "remoteOnly": true,
-      "remoteStatus": "remote_listing",
-      "remoteReason": "offre issue d une page de missions teletravail",
-      "proposalDraft": "Hi,\n\nI saw your project \"Coffee website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/coffee-website-4533300"
-    },
-    {
-      "source": "PeoplePerHour - remote full stack web developer",
-      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
-      "platform": "peopleperhour",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
       "title": "WordPress Developer Required - sport and wellness marketplace",
       "description": "",
       "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
@@ -672,7 +651,32 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 35 minutes Ouvert Moins de 500 € 31 Offres 500 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +26 Dan Salczer TaskHub Bastiem Roland Claude Jund Flora Jouannin Websource",
+      "title": "Recherche gestionnaire du suivi du site woocommerce Il y a 3 heures En cours Moins de 500 € 70 Offres 1321 Vues Nous avons un site woocommerce depuis janvier 2026 il y a régulièrement des petites modifs à faire ou bugs à gérer la personne qui a coddé le site est injoignable et on doit avancer sur ces soucis par exemple j'ai des soucis avec la TVA c'est noté... WooCommerce WordPress Site E-commerce +65 Bastiem Roland Claude Jund Germain Fardoux Quentin Pollet Dan Salczer Julien Hopic",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce",
+      "extractionMethod": "anchor",
+      "score": 100,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform",
+        "UX, mobile ou conversion",
+        "profil TPE/local",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Recherche gestionnaire du suivi du site woocommerce En cours Moins de 500 €\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 23 heures Ouvert Moins de 500 € 60 Offres 4900 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +55 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Flora Jouannin",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
@@ -767,7 +771,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Finaliser une application mobile Il y a 2 jours Ouvert Moins de 500 € 70 Offres 6025 Vues Titre de l'annonce : Finalisation, branchement paiement et publication App Store / Google Play d'une app React Native (Expo) Description du projet : Bonjour, Je recherche un développeur mobile spécialisé en React Native / Expo pour finaliser et pu... Application mobile iOS Android +65 Quentin Pollet younes0x53 Bastiem Roland Claude Jund Flora Jouannin Matthias Collomp",
+      "title": "Finaliser une application mobile Il y a 3 jours Ouvert Moins de 500 € 75 Offres 7445 Vues Titre de l'annonce : Finalisation, branchement paiement et publication App Store / Google Play d'une app React Native (Expo) Description du projet : Bonjour, Je recherche un développeur mobile spécialisé en React Native / Expo pour finaliser et pu... Application mobile iOS Android +70 Quentin Pollet Strateg In younes0x53 Bastiem Roland Claude Jund Matthias Collomp",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494741-finaliser-une-application-mobile",
@@ -877,29 +881,6 @@
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
       "proposalDraft": "Hi,\n\nI saw your project \"Kids Toy Store eCommerce Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/ecommerce/kids-toy-store-ecommerce-website"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Growth Engineer Il y a 2 heures Ouvert 500 € à 1 000 € 61 Offres 1160 Vues Dans le cadre du développement de Cocoon House, notre conciergerie spécialisée dans la location courte durée, je recherche un profil polyvalent, passionné par les nouvelles technologies, créatif et force de proposition. Les missions : **Développ... Développement spécifique Création de site internet Full-stack +56 Alban Pelissier Francis Tabora Afata coequipier-ia Websource Virginie Bootz",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494794-growth-engineer",
-      "extractionMethod": "anchor",
-      "score": 90,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "profil full-stack/platform",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Growth Engineer\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494794-growth-engineer"
     }
   ],
   "errors": []
