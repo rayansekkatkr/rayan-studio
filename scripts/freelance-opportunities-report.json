@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-23T15:41:23.065Z",
+  "runAt": "2026-12-24T15:37:37.506Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,13 +149,13 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 283,
-  "scoredCandidateCount": 95,
+  "scannedOpportunities": 278,
+  "scoredCandidateCount": 97,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 82,
+  "remoteRejectedCount": 85,
   "remoteRejected": [
     {
-      "title": "Développeur expérimenté pour la création d'une plateforme web Il y a 9 heures Ouvert 1 000 € à 10 000 € 127 Offres 3661 Vues Bonjour, Je recherche un développeur ou une petite agence ayant déjà réalisé des plateformes web avec espace membre et paiement en ligne. Le projet sera présenté en détail uniquement aux profils retenus. Le profil recherché : - expérience sur d... Développement spécifique Création de site internet Système de paiement +122 Websource Mehdi Stili Dan Salczer Full-Development Dominique Daussy",
+      "title": "Développeur expérimenté pour la création d'une plateforme web Il y a 1 jour Ouvert 1 000 € à 10 000 € 142 Offres 9219 Vues Bonjour, Je recherche un développeur ou une petite agence ayant déjà réalisé des plateformes web avec espace membre et paiement en ligne. Le projet sera présenté en détail uniquement aux profils retenus. Le profil recherché : - expérience sur d... Développement spécifique Création de site internet Système de paiement +137 Younicom Websource Mehdi Stili Dan Salczer Full-Development",
       "url": "https://www.codeur.com/projects/494856-developpeur-experimente-pour-la-creation-d-une-plateforme-web",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -164,7 +164,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche prestataire e-commerce Il y a 23 heures Ouvert Moins de 500 € 102 Offres 4979 Vues Bonjour, Je recherche un freelance expérimenté pour la création de mon site e-commerce NOVARA, spécialisé dans la vente de box surprises de produits neufs en déstockage. Le site comportera quatre univers : - Vêtements homme, femme et enfant. - ... Site E-commerce Création de site internet Site clé en main +97 Younicom Quentin Pollet Magicien Duweb Dan Salczer Rodolphe Boullay",
+      "title": "Recherche prestataire e-commerce Il y a 2 jours En cours Moins de 500 € 105 Offres 6780 Vues Bonjour, Je recherche un freelance expérimenté pour la création de mon site e-commerce NOVARA, spécialisé dans la vente de box surprises de produits neufs en déstockage. Le site comportera quatre univers : - Vêtements homme, femme et enfant. - ... Site E-commerce Création de site internet Site clé en main +100 Younicom Quentin Pollet Magicien Duweb Dan Salczer Rodolphe Boullay",
       "url": "https://www.codeur.com/projects/494836-recherche-prestataire-e-commerce",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -173,8 +173,8 @@
       "remoteReason": "mention sur site ou presentiel"
     },
     {
-      "title": "Recherche gestionnaire du suivi du site woocommerce Il y a 1 jour En cours Moins de 500 € 70 Offres 4396 Vues Nous avons un site woocommerce depuis janvier 2026 il y a régulièrement des petites modifs à faire ou bugs à gérer la personne qui a coddé le site est injoignable et on doit avancer sur ces soucis par exemple j'ai des soucis avec la TVA c'est noté... WooCommerce WordPress Site E-commerce +65 Bastiem Roland Claude Jund Germain Fardoux Quentin Pollet Dan Salczer Julien Hopic",
-      "url": "https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce",
+      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 3 jours Ouvert Moins de 500 € 68 Offres 9554 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +63 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Zaryel",
+      "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 100,
@@ -182,10 +182,10 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 2 jours Ouvert Moins de 500 € 63 Offres 7550 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +58 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Flora Jouannin",
-      "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
+      "title": "Hostinger Website Redesign & SEO",
+      "url": "https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
       "score": 100,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
@@ -263,7 +263,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Growth Engineer Il y a 2 jours Ouvert 500 € à 1 000 € 89 Offres 6799 Vues Dans le cadre du développement de Cocoon House, notre conciergerie spécialisée dans la location courte durée, je recherche un profil polyvalent, passionné par les nouvelles technologies, créatif et force de proposition. Les missions : **Développ... Développement spécifique Création de site internet Full-stack +84 Advency_Media Bruno Harrivelle Alban Pelissier Francis Tabora Afata coequipier-ia",
+      "title": "Growth Engineer Il y a 3 jours Ouvert 500 € à 1 000 € 95 Offres 8504 Vues Dans le cadre du développement de Cocoon House, notre conciergerie spécialisée dans la location courte durée, je recherche un profil polyvalent, passionné par les nouvelles technologies, créatif et force de proposition. Les missions : **Développ... Développement spécifique Création de site internet Full-stack +90 Advency_Media Bruno Harrivelle Alban Pelissier Francis Tabora Afata coequipier-ia",
       "url": "https://www.codeur.com/projects/494794-growth-engineer",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -299,7 +299,16 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Designer UX/UI et web, sites et services publics, F/H Il y a 16 minutes Ouvert Moins de 500 € 4 Offres 372 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous dessin... Experience utilisateur Web design Création de site internet Websource Laura Bojon Arnaud Gutierrez Antony Veniat",
+      "title": "Refonte site catalogue B2B bilingue (migration PrestaShop vers site st Il y a 8 heures Ouvert Moins de 500 € 83 Offres 2972 Vues Bonjour, (Note aux prestataires : Suite à différents échanges techniques, nous faisons évoluer notre cahier des charges. Nous abandonnons la piste WordPress au profit d'une architecture statique moderne, beaucoup plus sécurisée, rapide et sans mai... Migration ou refonte de site Création de site internet CSS, HTML, XML +78 Younicom Germain Fardoux Dan Salczer TaskHub agence-otalone",
+      "url": "https://www.codeur.com/projects/494908-refonte-site-catalogue-b2b-bilingue-migration-prestashop-vers-site-st",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Designer UX/UI et web, sites et services publics, F/H Il y a 1 jour Ouvert Moins de 500 € 14 Offres 5400 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous dessin... Experience utilisateur Web design Création de site internet +9 Websource Latika Sood Fuznet WebAndRoll Vinay Bansal",
       "url": "https://www.codeur.com/projects/494876-designer-ux-ui-et-web-sites-et-services-publics-f-h",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -308,7 +317,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Chef de projet web et maintenance d'applications (TMA), F/H Il y a 3 heures Ouvert Moins de 500 € 21 Offres 1354 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous tenez ... Gestion de projet Maintenance Gestion site web +16 aleph-informatique Fuznet Lucas Kacem De Vincenzi Christophe Ancey Skarn",
+      "title": "Chef de projet web et maintenance d'applications (TMA), F/H Il y a 1 jour Ouvert Moins de 500 € 25 Offres 4808 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous tenez ... Gestion de projet Maintenance Gestion site web +20 Latika Sood aleph-informatique Fuznet Lucas Kacem De Vincenzi WebAndRoll",
       "url": "https://www.codeur.com/projects/494873-chef-de-projet-web-et-maintenance-d-applications-tma-f-h",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -317,16 +326,7 @@
       "remoteReason": "mention sur site ou presentiel"
     },
     {
-      "title": "Nous souhaitons refondre notre site web actuel. Il y a 22 heures Ouvert Moins de 500 € 124 Offres 5508 Vues Bonjour, Nous souhaitons refondre notre site web actuel (contactal.eu), actuellement propulsé sous une ancienne version de PrestaShop (1.7.5.0). Comme nous ne faisons pas de vente en ligne, nous souhaitons abandonner PrestaShop au profit d'une s... Migration ou refonte de site WordPress Création de site internet +119 Germain Fardoux Quentin Pollet Dan Salczer Mohamed Khlifi LaFactoryInc",
-      "url": "https://www.codeur.com/projects/494842-nous-souhaitons-refondre-notre-site-web-actuel",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 75,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Audit + intégration Stripe Connect marketplace hébergements Il y a 1 jour Ouvert 1 000 € à 10 000 € 93 Offres 7740 Vues Bonjour, Nous lançons Yun Évasions (yunevasion.com), plateforme française de réservation d'hébergements de vacances, actuellement en mode vitrine avec demandes de réservation. Nous cherchons un développeur ayant déjà intégré Stripe Connect en mod... Stripe Marketplace Système de paiement +88 Mirai-Tech Fabien Berthelet Germain Fardoux Quentin Pollet 8DEV-fr",
+      "title": "Audit + intégration Stripe Connect marketplace hébergements Il y a 2 jours Ouvert 1 000 € à 10 000 € 98 Offres 10386 Vues Bonjour, Nous lançons Yun Évasions (yunevasion.com), plateforme française de réservation d'hébergements de vacances, actuellement en mode vitrine avec demandes de réservation. Nous cherchons un développeur ayant déjà intégré Stripe Connect en mod... Stripe Marketplace Système de paiement +93 Mirai-Tech Fabien Berthelet Germain Fardoux Quentin Pollet 8DEV-fr",
       "url": "https://www.codeur.com/projects/494825-audit-integration-stripe-connect-marketplace-hebergements",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -335,7 +335,7 @@
       "remoteReason": "teletravail non mentionne"
     }
   ],
-  "candidateCount": 13,
+  "candidateCount": 12,
   "toVerifyCount": 10,
   "maxOpportunities": 30,
   "minScore": 35,
@@ -363,6 +363,28 @@
     }
   ],
   "candidates": [
+    {
+      "source": "PeoplePerHour - remote full stack web developer",
+      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
+      "platform": "peopleperhour",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Full-stack developer to launch a working browser video app",
+      "description": "",
+      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/full-stack-developer-to-launch-a-working-browser-video-app-4535783",
+      "extractionMethod": "anchor",
+      "score": 85,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "profil full-stack/platform"
+      ],
+      "remoteOnly": true,
+      "remoteStatus": "remote_listing",
+      "remoteReason": "offre issue d une page de missions teletravail",
+      "proposalDraft": "Hi,\n\nI saw your project \"Full-stack developer to launch a working browser video app\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is React/Node full-stack delivery, with the backend, API integrations and deployment side handled together rather than split across separate people.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/full-stack-developer-to-launch-a-working-browser-video-app-4535783"
+    },
     {
       "source": "PeoplePerHour - remote api integration",
       "sourceUrl": "https://www.peopleperhour.com/freelance-remote-api-integration-jobs",
@@ -407,6 +429,28 @@
       "remoteStatus": "remote_listing",
       "remoteReason": "offre issue d une page de missions teletravail",
       "proposalDraft": "Hi,\n\nI saw your project \"SEO Specialist Needed – Rank Our Website in the UK Market\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/digital-marketing/seo/seo-specialist-needed-rank-our-website-in-the-uk-market-4532511"
+    },
+    {
+      "source": "PeoplePerHour - remote full stack web developer",
+      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
+      "platform": "peopleperhour",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "PHARMACY WEBSITE AND APP",
+      "description": "",
+      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/pharmacy-website-and-app-4535757",
+      "extractionMethod": "anchor",
+      "score": 70,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "UX, mobile ou conversion"
+      ],
+      "remoteOnly": true,
+      "remoteStatus": "remote_listing",
+      "remoteReason": "offre issue d une page de missions teletravail",
+      "proposalDraft": "Hi,\n\nI saw your project \"PHARMACY WEBSITE AND APP\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/pharmacy-website-and-app-4535757"
     },
     {
       "source": "PeoplePerHour - remote full stack web developer",
@@ -538,48 +582,6 @@
       "proposalDraft": "Hi,\n\nI saw your project \"Lovable and Supabase developer to complete an internal web app\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/artificial-intelligence/artificial-intelligence-software-development/lovable-and-supabase-developer-to-complete-an-internal-web-a-4532247"
     },
     {
-      "source": "PeoplePerHour - remote full stack web developer",
-      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
-      "platform": "peopleperhour",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "WordPress Developer Required - sport and wellness marketplace",
-      "description": "",
-      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
-      "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/wordpress-developer-required-sport-and-wellness-marketplac-4532777",
-      "extractionMethod": "anchor",
-      "score": 55,
-      "fit": "medium",
-      "reasons": [
-        "besoin site/refonte"
-      ],
-      "remoteOnly": true,
-      "remoteStatus": "remote_listing",
-      "remoteReason": "offre issue d une page de missions teletravail",
-      "proposalDraft": "Hi,\n\nI saw your project \"WordPress Developer Required - sport and wellness marketplace\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/design/web-design/wordpress-developer-required-sport-and-wellness-marketplac-4532777"
-    },
-    {
-      "source": "PeoplePerHour - remote full stack web developer",
-      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
-      "platform": "peopleperhour",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Website Redesign and Development for an Independent Coffee Shop",
-      "description": "",
-      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573",
-      "extractionMethod": "anchor",
-      "score": 55,
-      "fit": "medium",
-      "reasons": [
-        "besoin site/refonte"
-      ],
-      "remoteOnly": true,
-      "remoteStatus": "remote_listing",
-      "remoteReason": "offre issue d une page de missions teletravail",
-      "proposalDraft": "Hi,\n\nI saw your project \"Website Redesign and Development for an Independent Coffee Shop\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573"
-    },
-    {
       "source": "PeoplePerHour - remote api integration",
       "sourceUrl": "https://www.peopleperhour.com/freelance-remote-api-integration-jobs",
       "platform": "peopleperhour",
@@ -599,28 +601,6 @@
       "remoteStatus": "remote_listing",
       "remoteReason": "offre issue d une page de missions teletravail",
       "proposalDraft": "Hi,\n\nI saw your project \"Terminal completion using Open AI\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/terminal-completion-using-open-ai-4535269"
-    },
-    {
-      "source": "PeoplePerHour - remote devops deployment",
-      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-devops-deployment-jobs",
-      "platform": "peopleperhour",
-      "searchQuery": "remote devops deployment",
-      "remoteGuaranteed": false,
-      "title": "E-commerce Specialist Needed – Shopify & Etsy Store Management",
-      "description": "",
-      "sourceDescription": "Find Freelance Remote Devops Deployment Projects. Browse paid opportunities and work with clients around the world.",
-      "url": "https://www.peopleperhour.com/freelance-jobs/digital-marketing/ecommerce-marketing-managers/e-commerce-specialist-needed-shopify-etsy-store-manage-4533944",
-      "extractionMethod": "anchor",
-      "score": 50,
-      "fit": "medium",
-      "reasons": [
-        "profil full-stack/platform",
-        "profil TPE/local"
-      ],
-      "remoteOnly": true,
-      "remoteStatus": "remote_listing",
-      "remoteReason": "offre issue d une page de missions teletravail",
-      "proposalDraft": "Hi,\n\nI saw your project \"E-commerce Specialist Needed – Shopify & Etsy Store Management\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/digital-marketing/ecommerce-marketing-managers/e-commerce-specialist-needed-shopify-etsy-store-manage-4533944"
     },
     {
       "source": "PeoplePerHour - remote api integration",
@@ -651,7 +631,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Développeur expérimenté pour la création d'une plateforme web Il y a 9 heures Ouvert 1 000 € à 10 000 € 127 Offres 3661 Vues Bonjour, Je recherche un développeur ou une petite agence ayant déjà réalisé des plateformes web avec espace membre et paiement en ligne. Le projet sera présenté en détail uniquement aux profils retenus. Le profil recherché : - expérience sur d... Développement spécifique Création de site internet Système de paiement +122 Websource Mehdi Stili Dan Salczer Full-Development Dominique Daussy",
+      "title": "Développeur expérimenté pour la création d'une plateforme web Il y a 1 jour Ouvert 1 000 € à 10 000 € 142 Offres 9219 Vues Bonjour, Je recherche un développeur ou une petite agence ayant déjà réalisé des plateformes web avec espace membre et paiement en ligne. Le projet sera présenté en détail uniquement aux profils retenus. Le profil recherché : - expérience sur d... Développement spécifique Création de site internet Système de paiement +137 Younicom Websource Mehdi Stili Dan Salczer Full-Development",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494856-developpeur-experimente-pour-la-creation-d-une-plateforme-web",
@@ -676,32 +656,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche gestionnaire du suivi du site woocommerce Il y a 1 jour En cours Moins de 500 € 70 Offres 4396 Vues Nous avons un site woocommerce depuis janvier 2026 il y a régulièrement des petites modifs à faire ou bugs à gérer la personne qui a coddé le site est injoignable et on doit avancer sur ces soucis par exemple j'ai des soucis avec la TVA c'est noté... WooCommerce WordPress Site E-commerce +65 Bastiem Roland Claude Jund Germain Fardoux Quentin Pollet Dan Salczer Julien Hopic",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce",
-      "extractionMethod": "anchor",
-      "score": 100,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "profil full-stack/platform",
-        "UX, mobile ou conversion",
-        "profil TPE/local",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Recherche gestionnaire du suivi du site woocommerce En cours Moins de 500 €\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494828-recherche-gestionnaire-du-suivi-du-site-woocommerce"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 2 jours Ouvert Moins de 500 € 63 Offres 7550 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +58 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Flora Jouannin",
+      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas Il y a 3 jours Ouvert Moins de 500 € 68 Offres 9554 Vues Bonjour, Dans le cadre du lancement d'un nouveau produit SaaS B2B par notre ESN, nous recherchons un développeur Fullstack / IA expérimenté pour développer la V1 (MVP) d'un standard téléphonique et SMS intelligent destiné aux entreprises de servic... SaaS Full-stack Développement spécifique +63 Dan Salczer Strateg In TaskHub Bastiem Roland Claude Jund Zaryel",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
@@ -719,6 +674,29 @@
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
       "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Hostinger Website Redesign & SEO",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo",
+      "extractionMethod": "anchor",
+      "score": 100,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "DevOps, CI/CD ou deploiement",
+        "SEO ou visibilite locale"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Hostinger Website Redesign & SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo"
     },
     {
       "source": "Freelancer - remote full stack web developer",
