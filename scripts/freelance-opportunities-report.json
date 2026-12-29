@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-28T18:52:47.550Z",
+  "runAt": "2026-12-29T16:24:32.637Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,10 +149,10 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 260,
-  "scoredCandidateCount": 87,
+  "scannedOpportunities": 261,
+  "scoredCandidateCount": 85,
   "remotePolicy": "explicit_remote_only",
-  "remoteRejectedCount": 72,
+  "remoteRejectedCount": 69,
   "remoteRejected": [
     {
       "title": "Hostinger Website Redesign & SEO",
@@ -200,6 +200,15 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
+      "title": "Fix SSL on cPanel Website",
+      "url": "https://www.freelancer.com/projects/cpanel/fix-ssl-cpanel-website",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
+      "score": 85,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
       "title": "wordpress devloper need urhently for ohohosting.com",
       "url": "https://www.freelancer.com/projects/wordpress/wordpress-devloper-need-urhently-for",
       "platform": "freelancer",
@@ -236,7 +245,16 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Maintenance de site internet Il y a 1 jour Ouvert 10 000 € et plus 60 Offres 7492 Vues Bonsoir, Je me permets de vous contacter pour un projet de création d'entreprise mené dans le cadre d'une licence STAPS APAS (activité physique adaptée et santé). C'est un projet étudiant. Nous développons un outil qui permet à un utilisateur d'a... No code Développement spécifique Maintenance +55 Mirai-Tech Stéphane Bieber Landry Caleyron Christophe Ancey Florent Neyret",
+      "title": "Je cherche à améliorer mon site internet` Il y a 14 heures En cours 200 à 500 €/jour 46 Offres 4877 Vues Dans le cadre du développement de REAL METAL, webzine indépendant consacré à l'univers du rock et du metal, nous souhaitons entreprendre une optimisation globale de notre site internet. Notre objectif est de disposer d'une plateforme moderne, per... Migration ou refonte de site Wix SEO / GEO +41 Dan Salczer Galo Michael Takbou Jean-Christophe Limousin Marc Mvono Edjo",
+      "url": "https://www.codeur.com/projects/495077-je-cherche-a-ameliorer-mon-site-internet",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 80,
+      "remoteStatus": "onsite",
+      "remoteReason": "mention sur site ou presentiel"
+    },
+    {
+      "title": "Maintenance de site internet Il y a 2 jours Ouvert 10 000 € et plus 62 Offres 9353 Vues Bonsoir, Je me permets de vous contacter pour un projet de création d'entreprise mené dans le cadre d'une licence STAPS APAS (activité physique adaptée et santé). C'est un projet étudiant. Nous développons un outil qui permet à un utilisateur d'a... No code Développement spécifique Maintenance +57 Mirai-Tech Stéphane Bieber Landry Caleyron Christophe Ancey Florent Neyret",
       "url": "https://www.codeur.com/projects/494981-maintenance-de-site-internet",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -245,7 +263,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Objet : Demande de devis – Site de réservation de consultations (type Il y a 1 jour Ouvert 500 € à 1 000 € 116 Offres 6899 Vues Objet : Demande de devis – Site de réservation de consultations (type blune-voyance.fr/reservation) Bonjour, Je souhaite créer un site web bilingue (Français / Arabe RTL) pour la marque Rasane Asvak, intégrant un tunnel de réservation en 4 étape... Création de site internet Développement spécifique Système de paiement +111 Quentin Pollet Magicien Duweb Dan Salczer Eric Theret Homespotweb",
+      "title": "Objet : Demande de devis – Site de réservation de consultations (type Il y a 2 jours Ouvert 500 € à 1 000 € 128 Offres 8652 Vues Objet : Demande de devis – Site de réservation de consultations (type blune-voyance.fr/reservation) Bonjour, Je souhaite créer un site web bilingue (Français / Arabe RTL) pour la marque Rasane Asvak, intégrant un tunnel de réservation en 4 étape... Création de site internet Développement spécifique Système de paiement +123 Quentin Pollet Magicien Duweb Dan Salczer Eric Theret Homespotweb",
       "url": "https://www.codeur.com/projects/494968-objet-demande-de-devis-site-de-reservation-de-consultations-type",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -254,7 +272,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Application android Il y a 11 heures Ouvert Moins de 200 €/jour 52 Offres 5068 Vues Crée une application mobile et web moderne, professionnelle et complète appelée **TOUT MARCHÉ PELLA**. Slogan : **« Pella connectée, le commerce à la portée de tous ! »** Le but de cette application est de permettre à toute personne vivant à Pel... Application mobile Android Marketplace +47 Filoupatir Hanna Florent Neyret Galo Bastiem Roland Claude Jund Websource",
+      "title": "Application android Il y a 1 jour Ouvert Moins de 200 €/jour 56 Offres 12622 Vues Crée une application mobile et web moderne, professionnelle et complète appelée **TOUT MARCHÉ PELLA**. Slogan : **« Pella connectée, le commerce à la portée de tous ! »** Le but de cette application est de permettre à toute personne vivant à Pel... Application mobile Android Marketplace +51 Filoupatir Hanna Florent Neyret Galo Bastiem Roland Claude Jund Websource",
       "url": "https://www.codeur.com/projects/495032-application-android",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -263,25 +281,34 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Responsive Service Website Development",
-      "url": "https://www.freelancer.com/projects/cms/responsive-service-website-development",
+      "title": "Modern Responsive Services Landing Page",
+      "url": "https://www.freelancer.com/projects/web-development/modern-responsive-services-landing-page",
       "platform": "freelancer",
-      "source": "Freelancer - remote devops deployment",
+      "source": "Freelancer - remote full stack web developer",
       "score": 70,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Création d'une application web de suivi de conformité de sites miniers Il y a 1 heure Ouvert 10 000 € et plus 40 Offres 1199 Vues APPEL À PROPOSITIONS : APPLICATION WEB POUR DES ENTITÉS MINIÈRES IMPACT (www.impacttransform.org) est une organisation indépendante à but non lucratif basée à Ottawa, avec des bureaux au Burkina Faso, au Burundi, en Côte d'Ivoire, en RDC, en Ouga... Développement spécifique Full-stack SaaS +35 8DEV-fr Simon Cambier Chakib Zeraia Jean Sébastien Techer Ahmed Ferchichi",
-      "url": "https://www.codeur.com/projects/495054-creation-d-une-application-web-de-suivi-de-conformite-de-sites-miniers",
+      "title": "Amélioration de visibilité Il y a 19 heures Ouvert 500 € à 1 000 € 50 Offres 3323 Vues Bonjour, Nous avons lancé une plateforme web qui s'appelle https://bricomaty.fr permettant la mise en relation entre les intervenants et les clients qui recherchent des personnes pour accomplir des missions ; aide à domicile, bricolage, jardinage... Marketing SEO / GEO Community management +45 Advency_Media Younicom Websource Marion Morin oxton-digital",
+      "url": "https://www.codeur.com/projects/495060-amelioration-de-visibilite",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
-      "score": 60,
+      "score": 65,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Plateforme SaaS pour les établissements d'éducation supérieure Il y a 1 jour Ouvert 10 000 € et plus 15 Offres 5216 Vues Rejoignez la croissance d’Admissions+, le SaaS qui modernise la gestion des admissions pour l’enseignement supérieur. ​Nous recherchons des commerciaux freelances, closers ou apporteurs d'affaires B2B motivés pour commercialiser notre solution au... Prospection commerciale Télémarketing SaaS +10 Gaspa-Agency Yatma Gueye Latika Sood Advency_Media Romeo Tigoue",
+      "title": "Complete Small Business Website Redesign",
+      "url": "https://www.freelancer.com/projects/web-design/complete-small-business-website-redesign",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
+      "score": 65,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Plateforme SaaS pour les établissements d'éducation supérieure Il y a 2 jours Ouvert 10 000 € et plus 17 Offres 7318 Vues Rejoignez la croissance d’Admissions+, le SaaS qui modernise la gestion des admissions pour l’enseignement supérieur. ​Nous recherchons des commerciaux freelances, closers ou apporteurs d'affaires B2B motivés pour commercialiser notre solution au... Prospection commerciale Télémarketing SaaS +12 Inoui Studio Gaspa-Agency Websource Yatma Gueye Latika Sood",
       "url": "https://www.codeur.com/projects/494973-plateforme-saas-pour-les-etablissements-d-education-superieure",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -290,52 +317,25 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche Formateur Spring Il y a 1 jour Ouvert 1 000 € à 10 000 € 13 Offres 4925 Vues Bonjour, Mon Pôle Formation, organisme de formation certifié Qualiopi, recherche un formateur ou une formatrice indépendant(e) pour animer deux sessions de formation sur Spring, à destination de développeurs en entreprise. Les sessions Session ... Formation Java Back-end +8 centoria_services Moez Yahiaoui Yatma Gueye Latika Sood Advency_Media",
+      "title": "Création d'une application web de suivi de conformité de sites miniers Il y a 23 heures Ouvert 10 000 € et plus 85 Offres 7021 Vues APPEL À PROPOSITIONS : APPLICATION WEB POUR DES ENTITÉS MINIÈRES IMPACT (www.impacttransform.org) est une organisation indépendante à but non lucratif basée à Ottawa, avec des bureaux au Burkina Faso, au Burundi, en Côte d'Ivoire, en RDC, en Ou... Développement spécifique Full-stack SaaS +80 Jaroslaw Chmielewski 8DEV-fr Simon Cambier Landry Caleyron Chakib Zeraia",
+      "url": "https://www.codeur.com/projects/495054-creation-d-une-application-web-de-suivi-de-conformite-de-sites-miniers",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 60,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Recherche Formateur Spring Il y a 2 jours Ouvert 1 000 € à 10 000 € 14 Offres 6405 Vues Bonjour, Mon Pôle Formation, organisme de formation certifié Qualiopi, recherche un formateur ou une formatrice indépendant(e) pour animer deux sessions de formation sur Spring, à destination de développeurs en entreprise. Les sessions Session ... Formation Java Back-end +9 centoria_services Moez Yahiaoui Yatma Gueye Latika Sood Advency_Media",
       "url": "https://www.codeur.com/projects/494996-recherche-formateur-spring",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 60,
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Application iPhone, Android et ordinateur pour pâtissières Il y a 2 jours Ouvert 10 000 € et plus 125 Offres 11151 Vues Bonjour, Je compare une application sur mesure avec une solution existante, déjà prête. Deux questions, une fourchette me suffit pour chacune : 1. Combien coûterait cette application, design, tests et mise en ligne compris ? 2. Combien de temps f... Application mobile Développement spécifique iOS +120 Mirai-Tech Younicom Fabien Berthelet Stéphane Bieber Dan Salczer",
-      "url": "https://www.codeur.com/projects/494963-application-iphone-android-et-ordinateur-pour-patissieres",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 60,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "WordPress Website Development for Tour Passion &ndash; European DMC",
-      "url": "https://www.freelancer.com/projects/elementor/wordpress-website-development-for-tour",
-      "platform": "freelancer",
-      "source": "Freelancer - remote devops deployment",
-      "score": 60,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Audit + intégration Stripe Connect marketplac...",
-      "url": "https://www.404works.com/fr/project/audit-integration-stripe-connect-marketplace-pour-plateforme-de-reservation-d-hebergements",
-      "platform": "404works",
-      "source": "404Works - remote full stack web developer",
-      "score": 55,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Update WordPress Home Page Copy",
-      "url": "https://www.freelancer.com/projects/content-writing/update-wordpress-home-page-copy",
-      "platform": "freelancer",
-      "source": "Freelancer - remote full stack web developer",
-      "score": 55,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
     }
   ],
-  "candidateCount": 15,
+  "candidateCount": 16,
   "toVerifyCount": 10,
   "maxOpportunities": 30,
   "minScore": 35,
@@ -392,7 +392,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Administrateur systèmes Linux et DevOps, UE, F/H, à distance Il y a 6 heures Ouvert Moins de 500 € 11 Offres 1747 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous instal... Admin système, sécurité Linux Docker +6 Karl Lameynardie Websource centoria_services Jean-François Ferraille Chakib Zeraia",
+      "title": "Administrateur systèmes Linux et DevOps, UE, F/H, à distance Il y a 1 jour Ouvert Moins de 500 € 15 Offres 3681 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous instal... Admin système, sécurité Linux Docker +10 Karl Lameynardie Websource centoria_services Jean-François Ferraille Chakib Zeraia",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495041-administrateur-systemes-linux-et-devops-ue-f-h-a-distance",
@@ -460,7 +460,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Animation d'une formation formation wordpress en distanciel Il y a 6 heures Ouvert Moins de 500 € 19 Offres 2211 Vues Bonjour, Nous sommes un organisme de formation. Nous vous proposons d'animer la formation suivante : · Intitulé de la formation : Mise en place de sites wordpress à partir de claude pro avec ACF pro ( avancé) · Niveau de maîtrise : Développeur... Formation WordPress ChatGPT +14 Germain Fardoux Fuznet centoria_services Jean-François Ferraille Christophe Ancey",
+      "title": "Animation d'une formation formation wordpress en distanciel Il y a 1 jour Ouvert Moins de 500 € 27 Offres 4847 Vues Bonjour, Nous sommes un organisme de formation. Nous vous proposons d'animer la formation suivante : · Intitulé de la formation : Mise en place de sites wordpress à partir de claude pro avec ACF pro ( avancé) · Niveau de maîtrise : Développeur... Formation WordPress ChatGPT +22 Germain Fardoux Fuznet centoria_services Charles-Henry Soulet Jean-François Ferraille",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495044-animation-d-une-formation-formation-wordpress-en-distanciel",
@@ -585,6 +585,27 @@
       "remoteStatus": "remote_listing",
       "remoteReason": "offre issue d une page de missions teletravail",
       "proposalDraft": "Hi,\n\nI saw your project \"Smart AI Solar Cold Storage to Reduce Food Waste in Communities\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/smart-ai-solar-cold-storage-to-reduce-food-waste-in-communit-4535857"
+    },
+    {
+      "source": "PeoplePerHour - remote full stack web developer",
+      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
+      "platform": "peopleperhour",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Web design",
+      "description": "",
+      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-design-4535960",
+      "extractionMethod": "anchor",
+      "score": 55,
+      "fit": "medium",
+      "reasons": [
+        "besoin site/refonte"
+      ],
+      "remoteOnly": true,
+      "remoteStatus": "remote_listing",
+      "remoteReason": "offre issue d une page de missions teletravail",
+      "proposalDraft": "Hi,\n\nI saw your project \"Web design\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-design-4535960"
     },
     {
       "source": "PeoplePerHour - remote full stack web developer",
@@ -815,6 +836,28 @@
       "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
+      "title": "Fix SSL on cPanel Website",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/cpanel/fix-ssl-cpanel-website",
+      "extractionMethod": "anchor",
+      "score": 85,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "DevOps, CI/CD ou deploiement"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Fix SSL on cPanel Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/cpanel/fix-ssl-cpanel-website"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
       "title": "wordpress devloper need urhently for ohohosting.com",
       "description": "",
       "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
@@ -896,29 +939,6 @@
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
       "proposalDraft": "Hi,\n\nI saw your project \"VPS Hosting Reseller Website\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is the DevOps and deployment side: Docker, CI/CD, VPS/cloud setup, SSL/DNS and production handover.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/vps-hosting-reseller-website"
-    },
-    {
-      "source": "Codeur - remote full stack web developer",
-      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
-      "platform": "codeur",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Maintenance de site internet Il y a 1 jour Ouvert 10 000 € et plus 60 Offres 7492 Vues Bonsoir, Je me permets de vous contacter pour un projet de création d'entreprise mené dans le cadre d'une licence STAPS APAS (activité physique adaptée et santé). C'est un projet étudiant. Nous développons un outil qui permet à un utilisateur d'a... No code Développement spécifique Maintenance +55 Mirai-Tech Stéphane Bieber Landry Caleyron Christophe Ancey Florent Neyret",
-      "description": "",
-      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
-      "url": "https://www.codeur.com/projects/494981-maintenance-de-site-internet",
-      "extractionMethod": "anchor",
-      "score": 75,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "UX, mobile ou conversion",
-        "budget mentionne"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Bonjour,\n\nJ'ai vu votre mission \"Maintenance de site internet\". Je peux vous aider sur la partie site.\n\nJe commencerais par clarifier la structure et les priorites, puis je peux prendre en charge la maquette, le developpement, le responsive, le SEO de depart, le domaine/DNS et la mise en ligne.\n\nQuelques exemples de mon travail: https://www.rayanstudios.com/fr\n\nSi vous avez l'URL actuelle, 2-3 references ou une contrainte de delai/budget, je peux vous repondre avec un perimetre concret et une estimation plus precise.\n\nBonne journee,\nRayan\nMission: https://www.codeur.com/projects/494981-maintenance-de-site-internet"
     }
   ],
   "errors": []
