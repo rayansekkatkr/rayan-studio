@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-30T16:11:22.746Z",
+  "runAt": "2026-12-31T16:15:20.829Z",
   "status": "ready",
   "sourceMode": "default_platforms",
   "sourceCount": 18,
@@ -149,28 +149,19 @@
       "autoDiscovered": true
     }
   ],
-  "scannedOpportunities": 270,
-  "scoredCandidateCount": 84,
+  "scannedOpportunities": 264,
+  "scoredCandidateCount": 83,
   "remotePolicy": "explicit_remote_only",
   "remoteRejectedCount": 67,
   "remoteRejected": [
     {
-      "title": "Hostinger Website Redesign & SEO",
-      "url": "https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo",
-      "platform": "freelancer",
-      "source": "Freelancer - remote full stack web developer",
+      "title": "Recherche webmaster pour un prestashop boutique en version 8.2.1. Il y a 1 heure Ouvert 500 € à 1 000 € 55 Offres 997 Vues je recherche un webmaster pour la maintenance de ma boutique prestashop en version 8.2.1 Le site est déjà construit et tourne. hébergement sur o2switch dont je vais récupérer les accès (actuellement géré entièrement par mon webmaster). Je suis aut... Prestashop Site E-commerce Gestion site web +50 Websource Amine Boukdeir Quentin Pollet Magicien Duweb Dan Salczer",
+      "url": "https://www.codeur.com/projects/495175-recherche-webmaster-pour-un-prestashop-boutique-en-version-8-2-1",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
       "score": 100,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "UK Retail Ecommerce Website Setup",
-      "url": "https://www.freelancer.com/projects/website-development/retail-ecommerce-website-setup",
-      "platform": "freelancer",
-      "source": "Freelancer - remote full stack web developer",
-      "score": 95,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
+      "remoteStatus": "onsite",
+      "remoteReason": "mention sur site ou presentiel"
     },
     {
       "title": "Build Physical Products Ecommerce Store",
@@ -209,7 +200,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Je veut un site comme https://www.vexub.fr ajouter un code manga Il y a 1 heure Ouvert Moins de 500 € 44 Offres 921 Vues https://www.vexub.fr Je veut un site comme celui-là plus performants niveau donner plus envie au personnes rajouter une création de video mangas si possibles les voix originales voir avec les droits d'auteurs si possibles biensur une image en 720... Création de site internet Développement spécifique SaaS +39 Jalel El Ouadghiri sweeklyapps Mirai-Tech Websource Quentin Pollet",
+      "title": "Je veut un site comme https://www.vexub.fr ajouter un code manga Il y a 1 jour Ouvert Moins de 500 € 58 Offres 5438 Vues https://www.vexub.fr Je veut un site comme celui-là plus performants niveau donner plus envie au personnes rajouter une création de video mangas si possibles les voix originales voir avec les droits d'auteurs si possibles biensur une image en 720... Création de site internet Développement spécifique SaaS +53 Anthony Gutowski Leonardo Correia Mendes Jalel El Ouadghiri sweeklyapps Mirai-Tech",
       "url": "https://www.codeur.com/projects/495142-je-veut-un-site-comme-https-www-vexub-fr-ajouter-un-code-manga",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -218,7 +209,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche expert comptable / affaire / commerce / valorisation entrepr Il y a 7 mois Ouvert Moins de 500 € 3 Offres 18898 Vues Bonjour, dans le cadre de nos déployement et pour faire face a la demandes de nos clients, sommes a la recherche d'un ou d'experts comptables inscrit, afin de valider des valorisation de société. Notre algorithme est déposé iNPI, utilise les 5 mét... Comptabilité Salimata Chetima Raphal Lapray Mohamed Ameur",
+      "title": "Recherche expert comptable / affaire / commerce / valorisation entrepr Il y a 7 mois Ouvert Moins de 500 € 3 Offres 20052 Vues Bonjour, dans le cadre de nos déployement et pour faire face a la demandes de nos clients, sommes a la recherche d'un ou d'experts comptables inscrit, afin de valider des valorisation de société. Notre algorithme est déposé iNPI, utilise les 5 mét... Comptabilité Salimata Chetima Raphal Lapray Mohamed Ameur",
       "url": "https://www.codeur.com/projects/484946-recherche-expert-comptable-affaire-commerce-valorisation-entrepr",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -227,7 +218,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Recherche un développeur en E-commerce Il y a 9 heures Ouvert Moins de 500 € 72 Offres 2908 Vues Je souhaite lancer ma marque de bijoux et je recherche un consultant e-commerce Shopify pour m’accompagner dans ce projet. J’ai déjà réalisé une grande partie du travail seule : identité de marque, recherche de fournisseurs, sélection des produit... Shopify Site E-commerce Système de paiement +67 Quentin Pollet Dan Salczer TaskHub Thibault Monteiro ceciliadp",
+      "title": "Recherche un développeur en E-commerce Il y a 1 jour Ouvert Moins de 500 € 89 Offres 6794 Vues Je souhaite lancer ma marque de bijoux et je recherche un consultant e-commerce Shopify pour m’accompagner dans ce projet. J’ai déjà réalisé une grande partie du travail seule : identité de marque, recherche de fournisseurs, sélection des produit... Shopify Site E-commerce Système de paiement +84 Quentin Pollet Dan Salczer TaskHub Thibault Monteiro ceciliadp",
       "url": "https://www.codeur.com/projects/495119-recherche-un-developpeur-en-e-commerce",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -245,13 +236,31 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Je cherche à améliorer mon site internet` Il y a 1 jour En cours 200 à 500 €/jour 46 Offres 9479 Vues Dans le cadre du développement de REAL METAL, webzine indépendant consacré à l'univers du rock et du metal, nous souhaitons entreprendre une optimisation globale de notre site internet. Notre objectif est de disposer d'une plateforme moderne, per... Migration ou refonte de site Wix SEO / GEO +41 Dan Salczer Galo Michael Takbou Jean-Christophe Limousin Marc Mvono Edjo",
+      "title": "Je cherche à améliorer mon site internet` Il y a 3 jours En cours 200 à 500 €/jour 46 Offres 12502 Vues Dans le cadre du développement de REAL METAL, webzine indépendant consacré à l'univers du rock et du metal, nous souhaitons entreprendre une optimisation globale de notre site internet. Notre objectif est de disposer d'une plateforme moderne, per... Migration ou refonte de site Wix SEO / GEO +41 Dan Salczer Galo Michael Takbou Jean-Christophe Limousin Marc Mvono Edjo",
       "url": "https://www.codeur.com/projects/495077-je-cherche-a-ameliorer-mon-site-internet",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 80,
       "remoteStatus": "onsite",
       "remoteReason": "mention sur site ou presentiel"
+    },
+    {
+      "title": "Audit UX de la page d'accueil d'un service pour fleuristes Il y a 24 minutes Ouvert Moins de 500 € 40 Offres 512 Vues La page lasemaineprete.fr présente un abonnement à 39 € par mois : chaque lundi, trois publications prêtes à poster sur les réseaux sociaux, faites à partir des photos du commerçant. Elle a été écrite pour des personnes qui avaient déjà reçu des e... Experience utilisateur Landing page Web design +35 Quentin Pollet Florent Neyret Simon Cambier centoria_services Jean-François Ferraille",
+      "url": "https://www.codeur.com/projects/495176-audit-ux-de-la-page-d-accueil-d-un-service-pour-fleuristes",
+      "platform": "codeur",
+      "source": "Codeur - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
+    },
+    {
+      "title": "Update Website Design and SEO",
+      "url": "https://www.freelancer.com/projects/web-design/update-website-design-seo",
+      "platform": "freelancer",
+      "source": "Freelancer - remote full stack web developer",
+      "score": 75,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne"
     },
     {
       "title": "Local Business Website and SEO",
@@ -272,8 +281,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Application android Il y a 2 jours Ouvert Moins de 200 €/jour 58 Offres 15281 Vues Crée une application mobile et web moderne, professionnelle et complète appelée **TOUT MARCHÉ PELLA**. Slogan : **« Pella connectée, le commerce à la portée de tous ! »** Le but de cette application est de permettre à toute personne vivant à Pel... Application mobile Android Marketplace +53 Filoupatir Hanna Florent Neyret Galo Bastiem Roland Claude Jund Mihai Gaina",
-      "url": "https://www.codeur.com/projects/495032-application-android",
+      "title": "Promotion SaaS B2B : 5 € fixe + 25 % récurrent par client Il y a 2 heures Ouvert Moins de 500 € 2 Offres 593 Vues Bonjour, Je recherche un freelance, apporteur d’affaires ou créateur de contenu B2B pour promouvoir mon SaaS de pré-comptabilité destiné aux freelances, TPE et PME européennes : Constru (construis-u.codunk.site). Le produit en bref : - Automatis... Marketing Prospection commerciale IBSIA Marin7",
+      "url": "https://www.codeur.com/projects/495168-promotion-saas-b2b-5-fixe-25-recurrent-par-client",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 70,
@@ -290,7 +299,7 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Amélioration de visibilité Il y a 2 jours Ouvert 500 € à 1 000 € 56 Offres 6468 Vues Bonjour, Nous avons lancé une plateforme web qui s'appelle https://bricomaty.fr permettant la mise en relation entre les intervenants et les clients qui recherchent des personnes pour accomplir des missions ; aide à domicile, bricolage, jardinage... Marketing SEO / GEO Community management +51 Advency_Media Skyseo Younicom Websource Marion Morin",
+      "title": "Amélioration de visibilité Il y a 3 jours Ouvert 500 € à 1 000 € 60 Offres 9340 Vues Bonjour, Nous avons lancé une plateforme web qui s'appelle https://bricomaty.fr permettant la mise en relation entre les intervenants et les clients qui recherchent des personnes pour accomplir des missions ; aide à domicile, bricolage, jardinage... Marketing SEO / GEO Community management +55 Advency_Media Skyseo Younicom Websource Marion Morin",
       "url": "https://www.codeur.com/projects/495060-amelioration-de-visibilite",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
@@ -317,17 +326,8 @@
       "remoteReason": "teletravail non mentionne"
     },
     {
-      "title": "Plateforme SaaS pour les établissements d'éducation supérieure Il y a 3 jours Ouvert 10 000 € et plus 19 Offres 9303 Vues Rejoignez la croissance d’Admissions+, le SaaS qui modernise la gestion des admissions pour l’enseignement supérieur. ​Nous recherchons des commerciaux freelances, closers ou apporteurs d'affaires B2B motivés pour commercialiser notre solution au... Prospection commerciale Télémarketing SaaS +14 Inoui Studio Gaspa-Agency Websource Yatma Gueye Latika Sood",
-      "url": "https://www.codeur.com/projects/494973-plateforme-saas-pour-les-etablissements-d-education-superieure",
-      "platform": "codeur",
-      "source": "Codeur - remote full stack web developer",
-      "score": 60,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne"
-    },
-    {
-      "title": "Création d'une application web de suivi de conformité de sites miniers Il y a 2 jours Ouvert 10 000 € et plus 96 Offres 11308 Vues APPEL À PROPOSITIONS : APPLICATION WEB POUR DES ENTITÉS MINIÈRES IMPACT (www.impacttransform.org) est une organisation indépendante à but non lucratif basée à Ottawa, avec des bureaux au Burkina Faso, au Burundi, en Côte d'Ivoire, en RDC, en Ou... Développement spécifique Full-stack SaaS +91 Jaroslaw Chmielewski 8DEV-fr Simon Cambier Landry Caleyron Chakib Zeraia",
-      "url": "https://www.codeur.com/projects/495054-creation-d-une-application-web-de-suivi-de-conformite-de-sites-miniers",
+      "title": "Création d'application Android Il y a 11 heures Ouvert Moins de 500 € 61 Offres 2728 Vues Crée un SaaS moderne appelé **travail le soutien**. C'est un assistant intelligent qui permet aux entreprises de répondre automatiquement aux questions de leurs clients grâce à l'intelligence artificielle. **Fonctionnalités principales :** ... SaaS Chatbot ChatGPT +56 Quentin Pollet Dan Salczer Chakib Zeraia TaskHub Leonardo Correia Mendes",
+      "url": "https://www.codeur.com/projects/495157-creation-d-application-android",
       "platform": "codeur",
       "source": "Codeur - remote full stack web developer",
       "score": 60,
@@ -335,7 +335,7 @@
       "remoteReason": "teletravail non mentionne"
     }
   ],
-  "candidateCount": 17,
+  "candidateCount": 16,
   "toVerifyCount": 10,
   "maxOpportunities": 30,
   "minScore": 35,
@@ -415,7 +415,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Administrateur systèmes Linux et DevOps, UE, F/H, à distance Il y a 2 jours Ouvert Moins de 500 € 20 Offres 6618 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous instal... Admin système, sécurité Linux Docker +15 aleph-informatique Karl Lameynardie Websource Latika Sood centoria_services",
+      "title": "Administrateur systèmes Linux et DevOps, UE, F/H, à distance Il y a 3 jours Ouvert Moins de 500 € 20 Offres 9312 Vues DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et des outils d'intelligence artificielle pour des entreprises et des organismes publics. Vous instal... Admin système, sécurité Linux Docker +15 aleph-informatique Karl Lameynardie Websource Latika Sood centoria_services",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495041-administrateur-systemes-linux-et-devops-ue-f-h-a-distance",
@@ -483,7 +483,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Animation d'une formation formation wordpress en distanciel Il y a 2 jours Ouvert Moins de 500 € 30 Offres 8076 Vues Bonjour, Nous sommes un organisme de formation. Nous vous proposons d'animer la formation suivante : · Intitulé de la formation : Mise en place de sites wordpress à partir de claude pro avec ACF pro ( avancé) · Niveau de maîtrise : Développeur... Formation WordPress ChatGPT +25 Germain Fardoux Fuznet centoria_services Laurent Morland Charles-Henry Soulet",
+      "title": "Animation d'une formation formation wordpress en distanciel Il y a 3 jours Ouvert Moins de 500 € 31 Offres 10917 Vues Bonjour, Nous sommes un organisme de formation. Nous vous proposons d'animer la formation suivante : · Intitulé de la formation : Mise en place de sites wordpress à partir de claude pro avec ACF pro ( avancé) · Niveau de maîtrise : Développeur... Formation WordPress ChatGPT +26 Germain Fardoux Fuznet centoria_services Laurent Morland Charles-Henry Soulet",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495044-animation-d-une-formation-formation-wordpress-en-distanciel",
@@ -543,28 +543,6 @@
       "remoteStatus": "remote_listing",
       "remoteReason": "offre issue d une page de missions teletravail",
       "proposalDraft": "Hi,\n\nI saw your project \"Developer – Website Completion & Conversion Optimisation\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/developer-website-completion-conversion-optimisation-4534442"
-    },
-    {
-      "source": "PeoplePerHour - remote full stack web developer",
-      "sourceUrl": "https://www.peopleperhour.com/freelance-remote-full-stack-web-developer-jobs",
-      "platform": "peopleperhour",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "Fixed-price quote: mobile-first web app (PWA)",
-      "description": "",
-      "sourceDescription": "Find Freelance Remote Full Stack Web Developer Projects. Browse paid opportunities and work with clients around the world.",
-      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/fixed-price-quote-mobile-first-web-app-pwa-4533017",
-      "extractionMethod": "anchor",
-      "score": 70,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "UX, mobile ou conversion"
-      ],
-      "remoteOnly": true,
-      "remoteStatus": "remote_listing",
-      "remoteReason": "offre issue d une page de missions teletravail",
-      "proposalDraft": "Hi,\n\nI saw your project \"Fixed-price quote: mobile-first web app (PWA)\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development/fixed-price-quote-mobile-first-web-app-pwa-4533017"
     },
     {
       "source": "PeoplePerHour - remote full stack web developer",
@@ -744,52 +722,6 @@
       "platform": "freelancer",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Hostinger Website Redesign & SEO",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo",
-      "extractionMethod": "anchor",
-      "score": 100,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "DevOps, CI/CD ou deploiement",
-        "SEO ou visibilite locale"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"Hostinger Website Redesign & SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/content-management-system/hostinger-website-redesign-seo"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
-      "title": "UK Retail Ecommerce Website Setup",
-      "description": "",
-      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
-      "url": "https://www.freelancer.com/projects/website-development/retail-ecommerce-website-setup",
-      "extractionMethod": "anchor",
-      "score": 95,
-      "fit": "high",
-      "reasons": [
-        "besoin site/refonte",
-        "profil full-stack/platform",
-        "profil TPE/local"
-      ],
-      "remoteOnly": false,
-      "remoteStatus": "unknown",
-      "remoteReason": "teletravail non mentionne",
-      "proposalDraft": "Hi,\n\nI saw your project \"UK Retail Ecommerce Website Setup\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/website-development/retail-ecommerce-website-setup"
-    },
-    {
-      "source": "Freelancer - remote full stack web developer",
-      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
-      "platform": "freelancer",
-      "searchQuery": "remote full stack web developer",
-      "remoteGuaranteed": false,
       "title": "Build Physical Products Ecommerce Store",
       "description": "",
       "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
@@ -882,7 +814,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Je veut un site comme https://www.vexub.fr ajouter un code manga Il y a 1 heure Ouvert Moins de 500 € 44 Offres 921 Vues https://www.vexub.fr Je veut un site comme celui-là plus performants niveau donner plus envie au personnes rajouter une création de video mangas si possibles les voix originales voir avec les droits d'auteurs si possibles biensur une image en 720... Création de site internet Développement spécifique SaaS +39 Jalel El Ouadghiri sweeklyapps Mirai-Tech Websource Quentin Pollet",
+      "title": "Je veut un site comme https://www.vexub.fr ajouter un code manga Il y a 1 jour Ouvert Moins de 500 € 58 Offres 5438 Vues https://www.vexub.fr Je veut un site comme celui-là plus performants niveau donner plus envie au personnes rajouter une création de video mangas si possibles les voix originales voir avec les droits d'auteurs si possibles biensur une image en 720... Création de site internet Développement spécifique SaaS +53 Anthony Gutowski Leonardo Correia Mendes Jalel El Ouadghiri sweeklyapps Mirai-Tech",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495142-je-veut-un-site-comme-https-www-vexub-fr-ajouter-un-code-manga",
@@ -905,7 +837,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche expert comptable / affaire / commerce / valorisation entrepr Il y a 7 mois Ouvert Moins de 500 € 3 Offres 18898 Vues Bonjour, dans le cadre de nos déployement et pour faire face a la demandes de nos clients, sommes a la recherche d'un ou d'experts comptables inscrit, afin de valider des valorisation de société. Notre algorithme est déposé iNPI, utilise les 5 mét... Comptabilité Salimata Chetima Raphal Lapray Mohamed Ameur",
+      "title": "Recherche expert comptable / affaire / commerce / valorisation entrepr Il y a 7 mois Ouvert Moins de 500 € 3 Offres 20052 Vues Bonjour, dans le cadre de nos déployement et pour faire face a la demandes de nos clients, sommes a la recherche d'un ou d'experts comptables inscrit, afin de valider des valorisation de société. Notre algorithme est déposé iNPI, utilise les 5 mét... Comptabilité Salimata Chetima Raphal Lapray Mohamed Ameur",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/484946-recherche-expert-comptable-affaire-commerce-valorisation-entrepr",
@@ -929,7 +861,7 @@
       "platform": "codeur",
       "searchQuery": "remote full stack web developer",
       "remoteGuaranteed": false,
-      "title": "Recherche un développeur en E-commerce Il y a 9 heures Ouvert Moins de 500 € 72 Offres 2908 Vues Je souhaite lancer ma marque de bijoux et je recherche un consultant e-commerce Shopify pour m’accompagner dans ce projet. J’ai déjà réalisé une grande partie du travail seule : identité de marque, recherche de fournisseurs, sélection des produit... Shopify Site E-commerce Système de paiement +67 Quentin Pollet Dan Salczer TaskHub Thibault Monteiro ceciliadp",
+      "title": "Recherche un développeur en E-commerce Il y a 1 jour Ouvert Moins de 500 € 89 Offres 6794 Vues Je souhaite lancer ma marque de bijoux et je recherche un consultant e-commerce Shopify pour m’accompagner dans ce projet. J’ai déjà réalisé une grande partie du travail seule : identité de marque, recherche de fournisseurs, sélection des produit... Shopify Site E-commerce Système de paiement +84 Quentin Pollet Dan Salczer TaskHub Thibault Monteiro ceciliadp",
       "description": "",
       "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
       "url": "https://www.codeur.com/projects/495119-recherche-un-developpeur-en-e-commerce",
@@ -969,6 +901,51 @@
       "remoteStatus": "unknown",
       "remoteReason": "teletravail non mentionne",
       "proposalDraft": "Hi,\n\nI saw your project \"wordpress devloper need urhently for ohohosting.com\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/wordpress/wordpress-devloper-need-urhently-for"
+    },
+    {
+      "source": "Codeur - remote full stack web developer",
+      "sourceUrl": "https://www.codeur.com/projects?keywords=remote%20full%20stack%20web%20developer",
+      "platform": "codeur",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Audit UX de la page d'accueil d'un service pour fleuristes Il y a 24 minutes Ouvert Moins de 500 € 40 Offres 512 Vues La page lasemaineprete.fr présente un abonnement à 39 € par mois : chaque lundi, trois publications prêtes à poster sur les réseaux sociaux, faites à partir des photos du commerçant. Elle a été écrite pour des personnes qui avaient déjà reçu des e... Experience utilisateur Landing page Web design +35 Quentin Pollet Florent Neyret Simon Cambier centoria_services Jean-François Ferraille",
+      "description": "",
+      "sourceDescription": "Découvrez les derniers projets disponibles sur Codeur.com et trouvez plus de cent nouvelles missions en freelance chaque jour.",
+      "url": "https://www.codeur.com/projects/495176-audit-ux-de-la-page-d-accueil-d-un-service-pour-fleuristes",
+      "extractionMethod": "anchor",
+      "score": 75,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "UX, mobile ou conversion",
+        "budget mentionne"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Audit UX de la page d'accueil d'un service pour fleuristes\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is turning the business goal into a clean, responsive implementation with the technical setup around launch handled properly.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.codeur.com/projects/495176-audit-ux-de-la-page-d-accueil-d-un-service-pour-fleuristes"
+    },
+    {
+      "source": "Freelancer - remote full stack web developer",
+      "sourceUrl": "https://www.freelancer.com/jobs/website-development",
+      "platform": "freelancer",
+      "searchQuery": "remote full stack web developer",
+      "remoteGuaranteed": false,
+      "title": "Update Website Design and SEO",
+      "description": "",
+      "sourceDescription": "World's largest website for Website Development Jobs. Find $$$ Website Development Jobs or hire a Website Developer to bid on your Website Development Job at Freelancer. 12m+ Jobs!",
+      "url": "https://www.freelancer.com/projects/web-design/update-website-design-seo",
+      "extractionMethod": "anchor",
+      "score": 75,
+      "fit": "high",
+      "reasons": [
+        "besoin site/refonte",
+        "SEO ou visibilite locale"
+      ],
+      "remoteOnly": false,
+      "remoteStatus": "unknown",
+      "remoteReason": "teletravail non mentionne",
+      "proposalDraft": "Hi,\n\nI saw your project \"Update Website Design and SEO\" and it looks close to the kind of full-stack/platform work I handle.\n\nMy strongest fit here is taking a web product from a clear scope to a working, maintainable implementation.\n\nI can help clarify the scope, then take care of the implementation, API/backend work, responsive front-end, deployment details, and clean handover.\n\nPortfolio: https://www.rayanstudios.com/fr\n\nIf you can share the current stack, priority features and timeline, I can reply with a concrete scope and estimate.\n\nBest,\nRayan\nMission: https://www.freelancer.com/projects/web-design/update-website-design-seo"
     }
   ],
   "errors": []

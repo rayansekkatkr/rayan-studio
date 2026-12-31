@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:11:23.977Z",
+  "generatedAt": "2026-12-31T16:15:22.668Z",
   "workflow": {
     "name": "Freelance Opportunities",
     "slug": "freelance-opportunities",
@@ -7,26 +7,26 @@
     "primaryReport": "/home/runner/work/rayan-studio/rayan-studio/scripts/freelance-opportunities-report.json"
   },
   "github": {
-    "runId": "52786094154",
-    "runNumber": "132",
+    "runId": "52997556117",
+    "runNumber": "133",
     "runAttempt": "1",
-    "runUrl": "https://github.com/rayansekkatkr/rayan-studio/actions/runs/52786094154",
+    "runUrl": "https://github.com/rayansekkatkr/rayan-studio/actions/runs/52997556117",
     "repository": "rayansekkatkr/rayan-studio",
     "actor": "rayansekkatkr",
     "eventName": "schedule",
     "refName": "main",
-    "sha": "9b7f0e79"
+    "sha": "93bba856"
   },
   "summary": {
     "status": "ready",
     "dryRun": null,
     "sourceMode": "default_platforms",
     "sourceCount": 18,
-    "scannedOpportunities": 270,
-    "scoredCandidateCount": 84,
+    "scannedOpportunities": 264,
+    "scoredCandidateCount": 83,
     "remotePolicy": "explicit_remote_only",
     "remoteRejectedCount": 67,
-    "candidateCount": 17,
+    "candidateCount": 16,
     "sentCount": 0,
     "errorCount": 0,
     "errors": []
